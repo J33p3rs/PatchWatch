@@ -3,9 +3,9 @@
     "source": "CISA Known Exploited Vulnerabilities catalog",
     "source_repository": "https://github.com/cisagov/kev-data",
     "source_branch": "develop",
-    "catalog_version": "2026.11.06",
-    "catalog_date_released": "2026-11-06T19:44:45.1797Z",
-    "generated": "2026-11-08",
+    "catalog_version": "2026.11.13",
+    "catalog_date_released": "2026-11-13T20:24:18.3008Z",
+    "generated": "2026-11-15",
     "metric": "CVEs added to CISA KEV per calendar month, grouped by dateAdded",
     "coverage_start": "2021-11",
     "coverage_end": "2026-11",
@@ -9954,7 +9954,7 @@
           "cve_id": "CVE-2023-21237",
           "vendor_project": "Android",
           "product": "Pixel",
-          "vulnerability_name": "Android Pixel Information Disclosure Vulnerability ",
+          "vulnerability_name": "Android Pixel Information Disclosure Vulnerability",
           "date_added": "2024-03-05",
           "due_date": "2024-03-26",
           "known_ransomware_campaign_use": "Unknown"
@@ -9999,7 +9999,7 @@
           "cve_id": "CVE-2021-44529",
           "vendor_project": "Ivanti",
           "product": "Endpoint Manager Cloud Service Appliance (EPM CSA)",
-          "vulnerability_name": "Ivanti Endpoint Manager Cloud Service Appliance (EPM CSA) Code Injection Vulnerability ",
+          "vulnerability_name": "Ivanti Endpoint Manager Cloud Service Appliance (EPM CSA) Code Injection Vulnerability",
           "date_added": "2024-03-25",
           "due_date": "2024-04-15",
           "known_ransomware_campaign_use": "Known"
@@ -10077,7 +10077,7 @@
           "cve_id": "CVE-2022-38028",
           "vendor_project": "Microsoft",
           "product": "Windows",
-          "vulnerability_name": "Microsoft Windows Print Spooler Privilege Escalation Vulnerability ",
+          "vulnerability_name": "Microsoft Windows Print Spooler Privilege Escalation Vulnerability",
           "date_added": "2024-04-23",
           "due_date": "2024-05-14",
           "known_ransomware_campaign_use": "Unknown"
@@ -10155,7 +10155,7 @@
           "cve_id": "CVE-2024-30051",
           "vendor_project": "Microsoft",
           "product": "DWM Core Library",
-          "vulnerability_name": " Microsoft DWM Core Library Privilege Escalation Vulnerability",
+          "vulnerability_name": "Microsoft DWM Core Library Privilege Escalation Vulnerability",
           "date_added": "2024-05-14",
           "due_date": "2024-06-04",
           "known_ransomware_campaign_use": "Known"
@@ -10226,7 +10226,7 @@
         {
           "cve_id": "CVE-2024-4978",
           "vendor_project": "Justice AV Solutions",
-          "product": "Viewer ",
+          "product": "Viewer",
           "vulnerability_name": "Justice AV Solutions (JAVS) Viewer Installer Embedded Malicious Code Vulnerability",
           "date_added": "2024-05-29",
           "due_date": "2024-06-19",
@@ -10364,7 +10364,7 @@
         {
           "cve_id": "CVE-2024-38080",
           "vendor_project": "Microsoft",
-          "product": "Windows ",
+          "product": "Windows",
           "vulnerability_name": "Microsoft Windows Hyper-V Privilege Escalation Vulnerability",
           "date_added": "2024-07-09",
           "due_date": "2024-07-30",
@@ -10392,7 +10392,7 @@
           "cve_id": "CVE-2022-22948",
           "vendor_project": "VMware",
           "product": "vCenter Server",
-          "vulnerability_name": "VMware vCenter Server Incorrect Default File Permissions Vulnerability ",
+          "vulnerability_name": "VMware vCenter Server Incorrect Default File Permissions Vulnerability",
           "date_added": "2024-07-17",
           "due_date": "2024-08-07",
           "known_ransomware_campaign_use": "Unknown"
@@ -10401,7 +10401,7 @@
           "cve_id": "CVE-2024-28995",
           "vendor_project": "SolarWinds",
           "product": "Serv-U",
-          "vulnerability_name": "SolarWinds Serv-U Path Traversal Vulnerability ",
+          "vulnerability_name": "SolarWinds Serv-U Path Traversal Vulnerability",
           "date_added": "2024-07-17",
           "due_date": "2024-08-07",
           "known_ransomware_campaign_use": "Unknown"
@@ -10533,7 +10533,7 @@
           "cve_id": "CVE-2024-38189",
           "vendor_project": "Microsoft",
           "product": "Project",
-          "vulnerability_name": "Microsoft Project Remote Code Execution Vulnerability ",
+          "vulnerability_name": "Microsoft Project Remote Code Execution Vulnerability",
           "date_added": "2024-08-13",
           "due_date": "2024-09-03",
           "known_ransomware_campaign_use": "Unknown"
@@ -10656,7 +10656,7 @@
           "cve_id": "CVE-2021-20123",
           "vendor_project": "DrayTek",
           "product": "VigorConnect",
-          "vulnerability_name": "Draytek VigorConnect Path Traversal Vulnerability ",
+          "vulnerability_name": "Draytek VigorConnect Path Traversal Vulnerability",
           "date_added": "2024-09-03",
           "due_date": "2024-09-24",
           "known_ransomware_campaign_use": "Unknown"
@@ -10665,7 +10665,7 @@
           "cve_id": "CVE-2021-20124",
           "vendor_project": "DrayTek",
           "product": "VigorConnect",
-          "vulnerability_name": "Draytek VigorConnect Path Traversal Vulnerability ",
+          "vulnerability_name": "Draytek VigorConnect Path Traversal Vulnerability",
           "date_added": "2024-09-03",
           "due_date": "2024-09-24",
           "known_ransomware_campaign_use": "Unknown"
@@ -10692,7 +10692,7 @@
           "cve_id": "CVE-2017-1000253",
           "vendor_project": "Linux",
           "product": "Kernel",
-          "vulnerability_name": "Linux Kernel PIE Stack Buffer Corruption Vulnerability ",
+          "vulnerability_name": "Linux Kernel PIE Stack Buffer Corruption Vulnerability",
           "date_added": "2024-09-09",
           "due_date": "2024-09-30",
           "known_ransomware_campaign_use": "Known"
@@ -10904,7 +10904,7 @@
         {
           "cve_id": "CVE-2024-43047",
           "vendor_project": "Qualcomm",
-          "product": "Multiple Chipsets ",
+          "product": "Multiple Chipsets",
           "vulnerability_name": "Qualcomm Multiple Chipsets Use-After-Free Vulnerability",
           "date_added": "2024-10-08",
           "due_date": "2024-10-29",
@@ -10967,7 +10967,7 @@
         {
           "cve_id": "CVE-2024-30088",
           "vendor_project": "Microsoft",
-          "product": "Windows ",
+          "product": "Windows",
           "vulnerability_name": "Microsoft Windows Kernel TOCTOU Race Condition Vulnerability",
           "date_added": "2024-10-15",
           "due_date": "2024-11-05",
@@ -11313,7 +11313,7 @@
           "cve_id": "CVE-2024-35250",
           "vendor_project": "Microsoft",
           "product": "Windows",
-          "vulnerability_name": "Microsoft Windows Kernel-Mode Driver Untrusted Pointer Dereference Vulnerability ",
+          "vulnerability_name": "Microsoft Windows Kernel-Mode Driver Untrusted Pointer Dereference Vulnerability",
           "date_added": "2024-12-16",
           "due_date": "2025-01-06",
           "known_ransomware_campaign_use": "Unknown"
@@ -11331,7 +11331,7 @@
           "cve_id": "CVE-2018-14933",
           "vendor_project": "NUUO",
           "product": "NVRmini Devices",
-          "vulnerability_name": "NUUO NVRmini Devices OS Command Injection Vulnerability ",
+          "vulnerability_name": "NUUO NVRmini Devices OS Command Injection Vulnerability",
           "date_added": "2024-12-18",
           "due_date": "2025-01-08",
           "known_ransomware_campaign_use": "Unknown"
@@ -11349,7 +11349,7 @@
           "cve_id": "CVE-2021-40407",
           "vendor_project": "Reolink",
           "product": "RLC-410W IP Camera",
-          "vulnerability_name": "Reolink RLC-410W IP Camera OS Command Injection Vulnerability ",
+          "vulnerability_name": "Reolink RLC-410W IP Camera OS Command Injection Vulnerability",
           "date_added": "2024-12-18",
           "due_date": "2025-01-08",
           "known_ransomware_campaign_use": "Unknown"
@@ -11358,7 +11358,7 @@
           "cve_id": "CVE-2022-23227",
           "vendor_project": "NUUO",
           "product": "NVRmini2 Devices",
-          "vulnerability_name": "NUUO NVRmini2 Devices Missing Authentication Vulnerability ",
+          "vulnerability_name": "NUUO NVRmini2 Devices Missing Authentication Vulnerability",
           "date_added": "2024-12-18",
           "due_date": "2025-01-08",
           "known_ransomware_campaign_use": "Unknown"
@@ -11366,8 +11366,8 @@
         {
           "cve_id": "CVE-2024-12356",
           "vendor_project": "BeyondTrust",
-          "product": "Privileged Remote Access (PRA) and Remote Support (RS) ",
-          "vulnerability_name": "BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) Command Injection Vulnerability ",
+          "product": "Privileged Remote Access (PRA) and Remote Support (RS)",
+          "vulnerability_name": "BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) Command Injection Vulnerability",
           "date_added": "2024-12-19",
           "due_date": "2024-12-27",
           "known_ransomware_campaign_use": "Unknown"
@@ -11376,7 +11376,7 @@
           "cve_id": "CVE-2021-44207",
           "vendor_project": "Acclaim Systems",
           "product": "USAHERDS",
-          "vulnerability_name": "Acclaim Systems USAHERDS Use of Hard-Coded Credentials Vulnerability ",
+          "vulnerability_name": "Acclaim Systems USAHERDS Use of Hard-Coded Credentials Vulnerability",
           "date_added": "2024-12-23",
           "due_date": "2025-01-13",
           "known_ransomware_campaign_use": "Unknown"
@@ -11898,7 +11898,7 @@
           "cve_id": "CVE-2025-25181",
           "vendor_project": "Advantive",
           "product": "VeraCore",
-          "vulnerability_name": " Advantive VeraCore SQL Injection Vulnerability",
+          "vulnerability_name": "Advantive VeraCore SQL Injection Vulnerability",
           "date_added": "2025-03-10",
           "due_date": "2025-03-31",
           "known_ransomware_campaign_use": "Unknown"
@@ -12546,7 +12546,7 @@
           "cve_id": "CVE-2025-33053",
           "vendor_project": "Microsoft",
           "product": "Windows",
-          "vulnerability_name": " Microsoft Windows External Control of File Name or Path Vulnerability",
+          "vulnerability_name": "Microsoft Windows External Control of File Name or Path Vulnerability",
           "date_added": "2025-06-10",
           "due_date": "2025-07-01",
           "known_ransomware_campaign_use": "Unknown"
@@ -12591,7 +12591,7 @@
           "cve_id": "CVE-2024-0769",
           "vendor_project": "D-Link",
           "product": "DIR-859 Router",
-          "vulnerability_name": " D-Link DIR-859 Router Path Traversal Vulnerability",
+          "vulnerability_name": "D-Link DIR-859 Router Path Traversal Vulnerability",
           "date_added": "2025-06-25",
           "due_date": "2025-07-16",
           "known_ransomware_campaign_use": "Unknown"
@@ -12759,7 +12759,7 @@
           "cve_id": "CVE-2025-54309",
           "vendor_project": "CrushFTP",
           "product": "CrushFTP",
-          "vulnerability_name": " CrushFTP Unprotected Alternate Channel Vulnerability",
+          "vulnerability_name": "CrushFTP Unprotected Alternate Channel Vulnerability",
           "date_added": "2025-07-22",
           "due_date": "2025-08-12",
           "known_ransomware_campaign_use": "Unknown"
@@ -13748,7 +13748,7 @@
         {
           "cve_id": "CVE-2025-68645",
           "vendor_project": "Synacor",
-          "product": " Zimbra Collaboration Suite (ZCS)",
+          "product": "Zimbra Collaboration Suite (ZCS)",
           "vulnerability_name": "Synacor Zimbra Collaboration Suite (ZCS) PHP Remote File Inclusion Vulnerability",
           "date_added": "2026-01-22",
           "due_date": "2026-02-12",
@@ -13836,7 +13836,7 @@
           "cve_id": "CVE-2019-19006",
           "vendor_project": "Sangoma",
           "product": "FreePBX",
-          "vulnerability_name": " Sangoma FreePBX Improper Authentication Vulnerability",
+          "vulnerability_name": "Sangoma FreePBX Improper Authentication Vulnerability",
           "date_added": "2026-02-03",
           "due_date": "2026-02-24",
           "known_ransomware_campaign_use": "Unknown"
@@ -13862,7 +13862,7 @@
         {
           "cve_id": "CVE-2025-64328",
           "vendor_project": "Sangoma",
-          "product": "FreePBX ",
+          "product": "FreePBX",
           "vulnerability_name": "Sangoma FreePBX OS Command Injection Vulnerability",
           "date_added": "2026-02-03",
           "due_date": "2026-02-24",
@@ -13989,7 +13989,7 @@
           "cve_id": "CVE-2008-0015",
           "vendor_project": "Microsoft",
           "product": "Windows",
-          "vulnerability_name": " Microsoft Windows Video ActiveX Control Remote Code Execution Vulnerability",
+          "vulnerability_name": "Microsoft Windows Video ActiveX Control Remote Code Execution Vulnerability",
           "date_added": "2026-02-17",
           "due_date": "2026-03-10",
           "known_ransomware_campaign_use": "Unknown"
@@ -14174,7 +14174,7 @@
         {
           "cve_id": "CVE-2026-1603",
           "vendor_project": "Ivanti",
-          "product": " Endpoint Manager (EPM)",
+          "product": "Endpoint Manager (EPM)",
           "vulnerability_name": "Ivanti Endpoint Manager (EPM) Authentication Bypass Vulnerability",
           "date_added": "2026-03-09",
           "due_date": "2026-03-23",
@@ -14912,7 +14912,7 @@
         {
           "cve_id": "CVE-2026-35273",
           "vendor_project": "Oracle",
-          "product": " PeopleSoft Enterprise PeopleTools",
+          "product": "PeopleSoft Enterprise PeopleTools",
           "vulnerability_name": "Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability",
           "date_added": "2026-06-12",
           "due_date": "2026-06-15",
@@ -14939,7 +14939,7 @@
         {
           "cve_id": "CVE-2026-48907",
           "vendor_project": "Widget Factory",
-          "product": "Joomla Content Editor ",
+          "product": "Joomla Content Editor",
           "vulnerability_name": "Widget Factory Joomla Content Editor Improper Access Control Vulnerability",
           "date_added": "2026-06-16",
           "due_date": "2026-06-19",
@@ -15117,7 +15117,7 @@
           "cve_id": "CVE-2026-56155",
           "vendor_project": "Microsoft",
           "product": "Active Directory Federation Services",
-          "vulnerability_name": "Microsoft Active Directory Federation Services Insufficient Granularity of Access Control Vulnerability ",
+          "vulnerability_name": "Microsoft Active Directory Federation Services Insufficient Granularity of Access Control Vulnerability",
           "date_added": "2026-07-14",
           "due_date": "2026-07-28",
           "known_ransomware_campaign_use": "Unknown"
@@ -15225,7 +15225,7 @@
           "cve_id": "CVE-2026-50522",
           "vendor_project": "Microsoft",
           "product": "SharePoint",
-          "vulnerability_name": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability ",
+          "vulnerability_name": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
           "date_added": "2026-07-22",
           "due_date": "2026-07-25",
           "known_ransomware_campaign_use": "Unknown"
@@ -15320,7 +15320,7 @@
         {
           "cve_id": "CVE-2026-20349",
           "vendor_project": "Cisco",
-          "product": "Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) ",
+          "product": "Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)",
           "vulnerability_name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Heap Inspection Vulnerability",
           "date_added": "2026-08-11",
           "due_date": "2026-08-14",
@@ -15329,7 +15329,7 @@
         {
           "cve_id": "CVE-2026-68820",
           "vendor_project": "Microsoft",
-          "product": "Windows Ancillary Function Driver for WinSock ",
+          "product": "Windows Ancillary Function Driver for WinSock",
           "vulnerability_name": "Microsoft Windows Ancillary Function Driver for WinSock Use-After-Free Vulnerability",
           "date_added": "2026-08-11",
           "due_date": "2026-08-25",
@@ -15858,7 +15858,7 @@
           "cve_id": "CVE-2026-5430",
           "vendor_project": "WSO2",
           "product": "Multiple Products",
-          "vulnerability_name": "WSO2 Multiple Products Path Traversal Vulnerability ",
+          "vulnerability_name": "WSO2 Multiple Products Path Traversal Vulnerability",
           "date_added": "2026-09-24",
           "due_date": "2026-09-27",
           "known_ransomware_campaign_use": "Unknown"
@@ -15866,8 +15866,8 @@
         {
           "cve_id": "CVE-2026-71362",
           "vendor_project": "Adobe",
-          "product": "Commerce and Magento ",
-          "vulnerability_name": "Adobe Commerce and Magento Incorrect Authorization Vulnerability ",
+          "product": "Commerce and Magento",
+          "vulnerability_name": "Adobe Commerce and Magento Incorrect Authorization Vulnerability",
           "date_added": "2026-09-24",
           "due_date": "2026-09-27",
           "known_ransomware_campaign_use": "Unknown"
@@ -15990,7 +15990,7 @@
           "cve_id": "CVE-2015-5477",
           "vendor_project": "ISC",
           "product": "BIND",
-          "vulnerability_name": " ISC BIND Data Processing Errors Vulnerability",
+          "vulnerability_name": "ISC BIND Data Processing Errors Vulnerability",
           "date_added": "2026-10-08",
           "due_date": "2026-10-11",
           "known_ransomware_campaign_use": "Unknown"
@@ -16269,7 +16269,7 @@
     },
     {
       "month": "2026-11",
-      "kev_added_cves": 3,
+      "kev_added_cves": 15,
       "cves": [
         {
           "cve_id": "CVE-2026-119977",
@@ -16296,6 +16296,114 @@
           "vulnerability_name": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
           "date_added": "2026-11-06",
           "due_date": "2026-11-20",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-102895",
+          "vendor_project": "GPUStack",
+          "product": "GPUStack",
+          "vulnerability_name": "GPUStack Improper Authentication Vulnerability",
+          "date_added": "2026-11-09",
+          "due_date": "2026-11-12",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-116779",
+          "vendor_project": "SignalWire",
+          "product": "FreeSwitch",
+          "vulnerability_name": "SignalWire FreeSwitch Code Injection Vulnerability",
+          "date_added": "2026-11-09",
+          "due_date": "2026-11-12",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-123158",
+          "vendor_project": "OpenBSD",
+          "product": "OpenSSH",
+          "vulnerability_name": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
+          "date_added": "2026-11-09",
+          "due_date": "2026-11-12",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-123218",
+          "vendor_project": "IBM",
+          "product": "Aspera Faspex",
+          "vulnerability_name": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
+          "date_added": "2026-11-09",
+          "due_date": "2026-11-12",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-111560",
+          "vendor_project": "Barracuda Networks",
+          "product": "Multiple Products",
+          "vulnerability_name": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
+          "date_added": "2026-11-10",
+          "due_date": "2026-11-13",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-111793",
+          "vendor_project": "Openwave Messaging Limited",
+          "product": "Webtop Media Transcoder",
+          "vulnerability_name": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
+          "date_added": "2026-11-10",
+          "due_date": "2026-11-24",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-116606",
+          "vendor_project": "Barracuda Networks",
+          "product": "Barracuda Email Security Gateway (ESG)",
+          "vulnerability_name": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "date_added": "2026-11-10",
+          "due_date": "2026-11-13",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-124194",
+          "vendor_project": "Microsoft",
+          "product": "Office",
+          "vulnerability_name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
+          "date_added": "2026-11-10",
+          "due_date": "2026-11-24",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-125350",
+          "vendor_project": "Google",
+          "product": "Chromium",
+          "vulnerability_name": "Google Chromium Use-After-Free Vulnerability",
+          "date_added": "2026-11-10",
+          "due_date": "2026-11-24",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-20320",
+          "vendor_project": "Cisco",
+          "product": "BroadWorks",
+          "vulnerability_name": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
+          "date_added": "2026-11-10",
+          "due_date": "2026-11-24",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-114713",
+          "vendor_project": "UnrealIRCd",
+          "product": "UnrealIRCd",
+          "vulnerability_name": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
+          "date_added": "2026-11-13",
+          "due_date": "2026-11-16",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-123039",
+          "vendor_project": "Check Point",
+          "product": "Multiple Products",
+          "vulnerability_name": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
+          "date_added": "2026-11-13",
+          "due_date": "2026-11-16",
           "known_ransomware_campaign_use": "Unknown"
         }
       ]
@@ -16324,7 +16432,7 @@
     },
     {
       "year": 2026,
-      "kev_added_cves": 285,
+      "kev_added_cves": 297,
       "partial_year": true
     }
   ]

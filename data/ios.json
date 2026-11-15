@@ -2,7 +2,7 @@
   "metadata": {
     "vendor": "Apple",
     "platform": "iOS",
-    "generated": "2026-11-01",
+    "generated": "2026-11-15",
     "metric": "Unique CVEs documented in Apple security advisories for iOS releases in each calendar month",
     "metric_label": "iOS security CVEs",
     "source": "Apple security releases and linked security advisories",
@@ -1810,9 +1810,10 @@
     },
     {
       "month": "2026-05",
-      "ios_security_cves": 79,
+      "ios_security_cves": 80,
       "apple_release_advisories": 4,
       "cves": [
+        "CVE-2026-113971",
         "CVE-2026-1837",
         "CVE-2026-28819",
         "CVE-2026-28846",
@@ -2565,9 +2566,20 @@
     },
     {
       "month": "2026-11",
-      "ios_security_cves": 0,
-      "apple_release_advisories": 0,
-      "cves": []
+      "ios_security_cves": 10,
+      "apple_release_advisories": 3,
+      "cves": [
+        "CVE-2026-111497",
+        "CVE-2026-113960",
+        "CVE-2026-113961",
+        "CVE-2026-113963",
+        "CVE-2026-113964",
+        "CVE-2026-113965",
+        "CVE-2026-113968",
+        "CVE-2026-113969",
+        "CVE-2026-113970",
+        "CVE-2026-113971"
+      ]
     }
   ],
   "annual": [
@@ -2593,7 +2605,7 @@
     },
     {
       "year": 2026,
-      "ios_security_cves": 850,
+      "ios_security_cves": 861,
       "partial_year": true,
       "through_month": "2026-11"
     }
