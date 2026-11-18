@@ -529,26 +529,88 @@ footer p { margin-bottom: 0; }
   border-width: 2px;
 }
 
-:root[data-theme="christmas8bit"] .hero::before {
-  content: "✦  ❄  ★  PATCH WATCH CHRISTMAS  ★  ❄  ✦";
+:root[data-theme="christmas8bit"] .shell::before {
+  content: "❄  ✦  ❄";
+  position: fixed;
+  top: 14px;
+  left: 18px;
+  z-index: 0;
+  color: #ffd45a;
+  font-family: "Courier New", monospace;
+  font-size: .82rem;
+  letter-spacing: .18em;
+  pointer-events: none;
+  opacity: .8;
+}
+
+:root[data-theme="christmas8bit"] .shell::after {
+  content: "❄  ✦  ❄";
+  position: fixed;
+  right: 18px;
+  bottom: 14px;
+  z-index: 0;
+  color: #ffd45a;
+  font-family: "Courier New", monospace;
+  font-size: .82rem;
+  letter-spacing: .18em;
+  pointer-events: none;
+  opacity: .8;
+}
+
+:root[data-theme="christmas8bit"] .hero {
+  position: relative;
+}
+
+:root[data-theme="christmas8bit"] .hero > div:first-child::before {
+  content: "❄  PATCH WATCH CHRISTMAS  ❄";
   display: block;
   margin-bottom: .8rem;
   color: #ffd45a;
   font-family: "Courier New", monospace;
+  font-size: .82rem;
   font-weight: 800;
   letter-spacing: .08em;
   text-shadow: 2px 2px 0 #7d111a;
 }
 
-:root[data-theme="christmas8bit"] .hero::after {
-  content: "▲  ▲  ▲    ■■■    ▲  ▲  ▲";
+:root[data-theme="christmas8bit"] .hero > div:first-child::after {
+  content: "🎄  ·  ✦  ·  🎄";
   display: block;
+  width: max-content;
   margin-top: 1rem;
   color: #5fd17d;
   font-family: "Courier New", monospace;
-  font-weight: 900;
-  letter-spacing: .22em;
-  text-shadow: 2px 2px 0 #123a27;
+  font-size: .9rem;
+  letter-spacing: .12em;
+  pointer-events: none;
+}
+
+:root[data-theme="christmas8bit"] .latest-card,
+:root[data-theme="christmas8bit"] .chart-card {
+  position: relative;
+}
+
+:root[data-theme="christmas8bit"] .latest-card::after {
+  content: "🎅";
+  position: absolute;
+  top: -12px;
+  right: 12px;
+  font-size: 1.45rem;
+  transform: rotate(10deg);
+  pointer-events: none;
+}
+
+:root[data-theme="christmas8bit"] .chart-card:nth-of-type(odd)::after {
+  content: "☘";
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  color: #5fd17d;
+  font-size: 1.1rem;
+  text-shadow: 8px 3px 0 #e63946;
+  transform: rotate(-18deg);
+  pointer-events: none;
+  opacity: .78;
 }
 
 :root[data-theme="christmas8bit"] h1,
@@ -578,7 +640,7 @@ footer p { margin-bottom: 0; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  :root[data-theme="christmas8bit"] .hero::before {
+  :root[data-theme="christmas8bit"] .hero > div:first-child::before {
     animation: christmas-pixel-twinkle 2s steps(2, end) infinite;
   }
 }
