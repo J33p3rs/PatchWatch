@@ -5,8 +5,8 @@
     "source": "https://git.kernel.org/pub/scm/linux/security/vulns.git/",
     "source_tree": "cve/published",
     "chronology": "first appearance of the current published path in vulns.git using Git committer date",
-    "generated": "2026-11-15",
-    "generated_at": "2026-11-15T07:06:07Z",
+    "generated": "2026-11-22",
+    "generated_at": "2026-11-22T07:21:53Z",
     "coverage_start": "2024-02",
     "coverage_end": "2026-10",
     "include_in_all": false,
@@ -15208,7 +15208,7 @@
     },
     {
       "month": "2026-09",
-      "linux_kernel_cna_cves": 2108,
+      "linux_kernel_cna_cves": 2107,
       "cves": [
         "CVE-2026-100070",
         "CVE-2026-100071",
@@ -15413,7 +15413,6 @@
         "CVE-2026-80917",
         "CVE-2026-80918",
         "CVE-2026-80919",
-        "CVE-2026-80920",
         "CVE-2026-80921",
         "CVE-2026-80922",
         "CVE-2026-80923",
@@ -18385,7 +18384,7 @@
     },
     {
       "year": 2026,
-      "linux_kernel_cna_cves": 8198,
+      "linux_kernel_cna_cves": 8197,
       "partial_year": true
     }
   ]

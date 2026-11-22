@@ -3,9 +3,9 @@
     "source": "CISA Known Exploited Vulnerabilities catalog",
     "source_repository": "https://github.com/cisagov/kev-data",
     "source_branch": "develop",
-    "catalog_version": "2026.11.13",
-    "catalog_date_released": "2026-11-13T20:24:18.3008Z",
-    "generated": "2026-11-15",
+    "catalog_version": "2026.11.20",
+    "catalog_date_released": "2026-11-20T17:48:39.1516Z",
+    "generated": "2026-11-22",
     "metric": "CVEs added to CISA KEV per calendar month, grouped by dateAdded",
     "coverage_start": "2021-11",
     "coverage_end": "2026-11",
@@ -11233,7 +11233,7 @@
         },
         {
           "cve_id": "CVE-2023-28461",
-          "vendor_project": "Array Networks ",
+          "vendor_project": "Array Networks",
           "product": "AG/vxAG ArrayOS",
           "vulnerability_name": "Array Networks AG and vxAG ArrayOS Missing Authentication for Critical Function Vulnerability",
           "date_added": "2024-11-25",
@@ -11683,7 +11683,7 @@
         },
         {
           "cve_id": "CVE-2024-57727",
-          "vendor_project": "SimpleHelp ",
+          "vendor_project": "SimpleHelp",
           "product": "SimpleHelp",
           "vulnerability_name": "SimpleHelp Path Traversal Vulnerability",
           "date_added": "2025-02-13",
@@ -13534,7 +13534,7 @@
         },
         {
           "cve_id": "CVE-2025-66644",
-          "vendor_project": "Array Networks ",
+          "vendor_project": "Array Networks",
           "product": "ArrayOS AG",
           "vulnerability_name": "Array Networks ArrayOS AG OS Command Injection Vulnerability",
           "date_added": "2025-12-08",
@@ -14548,7 +14548,7 @@
         },
         {
           "cve_id": "CVE-2024-57726",
-          "vendor_project": "SimpleHelp ",
+          "vendor_project": "SimpleHelp",
           "product": "SimpleHelp",
           "vulnerability_name": "SimpleHelp Missing Authorization Vulnerability",
           "date_added": "2026-04-24",
@@ -14557,7 +14557,7 @@
         },
         {
           "cve_id": "CVE-2024-57728",
-          "vendor_project": "SimpleHelp ",
+          "vendor_project": "SimpleHelp",
           "product": "SimpleHelp",
           "vulnerability_name": "SimpleHelp Path Traversal Vulnerability",
           "date_added": "2026-04-24",
@@ -15010,7 +15010,7 @@
         },
         {
           "cve_id": "CVE-2026-48558",
-          "vendor_project": "SimpleHelp ",
+          "vendor_project": "SimpleHelp",
           "product": "SimpleHelp",
           "vulnerability_name": "SimpleHelp Authentication Bypass Vulnerability",
           "date_added": "2026-06-29",
@@ -16269,7 +16269,7 @@
     },
     {
       "month": "2026-11",
-      "kev_added_cves": 15,
+      "kev_added_cves": 24,
       "cves": [
         {
           "cve_id": "CVE-2026-119977",
@@ -16405,6 +16405,87 @@
           "date_added": "2026-11-13",
           "due_date": "2026-11-16",
           "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-115731",
+          "vendor_project": "Perforce",
+          "product": "Puppet Enterprise",
+          "vulnerability_name": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
+          "date_added": "2026-11-17",
+          "due_date": "2026-12-01",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2024-10441",
+          "vendor_project": "Synology",
+          "product": "DiskStation Manager (DSM)",
+          "vulnerability_name": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
+          "date_added": "2026-11-18",
+          "due_date": "2026-11-21",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-40217",
+          "vendor_project": "BerriAI",
+          "product": "LiteLLM",
+          "vulnerability_name": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
+          "date_added": "2026-11-18",
+          "due_date": "2026-12-02",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-90436",
+          "vendor_project": "Apache",
+          "product": "Axis",
+          "vulnerability_name": "Apache Axis Unsafe Reflection Vulnerability",
+          "date_added": "2026-11-18",
+          "due_date": "2026-11-21",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-90817",
+          "vendor_project": "Vanderbilt University",
+          "product": "Research Electronic Data Capture (REDCap)",
+          "vulnerability_name": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
+          "date_added": "2026-11-18",
+          "due_date": "2026-11-21",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2025-42884",
+          "vendor_project": "SAP",
+          "product": "NetWeaver",
+          "vulnerability_name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+          "date_added": "2026-11-20",
+          "due_date": "2026-11-23",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-123890",
+          "vendor_project": "Broadcom",
+          "product": "VMware vCenter",
+          "vulnerability_name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "date_added": "2026-11-20",
+          "due_date": "2026-11-23",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-129448",
+          "vendor_project": "Apache",
+          "product": "Roller",
+          "vulnerability_name": "Apache Roller Deserialization of Untrusted Data Vulnerability",
+          "date_added": "2026-11-20",
+          "due_date": "2026-11-23",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-76466",
+          "vendor_project": "Cisco",
+          "product": "Expressway Series",
+          "vulnerability_name": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+          "date_added": "2026-11-20",
+          "due_date": "2026-11-23",
+          "known_ransomware_campaign_use": "Unknown"
         }
       ]
     }
@@ -16432,7 +16513,7 @@
     },
     {
       "year": 2026,
-      "kev_added_cves": 297,
+      "kev_added_cves": 306,
       "partial_year": true
     }
   ]

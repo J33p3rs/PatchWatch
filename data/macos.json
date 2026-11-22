@@ -2,7 +2,7 @@
   "metadata": {
     "vendor": "Apple",
     "platform": "macOS",
-    "generated": "2026-11-15",
+    "generated": "2026-11-22",
     "metric": "Unique CVEs documented in Apple security advisories for macOS releases in each calendar month",
     "metric_label": "macOS security CVEs",
     "source": "Apple security releases and linked security advisories",
@@ -3487,7 +3487,7 @@
     },
     {
       "month": "2026-10",
-      "macos_security_cves": 219,
+      "macos_security_cves": 225,
       "apple_release_advisories": 2,
       "cves": [
         "CVE-2026-112410",
@@ -3657,6 +3657,12 @@
         "CVE-2026-113912",
         "CVE-2026-113913",
         "CVE-2026-113915",
+        "CVE-2026-113953",
+        "CVE-2026-113987",
+        "CVE-2026-114021",
+        "CVE-2026-114022",
+        "CVE-2026-114023",
+        "CVE-2026-114025",
         "CVE-2026-20648",
         "CVE-2026-20649",
         "CVE-2026-28864",
@@ -3750,7 +3756,7 @@
     },
     {
       "year": 2026,
-      "macos_security_cves": 963,
+      "macos_security_cves": 969,
       "partial_year": true,
       "through_month": "2026-11"
     }
