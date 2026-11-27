@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ransomware.live victim claims discovered by month, worldwide and in Australia. Claims are not verified breaches.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Patch Watch — Ransomware victim claims</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="trend.css">
+  <script src="themes.js" defer></script>
+  <script src="ransomware.js" defer></script>
+</head>
+<body>
+<main class="shell">
+  <nav class="site-nav" aria-label="Patch Watch sections">
+    <a href="index.html">Vendor dashboard</a>
+    <a href="nvd.html">NVD global</a>
+    <a href="kev.html">CISA KEV</a>
+    <a href="ransomware.html" aria-current="page">Ransomware claims</a>
+    <a href="notes.html">Monthly Notes</a>
+  </nav>
+  <div class="retro-only retro-marquee" aria-hidden="true"><span>*** PATCHWATCH 90 *** RANSOMWARE CLAIM DISCOVERY TRACKER ***</span></div>
+  <header class="hero">
+    <div>
+      <div class="hero-topline">
+        <p class="eyebrow">Ransomware.live claims monitoring</p>
+        <label class="theme-control" for="theme-select">
+          <span class="theme-control-label">Display</span>
+          <select id="theme-select" aria-label="Select display theme">
+            <option value="light">Light</option><option value="dark">Dark</option><option value="patchwatch90">PatchWatch 90</option>
+          </select>
+        </label>
+      </div>
+      <h1>Ransomware victim claims</h1>
+      <p class="lede">Claims discovered on ransomware group leak sites, as recorded by Ransomware.live. These are <strong>not verified breaches</strong>, confirmed incidents or unique organisations.</p>
+      <p class="view-boundary-note"><strong>Not included in All:</strong> This activity measure is different from the vulnerability counts on the vendor dashboard.</p>
+    </div>
+    <section class="latest-card" aria-labelledby="latest-title">
+      <p id="latest-title" class="card-label">Latest discovery month</p>
+      <p id="latest-month" class="latest-month">—</p>
+      <p id="latest-count" class="latest-count">—</p>
+      <p id="latest-note" class="card-note">Victim claims discovered</p>
+    </section>
+  </header>
+  <section class="chart-card" aria-labelledby="monthly-heading">
+    <div class="section-heading">
+      <div><p class="eyebrow">Reported discovery month (UTC)</p><h2 id="monthly-heading">Month by month</h2></div>
+      <label class="comparison-control" for="claims-region"><span>Show</span>
+        <select id="claims-region" aria-label="Choose ransomware claim region">
+          <option value="worldwide">Worldwide</option>
+          <option value="australia">Australia</option>
+          <option value="unknown_country">Country unknown</option>
+        </select>
+      </label>
+    </div>
+    <p id="monthly-summary" class="section-note" aria-live="polite">Loading claim data…</p>
+    <div id="monthly-chart" class="chart-wrap" aria-live="polite"></div>
+  </section>
+  <section class="chart-card" aria-labelledby="record-heading">
+    <div class="section-heading"><div><p class="eyebrow">Observed records only</p><h2 id="record-heading">Monthly source counts</h2></div></div>
+    <div class="claim-table-scroll">
+      <table class="claim-data-table">
+        <thead><tr><th scope="col">UTC month</th><th scope="col">Worldwide</th><th scope="col">Australia</th><th scope="col">Unknown country</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="claims-table"></tbody>
+      </table>
+    </div>
+  </section>
+  <section class="method-card" aria-labelledby="method-heading">
+    <h2 id="method-heading">What the number means</h2>
+    <p>A claim is one source-distinct Ransomware.live victim listing, identified by its source listing URL and grouped by the UTC month of its <code>discovered</code> timestamp. Repeated copies of the same listing count once. Separate claims about the same organisation can count separately.</p>
+    <p>Country is the source's country classification, not independent verification of location. Unknown-country claims remain in the worldwide count. Missing months are not zero. The latest month may be incomplete, and historical figures can change when source data is updated.</p>
+    <p>Source: <a href="https://www.ransomware.live/">Ransomware.live</a> — aggregated from its API v2. Individual victim details are not retained in this dataset.</p>
+  </section>
+  <footer><p>Data last generated <time id="generated-date">—</time>. Patch Watch is an experimental visualisation project.</p></footer>
+</main>
+<noscript><p class="noscript">JavaScript is needed to render the claim charts.</p></noscript>
+</body>
+</html>

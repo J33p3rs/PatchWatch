@@ -648,3 +648,9 @@ footer p { margin-bottom: 0; }
 @keyframes christmas-pixel-twinkle {
   50% { opacity: .72; }
 }
+
+/* Standalone ransomware-claim table; no inline styles under the site CSP. */
+.claim-table-scroll { overflow-x: auto; }
+.claim-data-table { width: 100%; border-collapse: collapse; text-align: left; }
+.claim-data-table th, .claim-data-table td { padding: .65rem .75rem; border-bottom: 1px solid var(--border, #aaa); white-space: nowrap; }
+.claim-data-table th { font-weight: 700; }

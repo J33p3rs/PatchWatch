@@ -1,6 +1,6 @@
 # Patch Watch
 
-A lightweight visualisation of vendor/platform vulnerability disclosure volume plus separate global NVD and CISA KEV views.
+A lightweight visualisation of vendor/platform vulnerability disclosure volume plus separate global NVD, CISA KEV and ransomware victim-claim views.
 
 Patch Watch currently includes a vendor/platform dashboard with:
 
@@ -32,3 +32,8 @@ Chrome release chronology is derived from the original Google Chrome Releases re
 Firefox uses Mozilla's own MFSA announcement chronology. CVEs repeated across normal Firefox and supported Firefox ESR advisories in the same month are counted once within the Firefox series; Firefox-for-iOS-only and Firefox-for-Android-only advisories are excluded.
 
 The site keeps unlike metrics explicit rather than treating different patch, disclosure and global-index processes as directly equivalent. The All total is an operational vendor/platform comparison measure, not a globally deduplicated vulnerability count.
+
+
+## Ransomware victim-claim view
+
+The separate [Ransomware claims](ransomware.html) section reports source-distinct victim listings discovered by UTC month using Ransomware.live API v2. Charts offer worldwide, Australia and unknown-country views. Duplicate source URLs are deduplicated per month. Claims are **not independently verified breaches**, unique organisations, or confirmed incidents, and are excluded from the vendor `All` vulnerability metric. Missing months mean no validated observation rather than zero. The most recent month is incomplete. No victim-level source material is published in the compact dataset.
