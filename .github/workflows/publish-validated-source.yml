@@ -320,7 +320,7 @@ jobs:
             app.js nvd.js kev.js ransomware.js notes.js themes.js chart-scroll.js bar-selection.js \
             style.css trend.css bar-selection.css notes.css \
             data/patches.json data/fortinet.json data/ios.json data/macos.json \
-            data/chrome.json data/firefox.json data/nvd.json data/kev.json data/ransomware.json data/linux-kernel.json data/notes.json; do
+            data/chrome.json data/firefox.json data/nvd.json data/kev.json data/ransomware.json data/linux-kernel.json data/oracle.json data/notes.json; do
             require_regular_source "$path"
             mkdir -p "publish/$(dirname "$path")"
             cp "source/PatchWatch/$path" "publish/$path"
@@ -346,6 +346,7 @@ jobs:
           data/macos.json
           data/notes.json
           data/nvd.json
+          data/oracle.json
           data/patches.json
           data/ransomware.json
           index.html
