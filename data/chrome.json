@@ -2,7 +2,7 @@
   "metadata": {
     "vendor": "Google",
     "product": "Chrome Desktop Stable",
-    "generated": "2026-11-22",
+    "generated": "2026-11-29",
     "metric": "Unique Chrome CNA CVEs first referenced by Google Chrome Desktop Stable releases in each calendar month",
     "metric_label": "Chrome release CVEs",
     "source": "CVEProject/cvelistV5 with Google Chrome Releases references",
@@ -5112,7 +5112,7 @@
     },
     {
       "month": "2026-11",
-      "chrome_release_cves": 506,
+      "chrome_release_cves": 507,
       "cves": [
         "CVE-2026-121029",
         "CVE-2026-121030",
@@ -5619,7 +5619,8 @@
         "CVE-2026-131103",
         "CVE-2026-131104",
         "CVE-2026-131105",
-        "CVE-2026-131106"
+        "CVE-2026-131106",
+        "CVE-2026-134401"
       ]
     }
   ],
@@ -5646,7 +5647,7 @@
     },
     {
       "year": 2026,
-      "chrome_release_cves": 4174,
+      "chrome_release_cves": 4175,
       "partial_year": true,
       "through_month": "2026-11"
     }

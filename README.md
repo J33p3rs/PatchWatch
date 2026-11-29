@@ -10,7 +10,10 @@ Patch Watch currently includes a vendor/platform dashboard with:
 - **iOS** — unique CVEs documented across Apple iOS security advisories released in each calendar month;
 - **macOS** — unique CVEs documented across Apple macOS security advisories released in each calendar month;
 - **Chrome** — unique public Chrome CNA CVEs attributed to their first referenced Google Chrome Desktop Stable release month; and
-- **Firefox** — unique CVEs documented across Mozilla Firefox desktop and Firefox ESR security advisories announced in each calendar month.
+- **Firefox** — unique CVEs documented across Mozilla Firefox desktop and Firefox ESR security advisories announced in each calendar month; and
+- **Oracle** — distinct CVEs attributed to their earliest confirmed Oracle CPU, CSPU or Security Alert occurrence in the tracked history. CVE identifier years do not dictate advisory dates. Historical Oracle mapping dates override repeated cumulative entries, and previously unmapped CVEs explicitly appearing in a risk matrix use their earliest confirmed observation month. This does not guarantee the first-ever Oracle fix.
+
+Oracle's monthly chart displays only the confirmed advisory months (January 2024 onwards). Other calendar months are omitted, **not assumed to be zero**. Its annual totals are labelled **observed** because they sum the confirmed months only. Oracle is excluded from the combined All metric because its counting method differs from other series. NVD/KEV comparison selectors can display Oracle's relative 12-month rolling trend across observed months, which is not a contiguous-calendar-month average.
 
 Horizontally scrollable charts open at their **most recent/right-most data** on first render while retaining normal scrolling back through older history.
 

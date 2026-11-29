@@ -118,6 +118,26 @@ const VENDORS = {
       "Standard and ESR advisories in the same month are unioned by CVE ID, so the same vulnerability is counted once within the Firefox series. Firefox-for-iOS-only and Firefox-for-Android-only advisories are excluded.",
     ],
   },
+  oracle: {
+    label: "Oracle",
+    dataUrl: "data/oracle.json",
+    valueKey: "oracle_first_observed_cves",
+    includeInAll: false,
+    eyebrow: "Oracle security advisories",
+    lede: "Distinct CVEs at their earliest confirmed Oracle CPU, CSPU or Security Alert occurrence in the monitored release series.",
+    latestTitle: "Latest advisory month",
+    latestNote: "first-observed Oracle advisory CVEs",
+    valueDescription: "Oracle first-observed CVEs",
+    monthlyAria: "Bar chart of distinct CVEs first confirmed in Oracle security advisories each month",
+    annualAria: "Bar chart of distinct first-observed Oracle advisory CVEs per calendar year",
+    averageSuffix: "first-observed Oracle CVEs per observed release month.",
+    strongText: "first-observed Oracle advisory CVEs",
+    method: [
+      "Each distinct CVE is counted in its earliest confirmed Oracle CPU, CSPU or Security Alert month. The historical and current CVE-to-advisory maps, plus verified original Security Alert dates, take precedence over later cumulative appearances.",
+      "For an older CVE not in Oracle's mapping archives but explicitly listed in a monitored risk matrix, its first observed advisory month is used; the identifier's year is never used to date the patch. For example, CVE-2014-3643 is first confirmed in Oracle's July 2026 CPU in this monitored series. This does not prove it was Oracle's first-ever patch.",
+      "A CVE appearing in later advisories is not counted again in this distinct-CVE series. Months with no indexed Oracle advisory are shown as zero only after the source inventory is validated; the latest calendar year may be partial. Oracle is initially excluded from the cross-vendor All sum because this first-observed-advisory metric differs from other vendors' counting models."
+    ],
+  },
   linux: {
     label: "Linux kernel",
     dataUrl: "data/linux-kernel.json",
@@ -466,12 +486,12 @@ function renderView(view) {
   document.querySelector("#latest-month").textContent = formatMonth(latest.month);
   document.querySelector("#latest-count").textContent = formatNumber(latest[config.valueKey]);
   document.querySelector("#generated-date").textContent = data.metadata.generated;
-  document.querySelector("#monthly-window-label").textContent = `${data.monthly.length} ${view === "all" ? "common " : ""}months`;
+  document.querySelector("#monthly-window-label").textContent = data.metadata?.observed_release_months_only ? `${data.monthly.length} observed release months (gaps omitted)` : `${data.monthly.length} ${view === "all" ? "common " : ""}months`;
   document.querySelector("#annual-window-label").textContent = `${data.annual.length} calendar years`;
 
   const partialYear = data.annual.findLast((entry) => entry.partial_year);
   const annualNote = document.querySelector("#annual-note");
-  annualNote.textContent = partialYear ? `${partialYear.year} is year-to-date through ${formatMonth(latest.month).split(" ")[0]}.` : "";
+  annualNote.textContent = data.metadata?.observed_release_months_only ? "Oracle annual totals sum confirmed advisory months only. Unobserved calendar months are omitted, never counted as zero." : partialYear ? `${partialYear.year} is year-to-date through ${formatMonth(latest.month).split(" ")[0]}.` : "";
 
   const monthlyItems = data.monthly.map((entry) => ({
     label: formatMonth(entry.month),
@@ -488,7 +508,7 @@ function renderView(view) {
 
   const annualItems = data.annual.map((entry) => ({
     label: String(entry.year),
-    shortLabel: entry.partial_year ? `${entry.year} YTD` : String(entry.year),
+    shortLabel: data.metadata?.observed_release_months_only ? `${entry.year} obs.` : entry.partial_year ? `${entry.year} YTD` : String(entry.year),
     value: entry[config.valueKey],
     partial: Boolean(entry.partial_year),
   }));

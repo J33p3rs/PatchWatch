@@ -12,6 +12,7 @@ const COMPARISON_SERIES = {
   chrome: { label: "Chrome", dataUrl: "data/chrome.json", valueKey: "chrome_release_cves" },
   firefox: { label: "Firefox", dataUrl: "data/firefox.json", valueKey: "firefox_security_cves" },
   linux: { label: "Linux kernel", dataUrl: "data/linux-kernel.json", valueKey: "linux_kernel_cna_cves" },
+  oracle: { label: "Oracle", dataUrl: "data/oracle.json", valueKey: "oracle_first_observed_cves" },
 };
 
 const VALID_COMPARISONS = new Set(Object.keys(COMPARISON_SERIES));

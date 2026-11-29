@@ -1,0 +1,142 @@
+{
+  "metadata": {
+    "vendor": "Oracle",
+    "generated": "2026-11-29",
+    "metric": "Distinct CVEs attributed to earliest confirmed Oracle CPU, CSPU or Security Alert advisory occurrence",
+    "metric_label": "Oracle first-observed advisory CVEs",
+    "source": "Oracle first-party security advisories and CVE-to-advisory mapping",
+    "source_url": "https://www.oracle.com/security-alerts/",
+    "coverage": "2024-01 through 2026-11",
+    "source_validation_commit": "f810468d685fac1c59ed9a50fca620d0f9223cd6",
+    "source_validation_run": 46229359677,
+    "include_in_all": false,
+    "view_group": "vendor",
+    "observed_release_months_only": true,
+    "unobserved_calendar_months": [
+      "2024-02",
+      "2024-03",
+      "2024-05",
+      "2024-06",
+      "2024-08",
+      "2024-09",
+      "2024-12",
+      "2025-02",
+      "2025-03",
+      "2025-05",
+      "2025-06",
+      "2025-08",
+      "2025-09",
+      "2025-11",
+      "2025-12",
+      "2026-02"
+    ],
+    "notes": [
+      "Shows only months with independently reconciled advisory CVE counts; absent months are not represented as zero. Annual sums cover observed release months, not all calendar months.",
+      "Older CVE identifier years do not determine Oracle patch/advisory months. Historical mapping and original alerts take precedence; unmatched risk-matrix CVEs count in their earliest confirmed monitored advisory.",
+      "CVE-2014-3643 is first confirmed in the July 2026 Enterprise Manager risk matrix; this is a first-observed occurrence, not proof of its first-ever Oracle fix.",
+      "Later cumulative advisory mentions do not add repeated CVE counts.",
+      "Excluded from cross-vendor All due to different methodology."
+    ]
+  },
+  "monthly": [
+    {
+      "month": "2024-01",
+      "oracle_first_observed_cves": 158
+    },
+    {
+      "month": "2024-04",
+      "oracle_first_observed_cves": 222
+    },
+    {
+      "month": "2024-07",
+      "oracle_first_observed_cves": 129
+    },
+    {
+      "month": "2024-10",
+      "oracle_first_observed_cves": 199
+    },
+    {
+      "month": "2024-11",
+      "oracle_first_observed_cves": 1
+    },
+    {
+      "month": "2025-01",
+      "oracle_first_observed_cves": 168
+    },
+    {
+      "month": "2025-04",
+      "oracle_first_observed_cves": 164
+    },
+    {
+      "month": "2025-07",
+      "oracle_first_observed_cves": 128
+    },
+    {
+      "month": "2025-10",
+      "oracle_first_observed_cves": 181
+    },
+    {
+      "month": "2026-01",
+      "oracle_first_observed_cves": 146
+    },
+    {
+      "month": "2026-03",
+      "oracle_first_observed_cves": 1
+    },
+    {
+      "month": "2026-04",
+      "oracle_first_observed_cves": 298
+    },
+    {
+      "month": "2026-05",
+      "oracle_first_observed_cves": 54
+    },
+    {
+      "month": "2026-06",
+      "oracle_first_observed_cves": 248
+    },
+    {
+      "month": "2026-07",
+      "oracle_first_observed_cves": 1315
+    },
+    {
+      "month": "2026-08",
+      "oracle_first_observed_cves": 937
+    },
+    {
+      "month": "2026-09",
+      "oracle_first_observed_cves": 743
+    },
+    {
+      "month": "2026-10",
+      "oracle_first_observed_cves": 1523
+    },
+    {
+      "month": "2026-11",
+      "oracle_first_observed_cves": 806
+    }
+  ],
+  "annual": [
+    {
+      "year": 2024,
+      "oracle_first_observed_cves": 709,
+      "partial_year": true,
+      "observed_release_months": 5,
+      "through_month": "2024-11"
+    },
+    {
+      "year": 2025,
+      "oracle_first_observed_cves": 641,
+      "partial_year": true,
+      "observed_release_months": 4,
+      "through_month": "2025-10"
+    },
+    {
+      "year": 2026,
+      "oracle_first_observed_cves": 6071,
+      "partial_year": true,
+      "observed_release_months": 10,
+      "through_month": "2026-11"
+    }
+  ]
+}
