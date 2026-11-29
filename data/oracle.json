@@ -6,13 +6,28 @@
     "metric_label": "Oracle first-observed advisory CVEs",
     "source": "Oracle first-party security advisories and CVE-to-advisory mapping",
     "source_url": "https://www.oracle.com/security-alerts/",
-    "coverage": "2024-01 through 2026-11",
-    "source_validation_commit": "f810468d685fac1c59ed9a50fca620d0f9223cd6",
-    "source_validation_run": 46229359677,
+    "coverage": "2021-12 through 2026-11",
+    "source_validation_commit": "0cd70a784d2ba6a03b0db1f3231caa0b98fe4eeb",
+    "source_validation_run": 46232406264,
     "include_in_all": false,
     "view_group": "vendor",
-    "observed_release_months_only": true,
-    "unobserved_calendar_months": [
+    "observed_release_months_only": false,
+    "verified_zero_release_months": [
+      "2022-02",
+      "2022-03",
+      "2022-06",
+      "2022-08",
+      "2022-09",
+      "2022-11",
+      "2022-12",
+      "2023-02",
+      "2023-03",
+      "2023-05",
+      "2023-06",
+      "2023-08",
+      "2023-09",
+      "2023-11",
+      "2023-12",
       "2024-02",
       "2024-03",
       "2024-05",
@@ -30,8 +45,9 @@
       "2025-12",
       "2026-02"
     ],
+    "unobserved_calendar_months": [],
     "notes": [
-      "Shows only months with independently reconciled advisory CVE counts; absent months are not represented as zero. Annual sums cover observed release months, not all calendar months.",
+      "Every calendar month is shown; zero means no newly first-confirmed CVE after checking the official CPU/CSPU and Security Alert inventories; never a failed source retrieval.",
       "Older CVE identifier years do not determine Oracle patch/advisory months. Historical mapping and original alerts take precedence; unmatched risk-matrix CVEs count in their earliest confirmed monitored advisory.",
       "CVE-2014-3643 is first confirmed in the July 2026 Enterprise Manager risk matrix; this is a first-observed occurrence, not proof of its first-ever Oracle fix.",
       "Later cumulative advisory mentions do not add repeated CVE counts.",
@@ -40,16 +56,140 @@
   },
   "monthly": [
     {
+      "month": "2021-12",
+      "oracle_first_observed_cves": 2
+    },
+    {
+      "month": "2022-01",
+      "oracle_first_observed_cves": 238
+    },
+    {
+      "month": "2022-02",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2022-03",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2022-04",
+      "oracle_first_observed_cves": 230
+    },
+    {
+      "month": "2022-05",
+      "oracle_first_observed_cves": 1
+    },
+    {
+      "month": "2022-06",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2022-07",
+      "oracle_first_observed_cves": 194
+    },
+    {
+      "month": "2022-08",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2022-09",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2022-10",
+      "oracle_first_observed_cves": 144
+    },
+    {
+      "month": "2022-11",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2022-12",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2023-01",
+      "oracle_first_observed_cves": 157
+    },
+    {
+      "month": "2023-02",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2023-03",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2023-04",
+      "oracle_first_observed_cves": 178
+    },
+    {
+      "month": "2023-05",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2023-06",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2023-07",
+      "oracle_first_observed_cves": 155
+    },
+    {
+      "month": "2023-08",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2023-09",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2023-10",
+      "oracle_first_observed_cves": 145
+    },
+    {
+      "month": "2023-11",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2023-12",
+      "oracle_first_observed_cves": 0
+    },
+    {
       "month": "2024-01",
       "oracle_first_observed_cves": 158
+    },
+    {
+      "month": "2024-02",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2024-03",
+      "oracle_first_observed_cves": 0
     },
     {
       "month": "2024-04",
       "oracle_first_observed_cves": 222
     },
     {
+      "month": "2024-05",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2024-06",
+      "oracle_first_observed_cves": 0
+    },
+    {
       "month": "2024-07",
       "oracle_first_observed_cves": 129
+    },
+    {
+      "month": "2024-08",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2024-09",
+      "oracle_first_observed_cves": 0
     },
     {
       "month": "2024-10",
@@ -60,24 +200,64 @@
       "oracle_first_observed_cves": 1
     },
     {
+      "month": "2024-12",
+      "oracle_first_observed_cves": 0
+    },
+    {
       "month": "2025-01",
       "oracle_first_observed_cves": 168
+    },
+    {
+      "month": "2025-02",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2025-03",
+      "oracle_first_observed_cves": 0
     },
     {
       "month": "2025-04",
       "oracle_first_observed_cves": 164
     },
     {
+      "month": "2025-05",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2025-06",
+      "oracle_first_observed_cves": 0
+    },
+    {
       "month": "2025-07",
       "oracle_first_observed_cves": 128
+    },
+    {
+      "month": "2025-08",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2025-09",
+      "oracle_first_observed_cves": 0
     },
     {
       "month": "2025-10",
       "oracle_first_observed_cves": 181
     },
     {
+      "month": "2025-11",
+      "oracle_first_observed_cves": 0
+    },
+    {
+      "month": "2025-12",
+      "oracle_first_observed_cves": 0
+    },
+    {
       "month": "2026-01",
       "oracle_first_observed_cves": 146
+    },
+    {
+      "month": "2026-02",
+      "oracle_first_observed_cves": 0
     },
     {
       "month": "2026-03",
@@ -118,24 +298,45 @@
   ],
   "annual": [
     {
+      "year": 2021,
+      "oracle_first_observed_cves": 2,
+      "partial_year": true,
+      "observed_release_months": 1,
+      "through_month": "2021-12"
+    },
+    {
+      "year": 2022,
+      "oracle_first_observed_cves": 807,
+      "partial_year": false,
+      "observed_release_months": 12,
+      "through_month": "2022-12"
+    },
+    {
+      "year": 2023,
+      "oracle_first_observed_cves": 635,
+      "partial_year": false,
+      "observed_release_months": 12,
+      "through_month": "2023-12"
+    },
+    {
       "year": 2024,
       "oracle_first_observed_cves": 709,
-      "partial_year": true,
-      "observed_release_months": 5,
-      "through_month": "2024-11"
+      "partial_year": false,
+      "observed_release_months": 12,
+      "through_month": "2024-12"
     },
     {
       "year": 2025,
       "oracle_first_observed_cves": 641,
-      "partial_year": true,
-      "observed_release_months": 4,
-      "through_month": "2025-10"
+      "partial_year": false,
+      "observed_release_months": 12,
+      "through_month": "2025-12"
     },
     {
       "year": 2026,
       "oracle_first_observed_cves": 6071,
       "partial_year": true,
-      "observed_release_months": 10,
+      "observed_release_months": 11,
       "through_month": "2026-11"
     }
   ]

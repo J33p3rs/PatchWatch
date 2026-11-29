@@ -3,9 +3,9 @@
     "source": "CISA Known Exploited Vulnerabilities catalog",
     "source_repository": "https://github.com/cisagov/kev-data",
     "source_branch": "develop",
-    "catalog_version": "2026.11.20",
-    "catalog_date_released": "2026-11-20T17:48:39.1516Z",
-    "generated": "2026-11-22",
+    "catalog_version": "2026.11.27",
+    "catalog_date_released": "2026-11-27T18:03:12.5733Z",
+    "generated": "2026-11-29",
     "metric": "CVEs added to CISA KEV per calendar month, grouped by dateAdded",
     "coverage_start": "2021-11",
     "coverage_end": "2026-11",
@@ -16269,7 +16269,7 @@
     },
     {
       "month": "2026-11",
-      "kev_added_cves": 24,
+      "kev_added_cves": 42,
       "cves": [
         {
           "cve_id": "CVE-2026-119977",
@@ -16422,7 +16422,7 @@
           "vulnerability_name": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
           "date_added": "2026-11-18",
           "due_date": "2026-11-21",
-          "known_ransomware_campaign_use": "Unknown"
+          "known_ransomware_campaign_use": "Known"
         },
         {
           "cve_id": "CVE-2026-40217",
@@ -16486,6 +16486,168 @@
           "date_added": "2026-11-20",
           "due_date": "2026-11-23",
           "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-133968",
+          "vendor_project": "Project MONAI",
+          "product": "MONAI Label",
+          "vulnerability_name": "Project MONAI MONAI Label Path Traversal Vulnerability",
+          "date_added": "2026-11-23",
+          "due_date": "2026-11-26",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-134624",
+          "vendor_project": "N-able",
+          "product": "MailAssure",
+          "vulnerability_name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+          "date_added": "2026-11-23",
+          "due_date": "2026-11-26",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-131914",
+          "vendor_project": "Idunno",
+          "product": "AntiCsrf",
+          "vulnerability_name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+          "date_added": "2026-11-24",
+          "due_date": "2026-11-27",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-132165",
+          "vendor_project": "Drupal",
+          "product": "Core",
+          "vulnerability_name": "Drupal Core Remote Code Execution Vulnerability",
+          "date_added": "2026-11-24",
+          "due_date": "2026-11-27",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-132224",
+          "vendor_project": "Optimizely",
+          "product": "Web Experimentation",
+          "vulnerability_name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+          "date_added": "2026-11-24",
+          "due_date": "2026-11-27",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2023-25914",
+          "vendor_project": "Danfoss",
+          "product": "AK-SM 800A Series",
+          "vulnerability_name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+          "date_added": "2026-11-25",
+          "due_date": "2026-11-28",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2023-25915",
+          "vendor_project": "Danfoss",
+          "product": "AK-SM 800A Series",
+          "vulnerability_name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+          "date_added": "2026-11-25",
+          "due_date": "2026-11-28",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2025-41450",
+          "vendor_project": "Danfoss",
+          "product": "AK-SM 800A Series",
+          "vulnerability_name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+          "date_added": "2026-11-25",
+          "due_date": "2026-12-09",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-103406",
+          "vendor_project": "Hewlett Packard Enterprise (HPE)",
+          "product": "Juniper Session Smart Conductor and Session Smart Router",
+          "vulnerability_name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+          "date_added": "2026-11-25",
+          "due_date": "2026-11-28",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-133275",
+          "vendor_project": "Mitel",
+          "product": "MiCollab",
+          "vulnerability_name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+          "date_added": "2026-11-25",
+          "due_date": "2026-11-28",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-133303",
+          "vendor_project": "Mitel",
+          "product": "MiCollab",
+          "vulnerability_name": "Mitel MiCollab XML Injection Vulnerability",
+          "date_added": "2026-11-25",
+          "due_date": "2026-11-28",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-133311",
+          "vendor_project": "Mitel",
+          "product": "MiCollab",
+          "vulnerability_name": "Mitel MiCollab Weak Authentication Vulnerability",
+          "date_added": "2026-11-25",
+          "due_date": "2026-12-09",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-133323",
+          "vendor_project": "Mitel",
+          "product": "MiCollab",
+          "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability",
+          "date_added": "2026-11-25",
+          "due_date": "2026-11-28",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-133324",
+          "vendor_project": "Mitel",
+          "product": "MiCollab",
+          "vulnerability_name": "Mitel MiCollab Not Failing Securely Vulnerability",
+          "date_added": "2026-11-25",
+          "due_date": "2026-11-28",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-133469",
+          "vendor_project": "Vates",
+          "product": "Xen Orchestra",
+          "vulnerability_name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+          "date_added": "2026-11-25",
+          "due_date": "2026-11-28",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-120705",
+          "vendor_project": "OSGeo",
+          "product": "GeoServer",
+          "vulnerability_name": "OSGeo GeoServer XML Injection Vulnerability",
+          "date_added": "2026-11-27",
+          "due_date": "2026-11-30",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-129243",
+          "vendor_project": "OSGeo",
+          "product": "GeoServer",
+          "vulnerability_name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+          "date_added": "2026-11-27",
+          "due_date": "2026-11-30",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-136716",
+          "vendor_project": "Drupal",
+          "product": "Core",
+          "vulnerability_name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+          "date_added": "2026-11-27",
+          "due_date": "2026-11-30",
+          "known_ransomware_campaign_use": "Unknown"
         }
       ]
     }
@@ -16513,7 +16675,7 @@
     },
     {
       "year": 2026,
-      "kev_added_cves": 306,
+      "kev_added_cves": 324,
       "partial_year": true
     }
   ]

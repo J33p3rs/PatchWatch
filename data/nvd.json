@@ -2,7 +2,7 @@
   "metadata": {
     "source": "National Vulnerability Database (NVD) CVE API 2.0",
     "source_url": "https://nvd.nist.gov/developers/vulnerabilities",
-    "generated": "2026-11-22",
+    "generated": "2026-11-29",
     "coverage": "2021-12 through 2026-11",
     "metric": "Non-rejected CVEs published in NVD per calendar month",
     "metric_label": "NVD published CVEs",
@@ -241,15 +241,15 @@
     },
     {
       "month": "2026-09",
-      "nvd_published_cves": 14927
+      "nvd_published_cves": 14926
     },
     {
       "month": "2026-10",
-      "nvd_published_cves": 17051
+      "nvd_published_cves": 17050
     },
     {
       "month": "2026-11",
-      "nvd_published_cves": 12521
+      "nvd_published_cves": 15485
     }
   ],
   "annual": [
@@ -275,7 +275,7 @@
     },
     {
       "year": 2026,
-      "nvd_published_cves": 102365,
+      "nvd_published_cves": 105327,
       "partial_year": true
     }
   ]

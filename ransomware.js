@@ -120,8 +120,18 @@
       $("latest-note").textContent = latest.partial_month ? "Worldwide victim claims · partial month" : "Worldwide victim claims";
       const generated = new Date(data.metadata.generated);
       if (!Number.isNaN(generated.valueOf())) $("generated-date").textContent = generated.toLocaleString("en-AU",{timeZone:"UTC",dateStyle:"medium",timeStyle:"short"})+" UTC";
+      const sourceSelect = $("breach-source");
+      const sourceNote = $("breach-source-note");
+      const setSourceView = () => {
+        const source = sourceSelect.value === "ransomware-live" ? "ransomware-live" : "all";
+        sourceNote.textContent = source === "all"
+          ? "All currently includes Ransomware.live only; it is not an independently deduplicated multi-source total."
+          : "Showing Ransomware.live victim claims only. Claims are not verified breaches.";
+        renderChart(data.monthly, Object.hasOwn(REGIONS, $("claims-region").value) ? $("claims-region").value : "worldwide");
+      };
+      sourceSelect.addEventListener("change", setSourceView);
       renderTable(data.monthly);
-      renderChart(data.monthly, $("claims-region").value);
+      setSourceView();
       $("claims-region").addEventListener("change", () => renderChart(data.monthly, Object.hasOwn(REGIONS,$("claims-region").value)?$("claims-region").value:"worldwide"));
     } catch (error) {
       $("monthly-summary").textContent = "Claims data unavailable. Please check the source collection status.";

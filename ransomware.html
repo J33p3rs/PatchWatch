@@ -6,7 +6,7 @@
   <meta name="description" content="Ransomware.live victim claims discovered by month, worldwide and in Australia. Claims are not verified breaches.">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>Patch Watch — Ransomware victim claims</title>
+  <title>Patch Watch — Breach data</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="trend.css">
   <script src="themes.js" defer></script>
@@ -18,14 +18,14 @@
     <a href="index.html">Vendor dashboard</a>
     <a href="nvd.html">NVD global</a>
     <a href="kev.html">CISA KEV</a>
-    <a href="ransomware.html" aria-current="page">Ransomware claims</a>
+    <a href="ransomware.html" aria-current="page">Breach data</a>
     <a href="notes.html">Monthly Notes</a>
   </nav>
-  <div class="retro-only retro-marquee" aria-hidden="true"><span>*** PATCHWATCH 90 *** RANSOMWARE CLAIM DISCOVERY TRACKER ***</span></div>
+  <div class="retro-only retro-marquee" aria-hidden="true"><span>*** PATCHWATCH 90 *** BREACH DATA TRACKER ***</span></div>
   <header class="hero">
     <div>
       <div class="hero-topline">
-        <p class="eyebrow">Ransomware.live claims monitoring</p>
+        <p class="eyebrow">Reported breach and ransomware activity</p>
         <label class="theme-control" for="theme-select">
           <span class="theme-control-label">Display</span>
           <select id="theme-select" aria-label="Select display theme">
@@ -33,8 +33,15 @@
           </select>
         </label>
       </div>
-      <h1>Ransomware victim claims</h1>
-      <p class="lede">Claims discovered on ransomware group leak sites, as recorded by Ransomware.live. These are <strong>not verified breaches</strong>, confirmed incidents or unique organisations.</p>
+      <h1>Breach data</h1>
+      <p class="lede">Source-reported breach and ransomware activity. Currently, the only data source is Ransomware.live's victim claims. These are <strong>not verified breaches</strong>, confirmed incidents or unique organisations.</p>
+      <label class="comparison-control" for="breach-source"><span>Source</span>
+        <select id="breach-source" aria-label="Choose breach data source">
+          <option value="all">All</option>
+          <option value="ransomware-live">Ransomware.live</option>
+        </select>
+      </label>
+      <p class="section-note" id="breach-source-note">All currently includes Ransomware.live only; it is not an independently deduplicated multi-source total.</p>
       <p class="view-boundary-note"><strong>Not included in All:</strong> This activity measure is different from the vulnerability counts on the vendor dashboard.</p>
     </div>
     <section class="latest-card" aria-labelledby="latest-title">

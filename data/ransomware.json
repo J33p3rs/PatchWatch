@@ -3,11 +3,53 @@
     "source": "Ransomware.live API v2",
     "source_url": "https://api.ransomware.live/v2",
     "metric": "Distinct source victim claims by UTC discovery month (not verified breaches or unique organisations)",
-    "generated": "2026-11-28T08:56:05.836749+00:00",
+    "generated": "2026-11-29T08:49:47.749374+00:00",
     "include_in_all": false,
     "view_group": "ransomware"
   },
   "monthly": [
+    {
+      "month": "2025-04",
+      "worldwide": 413,
+      "australia": 8,
+      "unknown_country": 14,
+      "partial_month": false
+    },
+    {
+      "month": "2025-05",
+      "worldwide": 333,
+      "australia": 4,
+      "unknown_country": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2025-06",
+      "worldwide": 367,
+      "australia": 11,
+      "unknown_country": 13,
+      "partial_month": false
+    },
+    {
+      "month": "2025-07",
+      "worldwide": 365,
+      "australia": 5,
+      "unknown_country": 27,
+      "partial_month": false
+    },
+    {
+      "month": "2025-08",
+      "worldwide": 362,
+      "australia": 9,
+      "unknown_country": 18,
+      "partial_month": false
+    },
+    {
+      "month": "2025-09",
+      "worldwide": 441,
+      "australia": 5,
+      "unknown_country": 19,
+      "partial_month": false
+    },
     {
       "month": "2025-10",
       "worldwide": 662,
@@ -101,9 +143,9 @@
     },
     {
       "month": "2026-11",
-      "worldwide": 1069,
+      "worldwide": 1080,
       "australia": 10,
-      "unknown_country": 158,
+      "unknown_country": 159,
       "partial_month": true
     }
   ]

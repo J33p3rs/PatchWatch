@@ -130,7 +130,7 @@ const VENDORS = {
     valueDescription: "Oracle first-observed CVEs",
     monthlyAria: "Bar chart of distinct CVEs first confirmed in Oracle security advisories each month",
     annualAria: "Bar chart of distinct first-observed Oracle advisory CVEs per calendar year",
-    averageSuffix: "first-observed Oracle CVEs per observed release month.",
+    averageSuffix: "first-observed Oracle CVEs per calendar month.",
     strongText: "first-observed Oracle advisory CVEs",
     method: [
       "Each distinct CVE is counted in its earliest confirmed Oracle CPU, CSPU or Security Alert month. The historical and current CVE-to-advisory maps, plus verified original Security Alert dates, take precedence over later cumulative appearances.",
@@ -508,7 +508,7 @@ function renderView(view) {
 
   const annualItems = data.annual.map((entry) => ({
     label: String(entry.year),
-    shortLabel: data.metadata?.observed_release_months_only ? `${entry.year} obs.` : entry.partial_year ? `${entry.year} YTD` : String(entry.year),
+    shortLabel: data.metadata?.observed_release_months_only ? `${entry.year} obs.` : entry.partial_year && entry.year !== Number(latest.month.slice(0, 4)) ? `${entry.year} part.` : entry.partial_year ? `${entry.year} YTD` : String(entry.year),
     value: entry[config.valueKey],
     partial: Boolean(entry.partial_year),
   }));
