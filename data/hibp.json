@@ -1,0 +1,792 @@
+{
+  "metadata": {
+    "source": "Have I Been Pwned",
+    "source_url": "https://haveibeenpwned.com/",
+    "generated": "2026-11-30T12:06:21.268341+00:00",
+    "view_group": "breach",
+    "include_in_all": false,
+    "metric": "Verified HIBP breaches by UTC catalogue addition month",
+    "date_basis": "AddedDate",
+    "region": "worldwide",
+    "filters": {
+      "IsVerified": true,
+      "IsFabricated": false,
+      "IsSpamList": false,
+      "IsMalware": false,
+      "IsStealerLog": false
+    },
+    "licence": "HIBP terms and CC BY 4.0 attribution; https://haveibeenpwned.com/TermsOfUse"
+  },
+  "monthly": [
+    {
+      "month": "2013-11",
+      "worldwide": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2013-12",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2014-01",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2014-02",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2014-03",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2014-04",
+      "worldwide": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2014-05",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2014-06",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2014-07",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2014-08",
+      "worldwide": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2014-09",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2014-11",
+      "worldwide": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2015-01",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2015-02",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2015-03",
+      "worldwide": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2015-04",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2015-05",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2015-06",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2015-07",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2015-08",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2015-10",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2015-11",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2015-12",
+      "worldwide": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2016-01",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2016-02",
+      "worldwide": 11,
+      "partial_month": false
+    },
+    {
+      "month": "2016-03",
+      "worldwide": 13,
+      "partial_month": false
+    },
+    {
+      "month": "2016-04",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2016-05",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2016-06",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2016-07",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2016-08",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2016-09",
+      "worldwide": 16,
+      "partial_month": false
+    },
+    {
+      "month": "2016-10",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2016-11",
+      "worldwide": 10,
+      "partial_month": false
+    },
+    {
+      "month": "2016-12",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2017-01",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2017-02",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2017-03",
+      "worldwide": 11,
+      "partial_month": false
+    },
+    {
+      "month": "2017-04",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2017-05",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2017-06",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2017-07",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2017-08",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2017-09",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2017-10",
+      "worldwide": 13,
+      "partial_month": false
+    },
+    {
+      "month": "2017-11",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2017-12",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2018-01",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2018-02",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2018-03",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2018-04",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2018-05",
+      "worldwide": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2018-06",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2018-07",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2018-08",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2018-09",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2018-10",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2018-11",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2018-12",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2019-01",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2019-02",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2019-03",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2019-04",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2019-05",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2019-06",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2019-07",
+      "worldwide": 21,
+      "partial_month": false
+    },
+    {
+      "month": "2019-08",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2019-09",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2019-10",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2019-11",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2019-12",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2020-01",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2020-02",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2020-03",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2020-04",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2020-05",
+      "worldwide": 11,
+      "partial_month": false
+    },
+    {
+      "month": "2020-06",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2020-07",
+      "worldwide": 10,
+      "partial_month": false
+    },
+    {
+      "month": "2020-08",
+      "worldwide": 12,
+      "partial_month": false
+    },
+    {
+      "month": "2020-09",
+      "worldwide": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2020-10",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2020-11",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2020-12",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2021-01",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2021-02",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2021-03",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2021-04",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2021-05",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2021-06",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2021-07",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2021-08",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2021-09",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2021-10",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2021-11",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2021-12",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2022-01",
+      "worldwide": 11,
+      "partial_month": false
+    },
+    {
+      "month": "2022-02",
+      "worldwide": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2022-03",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2022-04",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2022-05",
+      "worldwide": 14,
+      "partial_month": false
+    },
+    {
+      "month": "2022-06",
+      "worldwide": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2022-07",
+      "worldwide": 11,
+      "partial_month": false
+    },
+    {
+      "month": "2022-08",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2022-09",
+      "worldwide": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2022-10",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2022-11",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2022-12",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2023-01",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2023-02",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2023-03",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2023-04",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2023-05",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2023-06",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2023-07",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2023-08",
+      "worldwide": 12,
+      "partial_month": false
+    },
+    {
+      "month": "2023-09",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2023-10",
+      "worldwide": 11,
+      "partial_month": false
+    },
+    {
+      "month": "2023-11",
+      "worldwide": 11,
+      "partial_month": false
+    },
+    {
+      "month": "2023-12",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2024-01",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2024-02",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2024-03",
+      "worldwide": 12,
+      "partial_month": false
+    },
+    {
+      "month": "2024-04",
+      "worldwide": 10,
+      "partial_month": false
+    },
+    {
+      "month": "2024-05",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2024-06",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2024-07",
+      "worldwide": 12,
+      "partial_month": false
+    },
+    {
+      "month": "2024-08",
+      "worldwide": 12,
+      "partial_month": false
+    },
+    {
+      "month": "2024-09",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2024-10",
+      "worldwide": 12,
+      "partial_month": false
+    },
+    {
+      "month": "2024-11",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2024-12",
+      "worldwide": 10,
+      "partial_month": false
+    },
+    {
+      "month": "2025-01",
+      "worldwide": 10,
+      "partial_month": false
+    },
+    {
+      "month": "2025-02",
+      "worldwide": 16,
+      "partial_month": false
+    },
+    {
+      "month": "2025-03",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2025-04",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2025-05",
+      "worldwide": 4,
+      "partial_month": false
+    },
+    {
+      "month": "2025-06",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2025-07",
+      "worldwide": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2025-08",
+      "worldwide": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2025-09",
+      "worldwide": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2025-10",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2025-11",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2025-12",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2026-01",
+      "worldwide": 8,
+      "partial_month": false
+    },
+    {
+      "month": "2026-02",
+      "worldwide": 12,
+      "partial_month": false
+    },
+    {
+      "month": "2026-03",
+      "worldwide": 12,
+      "partial_month": false
+    },
+    {
+      "month": "2026-04",
+      "worldwide": 11,
+      "partial_month": false
+    },
+    {
+      "month": "2026-05",
+      "worldwide": 21,
+      "partial_month": false
+    },
+    {
+      "month": "2026-06",
+      "worldwide": 13,
+      "partial_month": false
+    },
+    {
+      "month": "2026-07",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2026-08",
+      "worldwide": 11,
+      "partial_month": false
+    },
+    {
+      "month": "2026-09",
+      "worldwide": 7,
+      "partial_month": false
+    },
+    {
+      "month": "2026-10",
+      "worldwide": 9,
+      "partial_month": false
+    },
+    {
+      "month": "2026-11",
+      "worldwide": 7,
+      "partial_month": true
+    }
+  ]
+}

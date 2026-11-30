@@ -1,0 +1,1422 @@
+{
+  "metadata": {
+    "source": "VERIS Community Database",
+    "source_url": "https://github.com/vz-risk/VCDB",
+    "generated": "2026-11-30T12:06:25.584307+00:00",
+    "view_group": "breach",
+    "include_in_all": false,
+    "metric": "VCDB recorded disclosures by incident month",
+    "date_basis": "timeline.incident",
+    "date_precision": "month",
+    "eligible_records": 8062,
+    "unknown_incident_month": 2991,
+    "licence": "CC BY-SA 4.0; https://github.com/vz-risk/VCDB/blob/master/LICENSE.txt",
+    "note": "Community-curated selection; not a population-wide breach rate"
+  },
+  "monthly": [
+    {
+      "month": "1971-03",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2002-04",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2003-02",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2003-04",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2003-05",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2003-06",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2003-08",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2004-06",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2004-10",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2004-11",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2005-01",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2005-05",
+      "worldwide": 4,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2005-09",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2006-03",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2006-05",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2006-07",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2006-08",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2007-01",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2007-04",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2007-05",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2007-07",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2007-08",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2007-10",
+      "worldwide": 3,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2007-11",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2007-12",
+      "worldwide": 4,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-01",
+      "worldwide": 6,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-02",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-03",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-04",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-05",
+      "worldwide": 3,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-06",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-08",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-09",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-10",
+      "worldwide": 4,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-11",
+      "worldwide": 4,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2008-12",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-01",
+      "worldwide": 4,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-02",
+      "worldwide": 3,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-03",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-04",
+      "worldwide": 4,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-05",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-06",
+      "worldwide": 5,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-07",
+      "worldwide": 3,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-08",
+      "worldwide": 3,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-09",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-10",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-11",
+      "worldwide": 3,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2009-12",
+      "worldwide": 15,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-01",
+      "worldwide": 9,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-02",
+      "worldwide": 10,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-03",
+      "worldwide": 11,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-04",
+      "worldwide": 15,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-05",
+      "worldwide": 20,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-06",
+      "worldwide": 10,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-07",
+      "worldwide": 8,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-08",
+      "worldwide": 16,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-09",
+      "worldwide": 11,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-10",
+      "worldwide": 17,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-11",
+      "worldwide": 20,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2010-12",
+      "worldwide": 16,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-01",
+      "worldwide": 20,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-02",
+      "worldwide": 14,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-03",
+      "worldwide": 23,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-04",
+      "worldwide": 19,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-05",
+      "worldwide": 14,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-06",
+      "worldwide": 25,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-07",
+      "worldwide": 21,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-08",
+      "worldwide": 29,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-09",
+      "worldwide": 21,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-10",
+      "worldwide": 24,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-11",
+      "worldwide": 36,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2011-12",
+      "worldwide": 26,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2012-01",
+      "worldwide": 60,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2012-02",
+      "worldwide": 40,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2012-03",
+      "worldwide": 71,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2012-04",
+      "worldwide": 32,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2012-05",
+      "worldwide": 53,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2012-06",
+      "worldwide": 25,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2012-07",
+      "worldwide": 40,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2012-08",
+      "worldwide": 36,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2012-09",
+      "worldwide": 20,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2012-10",
+      "worldwide": 49,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2012-11",
+      "worldwide": 49,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2012-12",
+      "worldwide": 34,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2013-01",
+      "worldwide": 83,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2013-02",
+      "worldwide": 62,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2013-03",
+      "worldwide": 55,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2013-04",
+      "worldwide": 60,
+      "australia": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2013-05",
+      "worldwide": 88,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2013-06",
+      "worldwide": 41,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2013-07",
+      "worldwide": 46,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2013-08",
+      "worldwide": 45,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2013-09",
+      "worldwide": 50,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2013-10",
+      "worldwide": 58,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2013-11",
+      "worldwide": 49,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2013-12",
+      "worldwide": 37,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2014-01",
+      "worldwide": 27,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2014-02",
+      "worldwide": 39,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2014-03",
+      "worldwide": 42,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2014-04",
+      "worldwide": 39,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2014-05",
+      "worldwide": 32,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2014-06",
+      "worldwide": 41,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2014-07",
+      "worldwide": 20,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2014-08",
+      "worldwide": 26,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2014-09",
+      "worldwide": 30,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2014-10",
+      "worldwide": 30,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2014-11",
+      "worldwide": 25,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2014-12",
+      "worldwide": 17,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2015-01",
+      "worldwide": 29,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2015-02",
+      "worldwide": 26,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2015-03",
+      "worldwide": 28,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2015-04",
+      "worldwide": 32,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2015-05",
+      "worldwide": 33,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2015-06",
+      "worldwide": 33,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2015-07",
+      "worldwide": 42,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2015-08",
+      "worldwide": 31,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2015-09",
+      "worldwide": 34,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2015-10",
+      "worldwide": 40,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2015-11",
+      "worldwide": 36,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2015-12",
+      "worldwide": 44,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2016-01",
+      "worldwide": 40,
+      "australia": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2016-02",
+      "worldwide": 45,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2016-03",
+      "worldwide": 32,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2016-04",
+      "worldwide": 24,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2016-05",
+      "worldwide": 36,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2016-06",
+      "worldwide": 43,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2016-07",
+      "worldwide": 49,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2016-08",
+      "worldwide": 42,
+      "australia": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2016-09",
+      "worldwide": 29,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2016-10",
+      "worldwide": 36,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2016-11",
+      "worldwide": 28,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2016-12",
+      "worldwide": 18,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2017-01",
+      "worldwide": 30,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2017-02",
+      "worldwide": 21,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2017-03",
+      "worldwide": 25,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2017-04",
+      "worldwide": 15,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2017-05",
+      "worldwide": 23,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2017-06",
+      "worldwide": 21,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2017-07",
+      "worldwide": 31,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2017-08",
+      "worldwide": 27,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2017-09",
+      "worldwide": 42,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2017-10",
+      "worldwide": 38,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2017-11",
+      "worldwide": 16,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2017-12",
+      "worldwide": 15,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2018-01",
+      "worldwide": 21,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2018-02",
+      "worldwide": 20,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2018-03",
+      "worldwide": 10,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2018-04",
+      "worldwide": 13,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2018-05",
+      "worldwide": 17,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2018-06",
+      "worldwide": 31,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2018-07",
+      "worldwide": 32,
+      "australia": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2018-08",
+      "worldwide": 4,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2018-09",
+      "worldwide": 5,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2018-10",
+      "worldwide": 7,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2018-11",
+      "worldwide": 8,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2018-12",
+      "worldwide": 5,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2019-01",
+      "worldwide": 6,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2019-02",
+      "worldwide": 8,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2019-03",
+      "worldwide": 11,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2019-04",
+      "worldwide": 14,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2019-05",
+      "worldwide": 19,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2019-06",
+      "worldwide": 18,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2019-07",
+      "worldwide": 23,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2019-08",
+      "worldwide": 18,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2019-09",
+      "worldwide": 21,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2019-10",
+      "worldwide": 11,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2019-11",
+      "worldwide": 15,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2019-12",
+      "worldwide": 10,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2020-01",
+      "worldwide": 14,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2020-02",
+      "worldwide": 15,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2020-03",
+      "worldwide": 16,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2020-04",
+      "worldwide": 33,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2020-05",
+      "worldwide": 31,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2020-06",
+      "worldwide": 23,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2020-07",
+      "worldwide": 13,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2020-08",
+      "worldwide": 19,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2020-09",
+      "worldwide": 11,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2020-10",
+      "worldwide": 9,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2020-11",
+      "worldwide": 5,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2020-12",
+      "worldwide": 11,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-01",
+      "worldwide": 9,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-02",
+      "worldwide": 11,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-03",
+      "worldwide": 12,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-04",
+      "worldwide": 5,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-05",
+      "worldwide": 9,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-06",
+      "worldwide": 5,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-07",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-08",
+      "worldwide": 4,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-10",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-11",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2021-12",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2022-02",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2022-03",
+      "worldwide": 3,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2022-05",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2022-07",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2023-06",
+      "worldwide": 748,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2023-07",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2023-08",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2023-09",
+      "worldwide": 1,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2023-10",
+      "worldwide": 2,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2023-11",
+      "worldwide": 3,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2023-12",
+      "worldwide": 4,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2024-02",
+      "worldwide": 3,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2024-04",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2024-05",
+      "worldwide": 3,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2024-06",
+      "worldwide": 4,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2024-07",
+      "worldwide": 2,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2024-08",
+      "worldwide": 5,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2024-09",
+      "worldwide": 7,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2024-10",
+      "worldwide": 6,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2024-11",
+      "worldwide": 11,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2024-12",
+      "worldwide": 5,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2025-01",
+      "worldwide": 16,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2025-02",
+      "worldwide": 12,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2025-03",
+      "worldwide": 9,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2025-04",
+      "worldwide": 11,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2025-05",
+      "worldwide": 16,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2025-06",
+      "worldwide": 20,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2025-07",
+      "worldwide": 15,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2025-08",
+      "worldwide": 32,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2025-09",
+      "worldwide": 22,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2025-10",
+      "worldwide": 19,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2025-11",
+      "worldwide": 61,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2025-12",
+      "worldwide": 69,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2026-01",
+      "worldwide": 72,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
+      "month": "2026-02",
+      "worldwide": 50,
+      "australia": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2026-03",
+      "worldwide": 76,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2026-04",
+      "worldwide": 61,
+      "australia": 3,
+      "partial_month": false
+    },
+    {
+      "month": "2026-05",
+      "worldwide": 47,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2026-06",
+      "worldwide": 92,
+      "australia": 5,
+      "partial_month": false
+    },
+    {
+      "month": "2026-07",
+      "worldwide": 87,
+      "australia": 6,
+      "partial_month": false
+    },
+    {
+      "month": "2026-08",
+      "worldwide": 55,
+      "australia": 1,
+      "partial_month": false
+    },
+    {
+      "month": "2026-09",
+      "worldwide": 33,
+      "australia": 0,
+      "partial_month": false
+    },
+    {
+      "month": "2026-10",
+      "worldwide": 41,
+      "australia": 1,
+      "partial_month": false
+    }
+  ]
+}

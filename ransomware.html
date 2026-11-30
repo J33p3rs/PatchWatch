@@ -34,14 +34,16 @@
         </label>
       </div>
       <h1>Breach data</h1>
-      <p class="lede">Source-reported breach and ransomware activity. Currently, the only data source is Ransomware.live's victim claims. These are <strong>not verified breaches</strong>, confirmed incidents or unique organisations.</p>
+      <p class="lede">Source-reported breach and ransomware activity. Sources include Ransomware.live victim claims, verified HIBP catalogue breaches and VCDB data disclosures. Ransomware claims are <strong>not verified breaches</strong>. Sources have different dates and cannot be summed without deduplication.</p>
       <label class="comparison-control" for="breach-source"><span>Source</span>
         <select id="breach-source" aria-label="Choose breach data source">
           <option value="all">All</option>
           <option value="ransomware-live">Ransomware.live</option>
+          <option value="hibp">HIBP — verified breaches</option>
+          <option value="vcdb">VCDB — reported disclosures</option>
         </select>
       </label>
-      <p class="section-note" id="breach-source-note">All currently includes Ransomware.live only; it is not an independently deduplicated multi-source total.</p>
+      <p class="section-note" id="breach-source-note">All currently displays Ransomware.live only; no overlapping source totals are added together.</p>
       <p class="view-boundary-note"><strong>Not included in All:</strong> This activity measure is different from the vulnerability counts on the vendor dashboard.</p>
     </div>
     <section class="latest-card" aria-labelledby="latest-title">
@@ -53,12 +55,11 @@
   </header>
   <section class="chart-card" aria-labelledby="monthly-heading">
     <div class="section-heading">
-      <div><p class="eyebrow">Reported discovery month (UTC)</p><h2 id="monthly-heading">Month by month</h2></div>
+      <div><p class="eyebrow" id="monthly-date-label">Reported discovery month (UTC)</p><h2 id="monthly-heading">Month by month</h2></div>
       <label class="comparison-control" for="claims-region"><span>Show</span>
-        <select id="claims-region" aria-label="Choose ransomware claim region">
+        <select id="claims-region" aria-label="Choose breach series region">
           <option value="worldwide">Worldwide</option>
           <option value="australia">Australia</option>
-          <option value="unknown_country">Country unknown</option>
         </select>
       </label>
     </div>
@@ -68,7 +69,7 @@
   <section class="chart-card" aria-labelledby="comparison-heading">
     <div class="section-heading trend-heading">
       <div><p class="eyebrow">Explore relationships, not causation</p><h2 id="comparison-heading">Compare with vulnerability trends</h2></div>
-      <label class="comparison-control" for="comparison-series"><span>Compare claims against</span>
+      <label class="comparison-control" for="comparison-series"><span>Compare series against</span>
         <select id="comparison-series" aria-label="Choose vulnerability trend comparison">
           <option value="microsoft">Microsoft</option>
           <option value="fortinet">Fortinet</option>
@@ -85,12 +86,8 @@
     </div>
     <p class="section-note">Both series are shown as an index (100 at the first shared twelve-month rolling average) to compare direction, not magnitude. Only consecutive months present in both datasets are used, with at least twelve consecutive complete shared months required. The current incomplete month is excluded.</p>
     <p id="comparison-summary" class="trend-summary" aria-live="polite">Loading trend comparison…</p>
-    <div class="trend-legend" aria-hidden="true">
-      <span><i class="trend-swatch trend-swatch-vendor"></i>Ransomware.live claims</span>
-      <span><i class="trend-swatch trend-swatch-global"></i>Selected vulnerability series</span>
-    </div>
     <div id="comparison-chart" class="chart-wrap trend-chart" aria-live="polite"></div>
-    <p id="comparison-caveat" class="section-note">Ransomware victim-claim discovery dates are not breach or exploitation dates. Vendor releases, NVD publication and KEV catalogue additions measure different things; correlation does not establish that vulnerabilities caused these claims.</p>
+    <p id="comparison-caveat" class="section-note">Ransomware victim-claim discovery dates are not breach or exploitation dates. Source dates measure different events; comparison trends are descriptive, not evidence that vulnerabilities caused breaches.</p>
   </section>
   <section class="chart-card" aria-labelledby="annual-heading">
     <div class="section-heading">
@@ -100,20 +97,11 @@
     <div id="annual-chart" class="chart-wrap annual" aria-live="polite"></div>
     <p class="section-note">Annual totals sum only observed calendar months. Partial years and incomplete months are labelled; unobserved months are never assumed to be zero.</p>
   </section>
-  <section class="chart-card" aria-labelledby="record-heading">
-    <div class="section-heading"><div><p class="eyebrow">Observed records only</p><h2 id="record-heading">Monthly source counts</h2></div></div>
-    <div class="claim-table-scroll">
-      <table class="claim-data-table">
-        <thead><tr><th scope="col">UTC month</th><th scope="col">Worldwide</th><th scope="col">Australia</th><th scope="col">Unknown country</th><th scope="col">Coverage</th></tr></thead>
-        <tbody id="claims-table"></tbody>
-      </table>
-    </div>
-  </section>
   <section class="method-card" aria-labelledby="method-heading">
     <h2 id="method-heading">What the number means</h2>
-    <p>A claim is one source-distinct Ransomware.live victim listing, identified by its source listing URL and grouped by the UTC month of its <code>discovered</code> timestamp. Repeated copies of the same listing count once. Separate claims about the same organisation can count separately.</p>
-    <p>Country is the source's country classification, not independent verification of location. Unknown-country claims remain in the worldwide count. Missing months are not zero. The latest month may be incomplete, and historical figures can change when source data is updated.</p>
-    <p>Source: <a href="https://www.ransomware.live/">Ransomware.live</a> — aggregated from its API v2. Individual victim details are not retained in this dataset.</p>
+    <p id="method-description">A claim is one source-distinct Ransomware.live victim listing, identified by its source listing URL and grouped by the UTC month of its <code>discovered</code> timestamp. Repeated copies of the same listing count once. Separate claims about the same organisation can count separately.</p>
+    <p id="method-geography">Country is the source's country classification, not independent verification of location. Unknown-country claims remain in the worldwide count. Missing months are not zero. The latest month may be incomplete, and historical figures can change when source data is updated.</p>
+    <p>Source: <a id="method-link" href="https://www.ransomware.live/">Ransomware.live</a> — source-specific dates and classifications are described above. HIBP data is attributed to Have I Been Pwned; VCDB is CC BY-SA 4.0.</p>
   </section>
   <footer><p>Data last generated <time id="generated-date">—</time>. Patch Watch is an experimental visualisation project.</p></footer>
 </main>

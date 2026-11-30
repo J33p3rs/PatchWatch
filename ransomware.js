@@ -1,7 +1,14 @@
 "use strict";
 (() => {
   const THEMES = new Set(window.PatchWatchThemes.availableThemes().map((item) => item.key));
-  const REGIONS = {worldwide:"Worldwide", australia:"Australia", unknown_country:"Country unknown"};
+  const REGIONS = {worldwide:"Worldwide", australia:"Australia"};
+  const SOURCES = {
+    all: {label:"Ransomware claims",file:"data/ransomware.json",date:"claim discovery",note:"All currently shows Ransomware.live only; sources are not added together."},
+    "ransomware-live": {label:"Ransomware claims",file:"data/ransomware.json",date:"claim discovery",note:"Ransomware.live claims are not verified breaches."},
+    hibp: {label:"HIBP verified breaches",file:"data/hibp.json",date:"catalogue addition",note:"Verified HIBP breaches only. AddedDate is catalogue addition, not incident or public disclosure. Worldwide only."},
+    vcdb: {label:"VCDB data disclosures",file:"data/vcdb.json",date:"incident occurrence",note:"VCDB recorded disclosures by incident month; community-curated rather than comprehensive."}
+  };
+  let activeSource = "all", currentData = null, sourceRequest = 0;
   const FORMAT = new Intl.NumberFormat("en-AU");
   const MONTH = new Intl.DateTimeFormat("en-AU", {month:"short", year:"numeric", timeZone:"UTC"});
   const $ = (id) => document.getElementById(id);
@@ -62,6 +69,31 @@
     data.monthly.sort((a,b) => a.month.localeCompare(b.month));
     return data;
   }
+  function validateExtra(data, source) {
+    if (!data || data.metadata?.view_group !== "breach" ||
+        data.metadata?.include_in_all !== false || !Array.isArray(data.monthly) ||
+        !data.monthly.length || typeof data.metadata.generated !== "string")
+      throw new Error("Invalid breach-source dataset");
+    if (source === "hibp" && (data.metadata.date_basis !== "AddedDate" ||
+        data.metadata.region !== "worldwide" || data.metadata.filters?.IsVerified !== true ||
+        ["IsFabricated","IsSpamList","IsMalware","IsStealerLog"].some(k => data.metadata.filters?.[k] !== false)))
+      throw new Error("HIBP does not meet verified-only display rules");
+    if (source === "vcdb" && data.metadata.date_basis !== "timeline.incident")
+      throw new Error("Unexpected VCDB chronology");
+    const seen = new Set();
+    for (const row of data.monthly) {
+      if (!/^(19|20)\d{2}-(0[1-9]|1[0-2])$/.test(row.month) || seen.has(row.month) ||
+          !Number.isSafeInteger(row.worldwide) || row.worldwide < 0 ||
+          typeof row.partial_month !== "boolean" ||
+          (source === "vcdb" && (!Number.isSafeInteger(row.australia) ||
+             row.australia < 0 || row.australia > row.worldwide)) ||
+          (source === "hibp" && Object.hasOwn(row,"australia")))
+        throw new Error("Invalid source month/count");
+      seen.add(row.month);
+    }
+    data.monthly.sort((a,b)=>a.month.localeCompare(b.month));
+    return data;
+  }
   function renderChart(items, key) {
     const container = $("monthly-chart");
     container.replaceChildren();
@@ -71,7 +103,7 @@
     const max = Math.max(1, ...values.map((item) => item[key]));
     const step = plotWidth / values.length, barWidth = Math.max(4, step * 0.67);
     const svg = svgElement("svg", {viewBox:`0 0 ${width} ${height}`,role:"img",
-      "aria-label":`${REGIONS[key]} ransomware claims by UTC discovery month, ${values[0].month} to ${values[values.length-1].month}`});
+      "aria-label":`${REGIONS[key]} ${SOURCES[activeSource].label} by ${SOURCES[activeSource].date} month, ${values[0].month} to ${values[values.length-1].month}`});
     for (let n=0; n<=4; n++) {
       const y = top + plotHeight*(1-n/4);
       svg.appendChild(svgElement("line",{x1:left,y1:y,x2:width-right,y2:y,class:"grid-line"}));
@@ -84,7 +116,7 @@
       const group = svgElement("g");
       const rect = svgElement("rect",{x,y:top+plotHeight-h,width:barWidth,height:Math.max(h,0),class:"bar",rx:2});
       const tooltip = svgElement("title");
-      tooltip.textContent = `${monthLabel(item.month)}: ${FORMAT.format(val)} ${REGIONS[key].toLowerCase()} claims${item.partial_month?" (partial month)":""}`;
+      tooltip.textContent = `${monthLabel(item.month)}: ${FORMAT.format(val)} ${SOURCES[activeSource].label} (${REGIONS[key]})${item.partial_month?" (partial month)":""}`;
       rect.appendChild(tooltip);
       group.appendChild(rect);
       const label = svgElement("text",{x:x+barWidth/2,y:height-bottom+19,transform:`rotate(-45 ${x+barWidth/2} ${height-bottom+19})`,"text-anchor":"end",class:"axis-label"});
@@ -94,19 +126,6 @@
     });
     container.appendChild(svg);
     $("monthly-summary").textContent = `${REGIONS[key]} · ${values.length} observed month${values.length === 1?"":"s"} · current month may be incomplete`;
-  }
-  function renderTable(items) {
-    const table = $("claims-table");
-    table.replaceChildren();
-    for (const item of [...items].reverse()) {
-      const row = document.createElement("tr");
-      for (const value of [monthLabel(item.month),FORMAT.format(item.worldwide),FORMAT.format(item.australia),FORMAT.format(item.unknown_country),item.partial_month?"Partial":"Observed"]) {
-        const cell = document.createElement("td");
-        cell.textContent = value;
-        row.appendChild(cell);
-      }
-      table.appendChild(row);
-    }
   }
 
   const COMPARISONS = {
@@ -140,7 +159,7 @@
     const W=900,H=270,L=72,R=22,T=20,B=60;
     const h=H-T-B,w=W-L-R,max=Math.max(1,...items.map((p)=>p.value));
     const svg=svgElement("svg",{viewBox:"0 0 "+W+" "+H,role:"img",
-      "aria-label":REGIONS[key]+" calendar-year ransomware victim claims with partial years labelled"});
+      "aria-label":REGIONS[key]+" calendar-year "+SOURCES[activeSource].label+" with partial years labelled"});
     for(let i=0;i<=4;i++){
       const y=T+h*(1-i/4);
       svg.appendChild(svgElement("line",{x1:L,x2:W-R,y1:y,y2:y,class:"grid-line"}));
@@ -153,7 +172,7 @@
       const rect=svgElement("rect",{x:x,y:T+h-bh,width:bw,height:bh,rx:2,
         class:p.partial?"bar bar-partial":"bar"});
       const tooltip=svgElement("title");
-      tooltip.textContent=p.year+": "+FORMAT.format(p.value)+" claims over "+p.months+" observed months"+(p.partial?" (partial year)":"");
+      tooltip.textContent=p.year+": "+FORMAT.format(p.value)+" "+SOURCES[activeSource].label+" over "+p.months+" observed months"+(p.partial?" (partial year)":"");
       rect.appendChild(tooltip);svg.appendChild(rect);
       const label=svgElement("text",{x:x+bw/2,y:H-B+22,"text-anchor":"middle",class:"axis-label"});
       label.textContent=p.year+(p.partial?"*":"");svg.appendChild(label);
@@ -199,7 +218,7 @@
     const xx=(i)=>L+i*w/Math.max(1,points.length-1);
     const yy=(v)=>T+(hi-v)/(hi-lo)*h;
     const svg=svgElement("svg",{viewBox:"0 0 "+W+" "+H,role:"img",
-      "aria-label":"Twelve-month rolling average trend comparison: Ransomware.live claims versus "+label+", indexed to 100"});
+      "aria-label":"Twelve-month rolling average trend comparison: "+SOURCES[activeSource].label+" versus "+label+", indexed to 100"});
     for(let i=0;i<=4;i++) {
       const v=lo+(hi-lo)*i/4,y=yy(v);
       svg.appendChild(svgElement("line",{x1:L,x2:W-R,y1:y,y2:y,class:"grid-line"}));
@@ -207,7 +226,7 @@
       t.textContent=String(Math.round(v));svg.appendChild(t);
     }
     svg.appendChild(svgElement("line",{x1:L,x2:W-R,y1:yy(100),y2:yy(100),class:"trend-baseline"}));
-    for(const [field,cls,series] of [["claims","trend-line-vendor","Ransomware.live claims"],["other","trend-line-global",label]]) {
+    for(const [field,cls,series] of [["claims","trend-line-vendor",SOURCES[activeSource].label],["other","trend-line-global",label]]) {
       const d=points.map((p,i)=>(i?"L":"M")+xx(i).toFixed(1)+" "+yy(p[field]).toFixed(1)).join(" ");
       svg.appendChild(svgElement("path",{d:d,class:"trend-line "+cls}));
       points.forEach((p,i)=>{
@@ -226,7 +245,7 @@
     });
     container.appendChild(svg);
     const legend=document.createElement("div");legend.className="trend-legend";
-    for(const item of [["Ransomware.live claims","trend-swatch"],[label,"trend-swatch trend-swatch-global"]]) {
+    for(const item of [[SOURCES[activeSource].label,"trend-swatch"],[label,"trend-swatch trend-swatch-global"]]) {
       const part=document.createElement("span"),swatch=document.createElement("i");
       swatch.className=item[1];part.appendChild(swatch);part.appendChild(document.createTextNode(item[0]));
       legend.appendChild(part);
@@ -259,10 +278,10 @@
       const points=indexSharedTrend(pairs);
       renderComparisonChart(points,config[0]);
       const last=points[points.length-1];
-      $("comparison-summary").textContent=config[0]+" vs worldwide claims · "+pairs.length+
+      $("comparison-summary").textContent=config[0]+" vs "+SOURCES[activeSource].label+" worldwide · "+pairs.length+
         " consecutive common complete months ("+monthLabel(pairs[0].month)+"–"+
         monthLabel(pairs[pairs.length-1].month)+"). Twelve-month rolling averages indexed to 100 at "+
-        monthLabel(points[0].month)+". Latest index: claims "+Math.round(last.claims)+", "+
+        monthLabel(points[0].month)+". Latest index: selected source "+Math.round(last.claims)+", "+
         config[0]+" "+Math.round(last.other)+". Descriptive only; not evidence of causation.";
     } catch(err) {
       if(token!==comparisonRequest)return;
@@ -273,43 +292,70 @@
     }
   }
 
+  function renderSelected() {
+    const info = SOURCES[activeSource], select = $("claims-region");
+    if (activeSource === "hibp") select.value = "worldwide";
+    select.querySelector('option[value="australia"]').disabled = activeSource === "hibp";
+    const key = Object.hasOwn(REGIONS,select.value) ? select.value : "worldwide";
+    const rows = currentData.monthly, latest = rows[rows.length-1];
+    $("latest-title").textContent = "Latest " + info.date + " month";
+    $("monthly-date-label").textContent = "Reported " + info.date + " month (UTC)";
+    $("latest-month").textContent = monthLabel(latest.month);
+    $("latest-count").textContent = FORMAT.format(latest[key]);
+    $("latest-note").textContent = info.label + (latest.partial_month ? " · partial month" : "");
+    $("breach-source-note").textContent = info.note;
+    $("method-description").textContent = activeSource === "hibp"
+      ? "HIBP: verified catalogue breaches only. Spam lists, fabricated, malware, stealer-log and unverified records are retained privately but excluded from the UI. AddedDate is the date HIBP added the record, not the incident or disclosure date."
+      : activeSource === "vcdb"
+      ? "VCDB: source-distinct confirmed data disclosures using validated or overridden records with an observed incident year and month. Community-curated data is incomplete."
+      : "Ransomware.live counts source-distinct victim claims by discovered month, not verified breaches or unique organisations.";
+    $("method-geography").textContent = activeSource === "hibp"
+      ? "HIBP has no reliable victim-country field, so Australia is unavailable. Missing months are not assumed zero."
+      : activeSource === "vcdb"
+      ? "VCDB Australia uses victim-country classification. Unknown incident months are omitted, never interpreted as zero."
+      : "Unknown-country claims remain in the worldwide count. Missing months are never assumed zero.";
+    const link = $("method-link");
+    link.href = activeSource === "hibp" ? "https://haveibeenpwned.com/" :
+      activeSource === "vcdb" ? "https://github.com/vz-risk/VCDB" : "https://www.ransomware.live/";
+    link.textContent = activeSource === "hibp" ? "Have I Been Pwned" :
+      activeSource === "vcdb" ? "VCDB (CC BY-SA 4.0)" : "Ransomware.live";
+    const generated = new Date(currentData.metadata.generated);
+    if (!Number.isNaN(generated.valueOf()))
+      $("generated-date").textContent = generated.toLocaleString("en-AU",
+        {timeZone:"UTC",dateStyle:"medium",timeStyle:"short"})+" UTC";
+    renderChart(rows,key);
+    renderAnnual(rows,key);
+    updateComparison(rows);
+  }
+  async function changeSource() {
+    const source = $("breach-source").value;
+    if (!Object.hasOwn(SOURCES,source)) return;
+    const token = ++sourceRequest;
+    try {
+      $("monthly-summary").textContent = "Loading " + SOURCES[source].label + "…";
+      const response = await fetch(source === "all" || source === "ransomware-live" ? "data/ransomware.json" : SOURCES[source].file, {cache:"no-store"});
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const json = await response.json();
+      const data = source === "all" || source === "ransomware-live" ? validate(json) : validateExtra(json,source);
+      if (token !== sourceRequest) return;
+      activeSource = source;
+      currentData = data;
+      renderSelected();
+    } catch(error) {
+      if (token !== sourceRequest) return;
+      $("monthly-summary").textContent = "Breach source unavailable: " + error.message;
+      $("annual-chart").replaceChildren();
+      $("comparison-chart").replaceChildren();
+      $("comparison-summary").textContent = "Comparison unavailable";
+      console.warn("Breach source load failed",error);
+    }
+  }
   async function start() {
     initialiseTheme();
-    try {
-      const response = await fetch("data/ransomware.json", {cache:"no-store"});
-      if (!response.ok) throw new Error(`Dataset returned HTTP ${response.status}`);
-      const data = validate(await response.json());
-      const latest = data.monthly[data.monthly.length-1];
-      $("latest-month").textContent = monthLabel(latest.month);
-      $("latest-count").textContent = FORMAT.format(latest.worldwide);
-      $("latest-note").textContent = latest.partial_month ? "Worldwide victim claims · partial month" : "Worldwide victim claims";
-      const generated = new Date(data.metadata.generated);
-      if (!Number.isNaN(generated.valueOf())) $("generated-date").textContent = generated.toLocaleString("en-AU",{timeZone:"UTC",dateStyle:"medium",timeStyle:"short"})+" UTC";
-      const sourceSelect = $("breach-source");
-      const sourceNote = $("breach-source-note");
-      const setSourceView = () => {
-        const source = sourceSelect.value === "ransomware-live" ? "ransomware-live" : "all";
-        sourceNote.textContent = source === "all"
-          ? "All currently includes Ransomware.live only; it is not an independently deduplicated multi-source total."
-          : "Showing Ransomware.live victim claims only. Claims are not verified breaches.";
-        renderChart(data.monthly, Object.hasOwn(REGIONS, $("claims-region").value) ? $("claims-region").value : "worldwide");
-      };
-      sourceSelect.addEventListener("change", setSourceView);
-      renderTable(data.monthly);
-      setSourceView();
-      const updateRegion=()=>{
-        const key=Object.hasOwn(REGIONS,$("claims-region").value)?$("claims-region").value:"worldwide";
-        renderChart(data.monthly,key);
-        renderAnnual(data.monthly,key);
-      };
-      updateRegion();
-      $("comparison-series").addEventListener("change",()=>updateComparison(data.monthly));
-      updateComparison(data.monthly);
-      $("claims-region").addEventListener("change", updateRegion);
-    } catch (error) {
-      $("monthly-summary").textContent = "Claims data unavailable. Please check the source collection status.";
-      console.error("Patch Watch ransomware data validation failed", error);
-    }
+    $("breach-source").addEventListener("change",changeSource);
+    $("claims-region").addEventListener("change",()=>{ if(currentData) renderSelected(); });
+    $("comparison-series").addEventListener("change",()=>{ if(currentData) updateComparison(currentData.monthly); });
+    await changeSource();
   }
   start();
 })();
