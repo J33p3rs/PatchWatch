@@ -65,6 +65,41 @@
     <p id="monthly-summary" class="section-note" aria-live="polite">Loading claim data…</p>
     <div id="monthly-chart" class="chart-wrap" aria-live="polite"></div>
   </section>
+  <section class="chart-card" aria-labelledby="comparison-heading">
+    <div class="section-heading trend-heading">
+      <div><p class="eyebrow">Explore relationships, not causation</p><h2 id="comparison-heading">Compare with vulnerability trends</h2></div>
+      <label class="comparison-control" for="comparison-series"><span>Compare claims against</span>
+        <select id="comparison-series" aria-label="Choose vulnerability trend comparison">
+          <option value="microsoft">Microsoft</option>
+          <option value="fortinet">Fortinet</option>
+          <option value="ios">Apple iOS</option>
+          <option value="macos">Apple macOS</option>
+          <option value="chrome">Google Chrome</option>
+          <option value="firefox">Mozilla Firefox</option>
+          <option value="oracle">Oracle</option>
+          <option value="linux">Linux kernel</option>
+          <option value="nvd">NVD global</option>
+          <option value="kev">CISA KEV</option>
+        </select>
+      </label>
+    </div>
+    <p class="section-note">Both series are shown as an index (100 at the first shared twelve-month rolling average) to compare direction, not magnitude. Only consecutive months present in both datasets are used, with at least twelve consecutive complete shared months required. The current incomplete month is excluded.</p>
+    <p id="comparison-summary" class="trend-summary" aria-live="polite">Loading trend comparison…</p>
+    <div class="trend-legend" aria-hidden="true">
+      <span><i class="trend-swatch trend-swatch-vendor"></i>Ransomware.live claims</span>
+      <span><i class="trend-swatch trend-swatch-global"></i>Selected vulnerability series</span>
+    </div>
+    <div id="comparison-chart" class="chart-wrap trend-chart" aria-live="polite"></div>
+    <p id="comparison-caveat" class="section-note">Ransomware victim-claim discovery dates are not breach or exploitation dates. Vendor releases, NVD publication and KEV catalogue additions measure different things; correlation does not establish that vulnerabilities caused these claims.</p>
+  </section>
+  <section class="chart-card" aria-labelledby="annual-heading">
+    <div class="section-heading">
+      <div><p class="eyebrow">Calendar-year totals</p><h2 id="annual-heading">Year by year</h2></div>
+    </div>
+    <p id="annual-summary" class="section-note" aria-live="polite">Loading annual counts…</p>
+    <div id="annual-chart" class="chart-wrap annual" aria-live="polite"></div>
+    <p class="section-note">Annual totals sum only observed calendar months. Partial years and incomplete months are labelled; unobserved months are never assumed to be zero.</p>
+  </section>
   <section class="chart-card" aria-labelledby="record-heading">
     <div class="section-heading"><div><p class="eyebrow">Observed records only</p><h2 id="record-heading">Monthly source counts</h2></div></div>
     <div class="claim-table-scroll">
