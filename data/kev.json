@@ -3,12 +3,12 @@
     "source": "CISA Known Exploited Vulnerabilities catalog",
     "source_repository": "https://github.com/cisagov/kev-data",
     "source_branch": "develop",
-    "catalog_version": "2026.11.27",
-    "catalog_date_released": "2026-11-27T18:03:12.5733Z",
-    "generated": "2026-11-29",
+    "catalog_version": "2026.12.04",
+    "catalog_date_released": "2026-12-04T18:49:17.5459Z",
+    "generated": "2026-12-06",
     "metric": "CVEs added to CISA KEV per calendar month, grouped by dateAdded",
     "coverage_start": "2021-11",
-    "coverage_end": "2026-11",
+    "coverage_end": "2026-12",
     "view_group": "global",
     "include_in_all": false
   },
@@ -16269,7 +16269,7 @@
     },
     {
       "month": "2026-11",
-      "kev_added_cves": 42,
+      "kev_added_cves": 44,
       "cves": [
         {
           "cve_id": "CVE-2026-119977",
@@ -16648,6 +16648,66 @@
           "date_added": "2026-11-27",
           "due_date": "2026-11-30",
           "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-125160",
+          "vendor_project": "TYPO3",
+          "product": "TYPO3 CMS",
+          "vulnerability_name": "TYPO3 CMS Information Disclosure Vulnerability",
+          "date_added": "2026-11-30",
+          "due_date": "2026-12-14",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-61500",
+          "vendor_project": "Rejetto",
+          "product": "HTTP File Server (HFS)",
+          "vulnerability_name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+          "date_added": "2026-11-30",
+          "due_date": "2026-12-03",
+          "known_ransomware_campaign_use": "Unknown"
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "kev_added_cves": 4,
+      "cves": [
+        {
+          "cve_id": "CVE-2026-87887",
+          "vendor_project": "Acronis",
+          "product": "Acronis Backup",
+          "vulnerability_name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+          "date_added": "2026-12-03",
+          "due_date": "2026-12-17",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-139934",
+          "vendor_project": "Microsoft",
+          "product": "Azure API Management (APIM)",
+          "vulnerability_name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+          "date_added": "2026-12-04",
+          "due_date": "2026-12-07",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-80325",
+          "vendor_project": "Ping Identity",
+          "product": "PingIDM",
+          "vulnerability_name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+          "date_added": "2026-12-04",
+          "due_date": "2026-12-07",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-80326",
+          "vendor_project": "Ping Identity",
+          "product": "PingIDM",
+          "vulnerability_name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+          "date_added": "2026-12-04",
+          "due_date": "2026-12-07",
+          "known_ransomware_campaign_use": "Unknown"
         }
       ]
     }
@@ -16675,8 +16735,8 @@
     },
     {
       "year": 2026,
-      "kev_added_cves": 324,
-      "partial_year": true
+      "kev_added_cves": 330,
+      "partial_year": false
     }
   ]
 }

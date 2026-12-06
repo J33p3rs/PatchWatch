@@ -2,38 +2,15 @@
   "metadata": {
     "vendor": "Mozilla",
     "product": "Firefox desktop and Firefox ESR",
-    "generated": "2026-11-29",
+    "generated": "2026-12-06",
     "metric": "Unique CVEs documented in Mozilla Firefox desktop and Firefox ESR security advisories announced in each calendar month",
     "metric_label": "Firefox security CVEs",
     "source": "Mozilla Foundation Security Advisories",
     "source_url": "https://www.mozilla.org/en-US/security/advisories/",
-    "coverage": "2021-12 through 2026-11",
+    "coverage": "2022-01 through 2026-12",
     "methodology_note": "Selects Mozilla Foundation Security Advisories whose titles identify versioned Firefox desktop or Firefox ESR releases, uses the advisory announcement date for chronology, and unions CVE IDs across qualifying advisories within each calendar month. Firefox-for-iOS-only and Firefox-for-Android-only advisories are excluded. CVEs repeated across standard and ESR branches in the same month are counted once."
   },
   "monthly": [
-    {
-      "month": "2021-12",
-      "firefox_security_cves": 13,
-      "cves": [
-        "CVE-2021-4128",
-        "CVE-2021-4129",
-        "CVE-2021-43536",
-        "CVE-2021-43537",
-        "CVE-2021-43538",
-        "CVE-2021-43539",
-        "CVE-2021-43540",
-        "CVE-2021-43541",
-        "CVE-2021-43542",
-        "CVE-2021-43543",
-        "CVE-2021-43544",
-        "CVE-2021-43545",
-        "CVE-2021-43546"
-      ],
-      "advisories": [
-        "MFSA2021-52",
-        "MFSA2021-53"
-      ]
-    },
     {
       "month": "2022-01",
       "firefox_security_cves": 19,
@@ -2452,6 +2429,12 @@
         "MFSA2026-132",
         "MFSA2026-133"
       ]
+    },
+    {
+      "month": "2026-12",
+      "firefox_security_cves": 0,
+      "cves": [],
+      "advisories": []
     }
   ],
   "annual": [
@@ -2478,8 +2461,7 @@
     {
       "year": 2026,
       "firefox_security_cves": 1043,
-      "partial_year": true,
-      "through_month": "2026-11"
+      "partial_year": false
     }
   ]
 }

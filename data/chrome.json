@@ -2,46 +2,16 @@
   "metadata": {
     "vendor": "Google",
     "product": "Chrome Desktop Stable",
-    "generated": "2026-11-29",
+    "generated": "2026-12-06",
     "metric": "Unique Chrome CNA CVEs first referenced by Google Chrome Desktop Stable releases in each calendar month",
     "metric_label": "Chrome release CVEs",
     "source": "CVEProject/cvelistV5 with Google Chrome Releases references",
     "source_url": "https://github.com/CVEProject/cvelistV5",
     "release_source_url": "https://chromereleases.googleblog.com/",
-    "coverage": "2021-12 through 2026-11",
+    "coverage": "2022-01 through 2026-12",
     "methodology_note": "Selects published CVE List v5 records assigned by the Chrome CNA for Google Chrome, then attributes each CVE to the earliest referenced Google 'Stable Channel Update for Desktop' URL. The release URL's YYYY/MM path defines the month. This avoids historical CVE List migration timestamps and counts public Chrome CVEs, not Google's broader security-fix total."
   },
   "monthly": [
-    {
-      "month": "2021-12",
-      "chrome_release_cves": 24,
-      "cves": [
-        "CVE-2021-4052",
-        "CVE-2021-4053",
-        "CVE-2021-4054",
-        "CVE-2021-4055",
-        "CVE-2021-4056",
-        "CVE-2021-4057",
-        "CVE-2021-4058",
-        "CVE-2021-4059",
-        "CVE-2021-4061",
-        "CVE-2021-4062",
-        "CVE-2021-4063",
-        "CVE-2021-4064",
-        "CVE-2021-4065",
-        "CVE-2021-4066",
-        "CVE-2021-4067",
-        "CVE-2021-4068",
-        "CVE-2021-4078",
-        "CVE-2021-4079",
-        "CVE-2021-4098",
-        "CVE-2021-4099",
-        "CVE-2021-4100",
-        "CVE-2021-4101",
-        "CVE-2021-4102",
-        "CVE-2021-4317"
-      ]
-    },
     {
       "month": "2022-01",
       "chrome_release_cves": 48,
@@ -5112,7 +5082,7 @@
     },
     {
       "month": "2026-11",
-      "chrome_release_cves": 507,
+      "chrome_release_cves": 506,
       "cves": [
         "CVE-2026-121029",
         "CVE-2026-121030",
@@ -5321,7 +5291,6 @@
         "CVE-2026-121250",
         "CVE-2026-121251",
         "CVE-2026-121252",
-        "CVE-2026-121253",
         "CVE-2026-121254",
         "CVE-2026-121255",
         "CVE-2026-121256",
@@ -5622,6 +5591,11 @@
         "CVE-2026-131106",
         "CVE-2026-134401"
       ]
+    },
+    {
+      "month": "2026-12",
+      "chrome_release_cves": 0,
+      "cves": []
     }
   ],
   "annual": [
@@ -5647,9 +5621,8 @@
     },
     {
       "year": 2026,
-      "chrome_release_cves": 4175,
-      "partial_year": true,
-      "through_month": "2026-11"
+      "chrome_release_cves": 4174,
+      "partial_year": false
     }
   ]
 }

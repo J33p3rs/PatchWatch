@@ -1,60 +1,15 @@
 {
   "metadata": {
     "vendor": "Fortinet",
-    "generated": "2026-11-15",
+    "generated": "2026-12-06",
     "metric": "Fortinet-assigned CNA CVEs published in each calendar month",
     "metric_label": "Fortinet CNA CVEs",
     "source": "CVEProject/cvelistV5",
     "source_url": "https://github.com/CVEProject/cvelistV5",
-    "coverage": "2021-12 through 2026-11",
+    "coverage": "2022-01 through 2026-12",
     "methodology_note": "Calendar-month disclosure volume includes both regular monthly PSIRT disclosures and out-of-cycle Fortinet CNA publications. It is not presented as a direct equivalent of Microsoft Patch Tuesday release counts."
   },
   "monthly": [
-    {
-      "month": "2021-12",
-      "fortinet_cna_cves": 39,
-      "cves": [
-        "CVE-2021-26103",
-        "CVE-2021-26108",
-        "CVE-2021-26109",
-        "CVE-2021-26110",
-        "CVE-2021-32591",
-        "CVE-2021-32592",
-        "CVE-2021-36167",
-        "CVE-2021-36169",
-        "CVE-2021-36173",
-        "CVE-2021-36180",
-        "CVE-2021-36188",
-        "CVE-2021-36189",
-        "CVE-2021-36190",
-        "CVE-2021-36191",
-        "CVE-2021-36194",
-        "CVE-2021-36195",
-        "CVE-2021-41013",
-        "CVE-2021-41014",
-        "CVE-2021-41015",
-        "CVE-2021-41017",
-        "CVE-2021-41021",
-        "CVE-2021-41024",
-        "CVE-2021-41025",
-        "CVE-2021-41027",
-        "CVE-2021-41028",
-        "CVE-2021-41029",
-        "CVE-2021-41030",
-        "CVE-2021-42752",
-        "CVE-2021-42757",
-        "CVE-2021-42758",
-        "CVE-2021-42759",
-        "CVE-2021-42760",
-        "CVE-2021-43063",
-        "CVE-2021-43064",
-        "CVE-2021-43065",
-        "CVE-2021-43067",
-        "CVE-2021-43068",
-        "CVE-2021-43071",
-        "CVE-2021-43204"
-      ]
-    },
     {
       "month": "2022-01",
       "fortinet_cna_cves": 2,
@@ -1291,6 +1246,11 @@
         "CVE-2026-126263",
         "CVE-2026-26248"
       ]
+    },
+    {
+      "month": "2026-12",
+      "fortinet_cna_cves": 0,
+      "cves": []
     }
   ],
   "annual": [
@@ -1317,8 +1277,7 @@
     {
       "year": 2026,
       "fortinet_cna_cves": 222,
-      "partial_year": true,
-      "through_month": "2026-11"
+      "partial_year": false
     }
   ]
 }

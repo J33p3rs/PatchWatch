@@ -2,29 +2,15 @@
   "metadata": {
     "vendor": "Apple",
     "platform": "iOS",
-    "generated": "2026-11-22",
+    "generated": "2026-12-06",
     "metric": "Unique CVEs documented in Apple security advisories for iOS releases in each calendar month",
     "metric_label": "iOS security CVEs",
     "source": "Apple security releases and linked security advisories",
     "source_url": "https://support.apple.com/en-us/100100",
-    "coverage": "2021-12 through 2026-11",
+    "coverage": "2022-01 through 2026-12",
     "methodology_note": "Counts unique CVE IDs across Apple security advisories whose release title includes iOS. Combined iOS/iPadOS advisories are included because they are Apple's normal iOS security advisory format; standalone iPadOS-only releases are not counted. Multiple iOS branches in one month are deduplicated by CVE ID."
   },
   "monthly": [
-    {
-      "month": "2021-12",
-      "ios_security_cves": 7,
-      "apple_release_advisories": 1,
-      "cves": [
-        "CVE-2021-30934",
-        "CVE-2021-30936",
-        "CVE-2021-30951",
-        "CVE-2021-30952",
-        "CVE-2021-30953",
-        "CVE-2021-30954",
-        "CVE-2021-30984"
-      ]
-    },
     {
       "month": "2022-01",
       "ios_security_cves": 11,
@@ -2590,6 +2576,12 @@
         "CVE-2026-113970",
         "CVE-2026-113971"
       ]
+    },
+    {
+      "month": "2026-12",
+      "ios_security_cves": 0,
+      "apple_release_advisories": 0,
+      "cves": []
     }
   ],
   "annual": [
@@ -2616,8 +2608,7 @@
     {
       "year": 2026,
       "ios_security_cves": 871,
-      "partial_year": true,
-      "through_month": "2026-11"
+      "partial_year": false
     }
   ]
 }
