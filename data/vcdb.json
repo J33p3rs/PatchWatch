@@ -2,14 +2,14 @@
   "metadata": {
     "source": "VERIS Community Database",
     "source_url": "https://github.com/vz-risk/VCDB",
-    "generated": "2026-11-30T12:06:25.584307+00:00",
+    "generated": "2026-12-07T12:04:13.915394+00:00",
     "view_group": "breach",
     "include_in_all": false,
     "metric": "VCDB recorded disclosures by incident month",
     "date_basis": "timeline.incident",
     "date_precision": "month",
-    "eligible_records": 8062,
-    "unknown_incident_month": 2991,
+    "eligible_records": 8114,
+    "unknown_incident_month": 3000,
     "licence": "CC BY-SA 4.0; https://github.com/vz-risk/VCDB/blob/master/LICENSE.txt",
     "note": "Community-curated selection; not a population-wide breach rate"
   },
@@ -1234,7 +1234,7 @@
     },
     {
       "month": "2024-04",
-      "worldwide": 2,
+      "worldwide": 3,
       "australia": 0,
       "partial_month": false
     },
@@ -1252,13 +1252,13 @@
     },
     {
       "month": "2024-07",
-      "worldwide": 2,
+      "worldwide": 3,
       "australia": 0,
       "partial_month": false
     },
     {
       "month": "2024-08",
-      "worldwide": 5,
+      "worldwide": 6,
       "australia": 0,
       "partial_month": false
     },
@@ -1300,7 +1300,7 @@
     },
     {
       "month": "2025-03",
-      "worldwide": 9,
+      "worldwide": 11,
       "australia": 1,
       "partial_month": false
     },
@@ -1318,19 +1318,19 @@
     },
     {
       "month": "2025-06",
-      "worldwide": 20,
+      "worldwide": 21,
       "australia": 0,
       "partial_month": false
     },
     {
       "month": "2025-07",
-      "worldwide": 15,
+      "worldwide": 16,
       "australia": 0,
       "partial_month": false
     },
     {
       "month": "2025-08",
-      "worldwide": 32,
+      "worldwide": 33,
       "australia": 1,
       "partial_month": false
     },
@@ -1342,67 +1342,67 @@
     },
     {
       "month": "2025-10",
-      "worldwide": 19,
+      "worldwide": 20,
       "australia": 0,
       "partial_month": false
     },
     {
       "month": "2025-11",
-      "worldwide": 61,
+      "worldwide": 62,
       "australia": 1,
       "partial_month": false
     },
     {
       "month": "2025-12",
-      "worldwide": 69,
-      "australia": 2,
-      "partial_month": false
-    },
-    {
-      "month": "2026-01",
       "worldwide": 72,
       "australia": 2,
       "partial_month": false
     },
     {
+      "month": "2026-01",
+      "worldwide": 75,
+      "australia": 2,
+      "partial_month": false
+    },
+    {
       "month": "2026-02",
-      "worldwide": 50,
+      "worldwide": 52,
       "australia": 3,
       "partial_month": false
     },
     {
       "month": "2026-03",
-      "worldwide": 76,
+      "worldwide": 81,
       "australia": 0,
       "partial_month": false
     },
     {
       "month": "2026-04",
-      "worldwide": 61,
+      "worldwide": 68,
       "australia": 3,
       "partial_month": false
     },
     {
       "month": "2026-05",
-      "worldwide": 47,
-      "australia": 0,
+      "worldwide": 51,
+      "australia": 1,
       "partial_month": false
     },
     {
       "month": "2026-06",
-      "worldwide": 92,
+      "worldwide": 97,
       "australia": 5,
       "partial_month": false
     },
     {
       "month": "2026-07",
-      "worldwide": 87,
-      "australia": 6,
+      "worldwide": 90,
+      "australia": 7,
       "partial_month": false
     },
     {
       "month": "2026-08",
-      "worldwide": 55,
+      "worldwide": 63,
       "australia": 1,
       "partial_month": false
     },
@@ -1414,7 +1414,7 @@
     },
     {
       "month": "2026-10",
-      "worldwide": 41,
+      "worldwide": 43,
       "australia": 1,
       "partial_month": false
     }
