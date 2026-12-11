@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": "2026-11-11",
-    "monthly_window": "2021-12 to 2026-11",
+    "generated": "2026-12-10",
+    "monthly_window": "2022-01 to 2026-12",
     "months": 60,
     "headline_metric": "new_microsoft_cves",
     "headline_metric_definition": "New Microsoft CVEs counted at Patch Tuesday release time; excludes republished third-party/Chromium CVEs and, where the release-day source does so, items already resolved by Microsoft.",
@@ -24,13 +24,9 @@
         "coverage": "Validated comparison counts retained for 2026-01 through 2026-08"
       }
     },
-    "latest_source_url": "https://www.zerodayinitiative.com/blog/2026/11/10/the-november-2026-security-update-review"
+    "latest_source_url": "https://www.zerodayinitiative.com/blog/2026/12/8/the-december-2026-security-update-review"
   },
   "monthly": [
-    {
-      "month": "2021-12",
-      "new_microsoft_cves": 67
-    },
     {
       "month": "2022-01",
       "new_microsoft_cves": 96
@@ -274,6 +270,10 @@
     {
       "month": "2026-11",
       "new_microsoft_cves": 1090
+    },
+    {
+      "month": "2026-12",
+      "new_microsoft_cves": 1329
     }
   ],
   "annual": [
@@ -295,9 +295,7 @@
     },
     {
       "year": 2026,
-      "new_microsoft_cves": 5199,
-      "partial_year": true,
-      "through_month": "2026-11"
+      "new_microsoft_cves": 6528
     }
   ]
 }
