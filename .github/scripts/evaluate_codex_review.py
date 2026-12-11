@@ -70,8 +70,18 @@ def active_blockers(threads: object) -> list[str]:
     return blockers
 
 
+def _clean_prefix(body: str) -> bool:
+    # The live Codex connector prepends a machine-readable receipt marker.
+    # Accept only this exact preamble (or the legacy direct verdict), not a
+    # generic body that merely mentions the clean-review phrase.
+    receipt_marker = "<!-- codex-review-receipt:v1 -->"
+    if body.startswith(receipt_marker):
+        body = body[len(receipt_marker):].lstrip()
+    return body.startswith(CLEAN_PREFIX)
+
+
 def _affirmative_clean_body(body: str, sha: str) -> bool:
-    if not body.startswith(CLEAN_PREFIX) or "**Reviewed commit:**" not in body:
+    if not _clean_prefix(body) or "**Reviewed commit:**" not in body:
         return False
     return f"`{sha}`" in body or f"`{sha[:10]}`" in body
 
@@ -115,7 +125,7 @@ def latest_exact_codex_verdict_is_clean(reviews: object, comments: object, sha: 
             if not exact:
                 continue
             clean = (
-                commit_id == sha and body.startswith(CLEAN_PREFIX)
+                commit_id == sha and _clean_prefix(body)
             ) or (
                 _affirmative_clean_body(body, sha) and (not commit_id or commit_id == sha)
             )
@@ -129,9 +139,14 @@ def latest_exact_codex_verdict_is_clean(reviews: object, comments: object, sha: 
             if not _codex(_login(author)):
                 continue
             body = str(comment.get("body") or "")
-            if not _affirmative_clean_body(body, sha):
+            # Both positive and negative exact-commit review receipts are verdicts.
+            # Ignoring a later negative receipt can resurrect a superseded approval.
+            if not _exact_review_body(body, sha):
                 continue
-            events.append((_event_time(comment, "created_at", "createdAt", "updated_at", "updatedAt"), True))
+            events.append((
+                _event_time(comment, "created_at", "createdAt", "updated_at", "updatedAt"),
+                _affirmative_clean_body(body, sha),
+            ))
 
     if not events:
         return False
