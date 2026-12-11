@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normalise Codex PR review evidence for advisory PatchWatch review."""
+"""Normalise exact-commit Codex review evidence without equating requests with reviews."""
 
 from __future__ import annotations
 
@@ -114,7 +114,11 @@ def latest_exact_codex_verdict_is_clean(reviews: object, comments: object, sha: 
             exact = commit_id == sha or _exact_review_body(body, sha)
             if not exact:
                 continue
-            clean = _affirmative_clean_body(body, sha) and (not commit_id or commit_id == sha)
+            clean = (
+                commit_id == sha and body.startswith(CLEAN_PREFIX)
+            ) or (
+                _affirmative_clean_body(body, sha) and (not commit_id or commit_id == sha)
+            )
             events.append((_event_time(review, "submitted_at", "submittedAt", "created_at", "createdAt"), clean))
 
     if isinstance(comments, list):
@@ -146,7 +150,12 @@ def review_requested(comments: object, sha: str) -> bool:
     marker = f"{AUTO_REVIEW_MARKER}{sha}"
     if not isinstance(comments, list):
         return False
-    return any(isinstance(comment, dict) and marker in str(comment.get("body") or "") for comment in comments)
+    return any(
+        isinstance(comment, dict)
+        and _login(comment.get("user") or comment.get("author")) == "github-actions[bot]"
+        and marker in str(comment.get("body") or "")
+        for comment in comments
+    )
 
 
 def exact_codex_review_seen(reviews: object, comments: object, sha: str) -> bool:
@@ -176,12 +185,21 @@ def evaluate(reviews: object, threads: object, comments: object, sha: str) -> di
     evidence = latest_exact_codex_verdict_is_clean(reviews, comments, sha)
     requested = review_requested(comments, sha)
     received = exact_codex_review_seen(reviews, comments, sha)
-    # First encounter remains pending only long enough for the reconciler to request Codex.
-    # Once review has been requested or received, Codex is advisory and cannot block merge/release.
-    state = "clean" if requested or received else "pending"
+    # A bot-authored request is not a review. Only affirmative, exact-commit Codex
+    # evidence without unresolved P0/P1/P2 findings can unlock publication.
+    if blockers and received:
+        state = "blocked"
+    elif evidence and not blockers:
+        state = "clean"
+    elif received:
+        state = "reviewed"
+    elif requested:
+        state = "requested"
+    else:
+        state = "pending"
     return {
         "state": state,
-        "policy": "advisory",
+        "policy": "required-for-substantive-release",
         "review_requested": requested,
         "review_received": received,
         "exact_evidence": evidence,
