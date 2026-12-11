@@ -1,4 +1,4 @@
-name: Patch Watch - Publisher Self Test
+name: Patch Watch - Controller Sync Recovery Trigger
 
 on:
   push:
@@ -15,9 +15,13 @@ jobs:
   dispatch:
     runs-on: ubuntu-latest
     steps:
-      - name: Dispatch production publisher
+      - name: Dispatch existing controller sync and gated publisher
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run publish-validated-source.yml --repo J33p3rs/PatchWatch --ref main
+        run: |
+          set -euo pipefail
+          gh workflow run sync-validated-controller.yml --repo J33p3rs/PatchWatch --ref main
+          gh workflow run publish-validated-source.yml --repo J33p3rs/PatchWatch --ref main
 
-# Fresh-run trigger after new allow-listed file fix.
+# Explicit, one-shot recovery trigger. The existing sync controller retains all\n# installed-action, exact-private-main, Codex review and trusted-publisher gates.\n# The publisher retains its exact-source review, security and synchronisation gates.
+# Both workflows are existing canonical controllers; this trigger has no write-to-site capability.
