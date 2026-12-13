@@ -3,9 +3,9 @@
     "source": "CISA Known Exploited Vulnerabilities catalog",
     "source_repository": "https://github.com/cisagov/kev-data",
     "source_branch": "develop",
-    "catalog_version": "2026.12.04",
-    "catalog_date_released": "2026-12-04T18:49:17.5459Z",
-    "generated": "2026-12-06",
+    "catalog_version": "2026.12.11",
+    "catalog_date_released": "2026-12-11T20:18:40.5654Z",
+    "generated": "2026-12-13",
     "metric": "CVEs added to CISA KEV per calendar month, grouped by dateAdded",
     "coverage_start": "2021-11",
     "coverage_end": "2026-12",
@@ -15342,7 +15342,7 @@
           "vulnerability_name": "Metabase SQL Injection Vulnerability",
           "date_added": "2026-08-11",
           "due_date": "2026-08-14",
-          "known_ransomware_campaign_use": "Unknown"
+          "known_ransomware_campaign_use": "Known"
         },
         {
           "cve_id": "CVE-2025-62593",
@@ -16671,7 +16671,7 @@
     },
     {
       "month": "2026-12",
-      "kev_added_cves": 4,
+      "kev_added_cves": 16,
       "cves": [
         {
           "cve_id": "CVE-2026-87887",
@@ -16708,6 +16708,114 @@
           "date_added": "2026-12-04",
           "due_date": "2026-12-07",
           "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-145693",
+          "vendor_project": "Microsoft",
+          "product": "Exchange Server",
+          "vulnerability_name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+          "date_added": "2026-12-07",
+          "due_date": "2026-12-10",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-131530",
+          "vendor_project": "Cisco",
+          "product": "Secure Email Gateway",
+          "vulnerability_name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-12",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-142748",
+          "vendor_project": "Microsoft",
+          "product": ".NET Framework",
+          "vulnerability_name": "Microsoft .NET Framework Code Injection Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-12",
+          "known_ransomware_campaign_use": "Known"
+        },
+        {
+          "cve_id": "CVE-2026-144435",
+          "vendor_project": "F5",
+          "product": "AI Guardrails and Red Team",
+          "vulnerability_name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-23",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-145717",
+          "vendor_project": "F5",
+          "product": "BIG-IP APM",
+          "vulnerability_name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-12",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-23871",
+          "vendor_project": "Meta Platforms",
+          "product": "WhatsApp",
+          "vulnerability_name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-23",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-52910",
+          "vendor_project": "Linux",
+          "product": "Kernel",
+          "vulnerability_name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-12",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-0342",
+          "vendor_project": "Palo Alto Networks",
+          "product": "PAN-OS",
+          "vulnerability_name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+          "date_added": "2026-12-10",
+          "due_date": "2026-12-24",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-105519",
+          "vendor_project": "Microsoft",
+          "product": "Windows",
+          "vulnerability_name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+          "date_added": "2026-12-10",
+          "due_date": "2026-12-13",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-136858",
+          "vendor_project": "JetBrains",
+          "product": "TeamCity",
+          "vulnerability_name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+          "date_added": "2026-12-10",
+          "due_date": "2026-12-13",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-147577",
+          "vendor_project": "Fortinet",
+          "product": "FortiAnalyzer and FortiManager",
+          "vulnerability_name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+          "date_added": "2026-12-10",
+          "due_date": "2026-12-13",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-140097",
+          "vendor_project": "Vite",
+          "product": "Vite",
+          "vulnerability_name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+          "date_added": "2026-12-11",
+          "due_date": "2026-12-14",
+          "known_ransomware_campaign_use": "Unknown"
         }
       ]
     }
@@ -16735,7 +16843,7 @@
     },
     {
       "year": 2026,
-      "kev_added_cves": 330,
+      "kev_added_cves": 342,
       "partial_year": false
     }
   ]

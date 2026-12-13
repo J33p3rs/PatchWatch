@@ -1,7 +1,7 @@
 {
   "metadata": {
     "vendor": "Fortinet",
-    "generated": "2026-12-06",
+    "generated": "2026-12-13",
     "metric": "Fortinet-assigned CNA CVEs published in each calendar month",
     "metric_label": "Fortinet CNA CVEs",
     "source": "CVEProject/cvelistV5",
@@ -1249,8 +1249,28 @@
     },
     {
       "month": "2026-12",
-      "fortinet_cna_cves": 0,
-      "cves": []
+      "fortinet_cna_cves": 19,
+      "cves": [
+        "CVE-2026-126260",
+        "CVE-2026-142383",
+        "CVE-2026-142384",
+        "CVE-2026-142385",
+        "CVE-2026-142386",
+        "CVE-2026-142387",
+        "CVE-2026-142388",
+        "CVE-2026-142389",
+        "CVE-2026-142390",
+        "CVE-2026-142391",
+        "CVE-2026-142392",
+        "CVE-2026-144390",
+        "CVE-2026-147577",
+        "CVE-2026-149133",
+        "CVE-2026-149134",
+        "CVE-2026-149135",
+        "CVE-2026-149136",
+        "CVE-2026-149137",
+        "CVE-2026-149138"
+      ]
     }
   ],
   "annual": [
@@ -1276,7 +1296,7 @@
     },
     {
       "year": 2026,
-      "fortinet_cna_cves": 222,
+      "fortinet_cna_cves": 241,
       "partial_year": false
     }
   ]
