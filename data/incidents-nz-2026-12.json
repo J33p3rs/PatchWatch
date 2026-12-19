@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "country": "New Zealand",
+    "month": "2026-12",
+    "date_basis": "first_public_disclosure_or_report",
+    "generated": "2026-12-19",
+    "method": "Source-backed public reports. Not a complete census; may include disclosure of earlier incidents. Distinct entries are deduplicated by incident id; allegations are not confirmed breaches."
+  },
+  "incidents": [
+    {
+      "id": "nz-nzme",
+      "date": "2026-12-08",
+      "company": "NZME",
+      "type": "Data breach",
+      "description": "The publisher reported unauthorised access to subscriber systems. Customer payment information was believed not to be compromised.",
+      "sources": [
+        "https://www.1news.co.nz/2026/12/08/explainer-whats-behind-all-the-cyber-hack-attacks-on-nz-media/"
+      ]
+    },
+    {
+      "id": "nz-spinoff",
+      "date": "2026-12-08",
+      "company": "The Spinoff",
+      "type": "Data breach",
+      "description": "A cyber attack affected approximately 2% of accounts, with possible access to names, email addresses, donation details and partial payment-card information.",
+      "sources": [
+        "https://www.1news.co.nz/2026/12/08/explainer-whats-behind-all-the-cyber-hack-attacks-on-nz-media/"
+      ]
+    },
+    {
+      "id": "nz-bunnings",
+      "date": "2026-12-14",
+      "company": "Bunnings New Zealand",
+      "type": "Data breach",
+      "description": "A further, separately disclosed incident involving Bunnings online-order platforms exposed customer names, addresses, contact details and purchase information in New Zealand.",
+      "sources": [
+        "https://www.1news.co.nz/2026/12/14/bunnings-confirms-further-data-breach-affecting-kiwi-customers/"
+      ]
+    },
+    {
+      "id": "nz-skycity",
+      "date": "2026-12-16",
+      "company": "SkyCity",
+      "type": "Third-party data breach",
+      "description": "An external gift-voucher provider suffered a data breach affecting some SkyCity customers; the company warned customers about suspicious communications.",
+      "sources": [
+        "https://www.1news.co.nz/2026/12/16/skycity-decjuba-latest-companies-to-be-hit-by-data-breach/"
+      ]
+    },
+    {
+      "id": "nz-decjuba",
+      "date": "2026-12-16",
+      "company": "Decjuba New Zealand",
+      "type": "Third-party data breach",
+      "description": "Review-platform provider Yotpo was compromised, exposing affected New Zealand customers' names, email addresses and phone numbers; retailer payment systems were not affected.",
+      "sources": [
+        "https://www.1news.co.nz/2026/12/16/skycity-decjuba-latest-companies-to-be-hit-by-data-breach/"
+      ]
+    },
+    {
+      "id": "nz-earth-sciences",
+      "date": "2026-12-18",
+      "company": "Earth Sciences New Zealand",
+      "type": "Cyber attack / data breach",
+      "description": "The research organisation confirmed unauthorised access to its data on 17 December. Potentially sensitive personal information may be involved; the scope is under investigation.",
+      "sources": [
+        "https://earthsciences.nz/news/security-incident-notification"
+      ]
+    },
+    {
+      "id": "nz-woolworths",
+      "date": "2026-12-18",
+      "company": "Woolworths New Zealand",
+      "type": "Cyber attack / potential data breach",
+      "description": "The group told New Zealand Everyday Rewards members their personal information may have been accessed in the further 8 December attack; NZ online shopping remained unavailable.",
+      "sources": [
+        "https://www.1news.co.nz/2026/12/18/woolworths-cyber-attack-nz-customer-data-may-have-been-exposed/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Source-backed reported cyber incidents affecting New Zealand, by disclosure month.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Patch Watch — New Zealand cyber incidents</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="incidents.css">
+  <script src="themes.js" defer></script>
+  <script src="incidents.js" defer></script>
+</head>
+<body>
+<main class="shell" data-incident-country="nz">
+  <nav class="site-nav" aria-label="Patch Watch sections">
+      <a href="index.html">Vendor dashboard</a>
+      <a href="nvd.html">NVD global</a>
+      <a href="kev.html">CISA KEV</a>
+      <a href="ransomware.html">Breach data</a>
+      <a href="incidents-au.html">Australia incidents</a>
+      <a href="incidents-nz.html" aria-current="page">New Zealand incidents</a>
+      <a href="notes.html">Monthly Notes</a>
+  </nav>
+  <header class="hero incidents-header">
+    <div>
+      <div class="hero-topline">
+        <p class="eyebrow">Source-backed reported cyber incidents</p>
+        <label class="theme-control" for="theme-select"><span class="theme-control-label">Display</span>
+          <select id="theme-select" aria-label="Select display theme">
+            <option value="light">Light</option><option value="dark">Dark</option><option value="patchwatch90">PatchWatch 90</option>
+          </select>
+        </label>
+      </div>
+      <h1>New Zealand cyber incidents</h1>
+      <p class="lede">A curated list of publicly reported cyber attacks, data breaches and service disruptions affecting New Zealand. Incidents are sourced from news reports and organisation disclosures, <strong>not a complete register or an independent verification of every claim</strong>. Dates generally reflect the first public report, not when an intrusion occurred.</p>
+      <p class="section-note">Where the exact report date cannot be established, the table shows the month (for example, Dec 2026). Distinct incidents at the same organisation are labelled separately; further reporting on the same incident updates its existing entry.</p>
+    </div>
+    <section class="latest-card" aria-labelledby="incident-count-title">
+      <p id="incident-count-title" class="card-label">Reported incidents this month</p>
+      <p id="incident-count" class="latest-count">—</p>
+      <p id="incident-count-note" class="card-note">Curated reports, not all breaches</p>
+    </section>
+  </header>
+  <section class="chart-card" aria-labelledby="incidents-title">
+    <div class="section-heading incidents-toolbar">
+      <div><p class="eyebrow">Country-specific monthly archive</p><h2 id="incidents-title">Incident log</h2></div>
+      <label class="comparison-control" for="incident-month"><span>Browse month</span><select id="incident-month" aria-label="Choose a month of incidents"></select></label>
+    </div>
+    <p class="section-note" id="incident-month-note" aria-live="polite">Loading reports…</p>
+    <div class="incident-table-scroll">
+      <table class="incident-table">
+        <thead><tr><th scope="col">Date</th><th scope="col">Company</th><th scope="col">Type</th><th scope="col">Description</th></tr></thead>
+        <tbody id="incident-rows"><tr><td colspan="4">Loading reports…</td></tr></tbody>
+      </table>
+    </div>
+    <p class="section-note">Select a description's <strong>Source</strong> link to inspect the underlying report. A disclosure in December about an older intrusion is clearly identified in its description.</p>
+  </section>
+  <section class="method-card">
+    <h2>How these figures are compiled</h2>
+    <p>One row per distinct source-backed incident affecting New Zealand; multiple articles about the same incident do not increase the total. A shared cross-border incident can appear on both country pages when it has a documented impact in each. The number is a count of included reports, <strong>not the total number of victims or all incidents in the country</strong>.</p>
+    <p>Daily checks are intended for 7 am Brisbane time. Updates require source verification, deduplication and the normal PatchWatch security and publication checks. Historic months remain accessible from the month menu when added.</p>
+    <p>Data last curated: <time id="incident-generated">—</time>.</p>
+  </section>
+  <footer><p>Patch Watch is an experimental cyber intelligence visualisation. Please consult the original source for the latest incident information.</p></footer>
+</main>
+<noscript><p class="noscript">JavaScript is required to display the source-backed incident table.</p></noscript>
+</body>
+</html>

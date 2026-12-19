@@ -1,0 +1,181 @@
+{
+  "metadata": {
+    "country": "Australia",
+    "month": "2026-12",
+    "date_basis": "first_public_disclosure_or_report",
+    "generated": "2026-12-19",
+    "method": "Source-backed public reports. Not a complete census; may include disclosure of earlier incidents. Distinct entries are deduplicated by incident id; allegations are not confirmed breaches."
+  },
+  "incidents": [
+    {
+      "id": "au-woolworths-04",
+      "date": "2026-12-04",
+      "company": "Woolworths Group",
+      "type": "Data breach",
+      "description": "Up to 14 million customer records were potentially exposed, including contact details, birth dates and Everyday Rewards numbers. A separate further cyber security incident was disclosed on 8 December.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
+      ]
+    },
+    {
+      "id": "au-monash-ivf",
+      "date": "2026-12-04",
+      "company": "Monash IVF",
+      "type": "Data breach",
+      "description": "Social engineering and a website vulnerability led to access to sensitive patient health, treatment and financial information; the number affected remains under investigation.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716"
+      ]
+    },
+    {
+      "id": "au-auspost",
+      "date": "2026-12-08",
+      "company": "Australia Post",
+      "type": "Data breach",
+      "description": "Unauthorised access exposed sender and recipient details for about five million customers and employment information for approximately 335,000 current or former staff.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+      ]
+    },
+    {
+      "id": "au-nab-ddos",
+      "date": "2026-12-09",
+      "company": "National Australia Bank",
+      "type": "DDoS",
+      "description": "A distributed denial-of-service attack disrupted online and mobile banking. No compromise of customer accounts or information was reported.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
+      ]
+    },
+    {
+      "id": "au-bunnings-10",
+      "date": "2026-12-10",
+      "company": "Bunnings",
+      "type": "Data breach",
+      "description": "Unauthorised access exposed names, emails and some phone numbers in approximately 70,000 customer and supplier records. Separate from the further online-order-platform breach disclosed on 14 December.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+      ]
+    },
+    {
+      "id": "au-boost",
+      "date": "2026-12-10",
+      "company": "Boost Juice",
+      "type": "Third-party data breach",
+      "description": "Unauthorised access to a loyalty-program provider exposed an estimated 15,000 customer records, including names, contact details, birth dates and demographic information.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
+      ]
+    },
+    {
+      "id": "au-crown",
+      "date": "2026-12-11",
+      "company": "Crown Resorts",
+      "type": "Third-party data breach",
+      "description": "An incident at a service provider exposed approximately 10,000 customer records. Crown reported the incident while investigating its affected customer population.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
+      ]
+    },
+    {
+      "id": "au-agd",
+      "date": "2026-12-11",
+      "company": "Attorney-General's Department",
+      "type": "Data breach",
+      "description": "Unauthorised access exposed personal information of practitioners listed on the Family Dispute Resolution register, including contact and residential details.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-11/australian-attorney-general-department-hit-by-cyber-attack/107489054"
+      ]
+    },
+    {
+      "id": "au-qld-justice",
+      "date": "2026-12-12",
+      "company": "Queensland Department of Justice",
+      "type": "Social engineering / data breach",
+      "description": "An impersonation and phishing incident exposed more than 11,000 department documents, including confidential records involving crime victims and witnesses.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+      ]
+    },
+    {
+      "id": "au-qrida",
+      "date": "2026-12-12",
+      "company": "QRIDA",
+      "type": "Cyber attack",
+      "description": "A separate attack on a Queensland grant-application portal exposed information about approximately 12 people.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+      ]
+    },
+    {
+      "id": "au-tas-gov",
+      "date": "2026-12-12",
+      "company": "Tasmanian Government",
+      "type": "Cyber attack",
+      "description": "Unauthorised access affected an internal government ICT system. The government reported no personal data compromise or disruption to public services.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+      ]
+    },
+    {
+      "id": "au-origin-1bill",
+      "date": "2026-12-14",
+      "company": "Origin Energy – 1Bill",
+      "type": "Cyber attack",
+      "description": "Origin disclosed unauthorised access to customer systems at its separate 1Bill household-bill management business; the extent of the information involved was being investigated.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+      ]
+    },
+    {
+      "id": "au-origin-portal",
+      "date": "2026-12-16",
+      "company": "Origin Energy",
+      "type": "Data breach",
+      "description": "Unauthorised access to its customer portal may have exposed names, addresses and telephone numbers. Separate from the Origin 1Bill incident disclosed on 14 December 2026.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+      ]
+    },
+    {
+      "id": "au-universal-store",
+      "date": "2026-12-16",
+      "company": "Universal Store",
+      "type": "Data breach",
+      "description": "An unauthorised party accessed a database holding customer and employee personal information. The retailer said physical and online sales continued operating.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+      ]
+    },
+    {
+      "id": "au-legal-aid",
+      "date": "2026-12-16",
+      "company": "Legal Aid NSW",
+      "type": "Social engineering / data breach",
+      "description": "An attacker impersonating an IT worker gained access to Legal Aid NSW systems. Investigators were assessing the extent of information exposed.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyberattack/107505080"
+      ]
+    },
+    {
+      "id": "au-woolworths-08",
+      "date": "2026-12-08",
+      "company": "Woolworths Group",
+      "type": "Cyber attack / service disruption",
+      "description": "A further cyber security incident, separate from the 4 December customer-data breach, prompted closure of online shopping and affected distribution and store operations in Australia and New Zealand.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
+      ]
+    },
+    {
+      "id": "au-bunnings-14",
+      "date": "2026-12-14",
+      "company": "Bunnings",
+      "type": "Data breach",
+      "description": "A further breach of online-order platforms exposed customer names, addresses, contact information and order details in Australia and New Zealand. Separate from the initial breach disclosed on 10 December.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+      ]
+    }
+  ]
+}

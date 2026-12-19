@@ -1,14 +1,14 @@
 {
   "metadata": {
     "vendor": "Oracle",
-    "generated": "2026-12-09",
+    "generated": "2026-12-16",
     "metric": "Distinct CVEs attributed to earliest confirmed Oracle CPU, CSPU or Security Alert advisory occurrence",
     "metric_label": "Oracle first-observed advisory CVEs",
     "source": "Oracle first-party security advisories and CVE-to-advisory mapping",
     "source_url": "https://www.oracle.com/security-alerts/",
-    "coverage": "2021-12 through 2026-11",
-    "source_validation_commit": "8ae3e1ca15deedec7dde76f236787d2efc8d7357",
-    "source_validation_run": 48366455242,
+    "coverage": "2021-12 through 2026-12",
+    "source_validation_commit": "dc2e90052d6cb497b276d93764ce19caf2240b64",
+    "source_validation_run": 49830762208,
     "include_in_all": false,
     "view_group": "vendor",
     "observed_release_months_only": false,
@@ -294,6 +294,10 @@
     {
       "month": "2026-11",
       "oracle_first_observed_cves": 795
+    },
+    {
+      "month": "2026-12",
+      "oracle_first_observed_cves": 455
     }
   ],
   "annual": [
@@ -334,10 +338,10 @@
     },
     {
       "year": 2026,
-      "oracle_first_observed_cves": 6060,
+      "oracle_first_observed_cves": 6515,
       "partial_year": true,
-      "observed_release_months": 11,
-      "through_month": "2026-11"
+      "observed_release_months": 12,
+      "through_month": "2026-12"
     }
   ]
 }

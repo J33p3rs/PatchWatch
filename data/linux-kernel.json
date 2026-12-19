@@ -5,8 +5,8 @@
     "source": "https://git.kernel.org/pub/scm/linux/security/vulns.git/",
     "source_tree": "cve/published",
     "chronology": "first appearance of the current published path in vulns.git using Git committer date",
-    "generated": "2026-12-13",
-    "generated_at": "2026-12-13T13:48:39Z",
+    "generated": "2026-12-16",
+    "generated_at": "2026-12-16T21:55:03Z",
     "coverage_start": "2024-02",
     "coverage_end": "2026-11",
     "include_in_all": false,
@@ -13559,7 +13559,7 @@
     },
     {
       "month": "2026-08",
-      "linux_kernel_cna_cves": 1643,
+      "linux_kernel_cna_cves": 1642,
       "cves": [
         "CVE-2026-64561",
         "CVE-2026-64562",
@@ -14888,7 +14888,6 @@
         "CVE-2026-74642",
         "CVE-2026-74643",
         "CVE-2026-74644",
-        "CVE-2026-74645",
         "CVE-2026-74646",
         "CVE-2026-74647",
         "CVE-2026-74648",
@@ -15208,7 +15207,7 @@
     },
     {
       "month": "2026-09",
-      "linux_kernel_cna_cves": 2106,
+      "linux_kernel_cna_cves": 2104,
       "cves": [
         "CVE-2026-100070",
         "CVE-2026-100071",
@@ -16620,7 +16619,6 @@
         "CVE-2026-93102",
         "CVE-2026-93103",
         "CVE-2026-93104",
-        "CVE-2026-93105",
         "CVE-2026-93106",
         "CVE-2026-93107",
         "CVE-2026-93108",
@@ -17104,7 +17102,6 @@
         "CVE-2026-97948",
         "CVE-2026-97949",
         "CVE-2026-97950",
-        "CVE-2026-97951",
         "CVE-2026-97952",
         "CVE-2026-97953",
         "CVE-2026-97954",
@@ -17320,7 +17317,7 @@
     },
     {
       "month": "2026-10",
-      "linux_kernel_cna_cves": 1050,
+      "linux_kernel_cna_cves": 1046,
       "cves": [
         "CVE-2023-7356",
         "CVE-2026-98166",
@@ -17388,7 +17385,6 @@
         "CVE-2026-98228",
         "CVE-2026-98229",
         "CVE-2026-98230",
-        "CVE-2026-98231",
         "CVE-2026-98232",
         "CVE-2026-98233",
         "CVE-2026-98234",
@@ -17983,7 +17979,6 @@
         "CVE-2026-98825",
         "CVE-2026-98826",
         "CVE-2026-98827",
-        "CVE-2026-98828",
         "CVE-2026-98829",
         "CVE-2026-98830",
         "CVE-2026-98831",
@@ -18045,7 +18040,6 @@
         "CVE-2026-98887",
         "CVE-2026-98888",
         "CVE-2026-98889",
-        "CVE-2026-98890",
         "CVE-2026-98891",
         "CVE-2026-98892",
         "CVE-2026-98893",
@@ -18134,7 +18128,6 @@
         "CVE-2026-98977",
         "CVE-2026-98978",
         "CVE-2026-98979",
-        "CVE-2026-98980",
         "CVE-2026-98981",
         "CVE-2026-98982",
         "CVE-2026-98983",
@@ -20236,7 +20229,7 @@
     },
     {
       "year": 2026,
-      "linux_kernel_cna_cves": 10043,
+      "linux_kernel_cna_cves": 10036,
       "partial_year": true
     }
   ]
