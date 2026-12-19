@@ -9,3 +9,8 @@
 .incident-table td:nth-child(3) { min-width: 9rem; }
 .incident-table td:last-child { min-width: 23rem; }
 .incident-table a { color: var(--heading); font-weight: 650; text-decoration: underline; }
+
+/* The top navigation marks the current section; the country menu marks the actual page. */
+.site-nav a[aria-current="true"] { background: var(--selector-active); color: var(--selector-active-text); }
+.incident-country-menu { align-items: center; gap: .5rem; margin-bottom: 1.25rem; }
+.incident-country-label { color: var(--muted); font-size: .82rem; font-weight: 700; margin-right: .25rem; }

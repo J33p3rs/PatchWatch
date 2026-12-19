@@ -83,10 +83,17 @@
       item.sources.forEach((url,index) => { const a = document.createElement("a"); a.href = url; a.textContent = item.sources.length === 1 ? "Source" : "Source " + (index + 1); a.rel = "noopener noreferrer"; a.target = "_blank"; cell.append(a); if (index < item.sources.length-1) cell.append(document.createTextNode(" · ")); });
       tr.append(cell); body.append(tr);
     }
-    if (!sorted.length) showError("No verified incidents recorded for this month.");
+    if (!sorted.length) showError("No sourced reports recorded for this month.");
     else {
+      const unverifiedClaims = sorted.filter(item => item.type.toLowerCase() === "ransomware claim (unverified)").length;
+      const potentialReports = sorted.filter(item => /^(reported potential|potential)/i.test(item.type)).length;
       $("incident-count").textContent = String(sorted.length);
-      $("incident-month-note").textContent = monthLabel(month) + " · " + sorted.length + " source-backed incidents";
+      $("incident-count-note").textContent = unverifiedClaims
+        ? unverifiedClaims + " unverified attacker claims included; not confirmed breaches"
+        : "Curated reports; not a complete register of breaches";
+      $("incident-month-note").textContent = monthLabel(month) + " · " + sorted.length + " source-backed reports" +
+        (unverifiedClaims ? " · " + unverifiedClaims + " attacker-only allegations" : "") +
+        (potentialReports ? " · " + potentialReports + " potential exposure reports" : "");
     }
     $("incident-generated").textContent = data.metadata.generated || "—";
   }

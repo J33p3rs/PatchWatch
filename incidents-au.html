@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Source-backed reported cyber incidents affecting Australian, by disclosure month.">
+  <meta name="description" content="Source-backed reported cyber incidents affecting Australia, by disclosure month.">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Patch Watch — Australian cyber incidents</title>
@@ -19,9 +19,13 @@
       <a href="nvd.html">NVD global</a>
       <a href="kev.html">CISA KEV</a>
       <a href="ransomware.html">Breach data</a>
-      <a href="incidents-au.html" aria-current="page">Australia incidents</a>
-      <a href="incidents-nz.html">New Zealand incidents</a>
+      <a href="incidents-au.html" aria-current="true">Breach tracking</a>
       <a href="notes.html">Monthly Notes</a>
+  </nav>
+  <nav class="site-nav incident-country-menu" aria-label="Select incident country">
+    <span class="incident-country-label">Country</span>
+    <a href="incidents-au.html" aria-current="page">Australia</a>
+    <a href="incidents-nz.html">New Zealand</a>
   </nav>
   <header class="hero incidents-header">
     <div>
@@ -34,11 +38,11 @@
         </label>
       </div>
       <h1>Australian cyber incidents</h1>
-      <p class="lede">A curated list of publicly reported cyber attacks, data breaches and service disruptions affecting Australian. Incidents are sourced from news reports and organisation disclosures, <strong>not a complete register or an independent verification of every claim</strong>. Dates generally reflect the first public report, not when an intrusion occurred.</p>
+      <p class="lede">A curated list of publicly reported cyber attacks, data breaches and service disruptions affecting Australia. Incidents are sourced from news reports and organisation disclosures, <strong>not a complete register or an independent verification of every claim</strong>. Dates generally reflect the first public report, not when an intrusion occurred.</p>
       <p class="section-note">Where the exact report date cannot be established, the table shows the month (for example, Dec 2026). Distinct incidents at the same organisation are labelled separately; further reporting on the same incident updates its existing entry.</p>
     </div>
     <section class="latest-card" aria-labelledby="incident-count-title">
-      <p id="incident-count-title" class="card-label">Reported incidents this month</p>
+      <p id="incident-count-title" class="card-label">Reported incidents in selected month</p>
       <p id="incident-count" class="latest-count">—</p>
       <p id="incident-count-note" class="card-note">Curated reports, not all breaches</p>
     </section>
@@ -59,7 +63,7 @@
   </section>
   <section class="method-card">
     <h2>How these figures are compiled</h2>
-    <p>One row per distinct source-backed incident affecting Australian; multiple articles about the same incident do not increase the total. A shared cross-border incident can appear on both country pages when it has a documented impact in each. The number is a count of included reports, <strong>not the total number of victims or all incidents in the country</strong>.</p>
+    <p>One row per distinct source-backed incident affecting Australia; multiple articles about the same incident do not increase the total. A shared cross-border incident can appear on both country pages when it has a documented impact in each. The number is a count of included reports, <strong>not the total number of victims or all incidents in the country</strong>.</p>
     <p>Daily checks are intended for 7 am Brisbane time. Updates require source verification, deduplication and the normal PatchWatch security and publication checks. Historic months remain accessible from the month menu when added.</p>
     <p>Data last curated: <time id="incident-generated">—</time>.</p>
   </section>

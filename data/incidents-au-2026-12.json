@@ -4,7 +4,7 @@
     "month": "2026-12",
     "date_basis": "first_public_disclosure_or_report",
     "generated": "2026-12-19",
-    "method": "Source-backed public reports. Not a complete census; may include disclosure of earlier incidents. Distinct entries are deduplicated by incident id; allegations are not confirmed breaches."
+    "method": "Curated, source-attributed December public disclosures and notices; includes explicitly labelled unverified extortion claims and service disruptions, not a census of confirmed breaches. Multiple affected organisations at a supplier may have distinct rows; report/claim dates do not establish attack dates."
   },
   "incidents": [
     {
@@ -175,6 +175,928 @@
       "description": "A further breach of online-order platforms exposed customer names, addresses, contact information and order details in Australia and New Zealand. Separate from the initial breach disclosed on 10 December.",
       "sources": [
         "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+      ]
+    },
+    {
+      "id": "au-yotpo-kmart",
+      "date": "2026-12-19",
+      "company": "Kmart",
+      "type": "Third-party data breach",
+      "description": "Names, emails, order numbers and products purchased were accessed at reviews provider Yotpo; not Kmart accounts or payment details.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-macro-mike",
+      "date": "2026-12-19",
+      "company": "Macro Mike",
+      "type": "Third-party data breach",
+      "description": "A Yotpo rewards/reviews supplier breach exposed customer names, emails and telephone numbers; no passwords or payment information.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-card-gift",
+      "date": "2026-12-18",
+      "company": "Card.Gift",
+      "type": "Third-party data breach",
+      "description": "The Yotpo breach exposed gift-card customer names, email addresses, telephone numbers, order identifiers and items; card/payment details were not involved.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-feather-noise",
+      "date": "2026-12-18",
+      "company": "Feather & Noise",
+      "type": "Third-party data breach",
+      "description": "Yotpo rewards information was downloaded, including customer names, emails and telephone numbers; passwords and payment details were not affected.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-princess-polly",
+      "date": "2026-12-18",
+      "company": "Princess Polly",
+      "type": "Third-party data breach",
+      "description": "Customer names, contact details and ordered products were copied from Yotpo's compromised loyalty/reviews platform.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-showpo",
+      "date": "2026-12-18",
+      "company": "Showpo",
+      "type": "Third-party data breach",
+      "description": "Review and loyalty supplier Yotpo reported downloaded names, contact details, order identifiers and product information.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-tonimay",
+      "date": "2026-12-18",
+      "company": "ToniMay",
+      "type": "Third-party data breach",
+      "description": "Yotpo review/rewards data was accessed, including names, email addresses and mobile numbers; financial details were not involved.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-go-to-skincare",
+      "date": "2026-12-18",
+      "company": "Go-To Skincare",
+      "type": "Third-party data breach",
+      "description": "A former supplier, Yotpo, exposed customer names, emails and telephone numbers; Go-To said its own store systems were unaffected.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-industrie",
+      "date": "2026-12-18",
+      "company": "INDUSTRIE",
+      "type": "Potential third-party data breach",
+      "description": "Yotpo advised of unauthorised access; customer names, contact details, addresses and order information may have been affected. Copying was not confirmed.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-archies-footwear",
+      "date": "2026-12-18",
+      "company": "Archies Footwear",
+      "type": "Third-party data breach",
+      "description": "A former reviews provider, Yotpo, was compromised, affecting names, emails, mobiles and order details; not payment credentials.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-beacon-lighting",
+      "date": "2026-12-18",
+      "company": "Beacon Lighting",
+      "type": "Third-party data breach",
+      "description": "Customer names, email addresses and mobile numbers were downloaded from product-review provider Yotpo.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-bonds",
+      "date": "2026-12-18",
+      "company": "Bonds",
+      "type": "Third-party data breach",
+      "description": "Customer names, email addresses and telephone numbers were exposed via Yotpo; Bonds said its website and payment systems were not affected.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-pushys",
+      "date": "2026-12-18",
+      "company": "Pushys",
+      "type": "Potential third-party data breach",
+      "description": "Historic customer data retained by former provider Yotpo may have been affected; Pushys had stopped using the service before the breach.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-quad-lock",
+      "date": "2026-12-16",
+      "company": "Quad Lock",
+      "type": "Third-party data breach",
+      "description": "Customers' names, email addresses and phone numbers were downloaded from compromised reviews supplier Yotpo; no payment data.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-david-jones-yotpo",
+      "date": "2026-12-16",
+      "company": "David Jones (Yotpo)",
+      "type": "Third-party data breach",
+      "description": "Customer names, email addresses and purchase details exposed through reviews supplier Yotpo. Separate from David Jones' own 11 Dec incident.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-selfie-leslie",
+      "date": "2026-12-16",
+      "company": "Selfie Leslie",
+      "type": "Third-party data breach",
+      "description": "Yotpo's unauthorised access exposed customer names, emails and some telephone numbers; no payment details.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-lskd",
+      "date": "2026-12-16",
+      "company": "LSKD",
+      "type": "Third-party data breach",
+      "description": "Yotpo breach exposed Club LSKD members' names, email addresses and telephone numbers; card and bank details were not accessed.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-decjuba-yotpo",
+      "date": "2026-12-16",
+      "company": "Decjuba",
+      "type": "Third-party data breach",
+      "description": "Yotpo notified the retailer of downloaded names, email addresses and telephone numbers; Decjuba's own systems were unaffected.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-saba",
+      "date": "2026-12-16",
+      "company": "SABA",
+      "type": "Potential third-party data breach",
+      "description": "Review-provider Yotpo warned of possible access to customer personal data; the exact fields affected were not confirmed.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-sportscraft",
+      "date": "2026-12-16",
+      "company": "Sportscraft",
+      "type": "Third-party data breach",
+      "description": "Ratings/reviews provider Yotpo downloaded customer full names, emails and telephone numbers; not addresses or payment information.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-antler",
+      "date": "2026-12-16",
+      "company": "Antler Australia",
+      "type": "Third-party data breach",
+      "description": "Customer names, emails and telephone numbers were exposed through the Yotpo reviews platform.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-kmd-brands",
+      "date": "2026-12-16",
+      "company": "KMD Brands (Kathmandu, Rip Curl and Oboz)",
+      "type": "Potential third-party data breach",
+      "description": "The Yotpo supplier breach may have exposed names, contact and mailing details, and orders. Group brands share this one incident.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-purebaby",
+      "date": "2026-12-15",
+      "company": "Purebaby",
+      "type": "Potential third-party data breach",
+      "description": "Yotpo supplier incident potentially exposed customer names, emails, phone numbers and order details; not sensitive financial records.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-alpha-h",
+      "date": "2026-12-15",
+      "company": "Alpha-H",
+      "type": "Third-party data breach",
+      "description": "Yotpo advised that names, emails and telephone numbers of loyalty members were accessed and downloaded.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-mr-vitamins",
+      "date": "2026-12-15",
+      "company": "Mr Vitamins",
+      "type": "Potential third-party data breach",
+      "description": "Yotpo reported downloaded names and contacts; some customers' order details or postal addresses may also be involved.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-yotpo-teamm8",
+      "date": "2026-12-14",
+      "company": "TEAMM8",
+      "type": "Third-party data breach",
+      "description": "The Yotpo breach affected approximately 15% of customers, including names, emails and some numbers; own databases and card details unaffected.",
+      "sources": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-frank-body",
+      "date": "2026-12-17",
+      "company": "frank body",
+      "type": "Third-party data breach",
+      "description": "Rewards provider data was accessed; names, emails, order details and some telephone numbers were involved; no passwords or payment details.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-professionals-australia",
+      "date": "2026-12-17",
+      "company": "Professionals Australia",
+      "type": "Third-party cyber attack",
+      "description": "A flaw in a third-party integration allowed unauthorised Microsoft 365 document access between 8 and 11 Dec; some files may have been downloaded.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-ms-plus",
+      "date": "2026-12-17",
+      "company": "MS Plus",
+      "type": "Website compromise",
+      "description": "Unauthorised changes to a Funraisin fundraising page may have affected details of 17 donors; possible card exposure remained under investigation.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-berri-barmera",
+      "date": "2026-12-16",
+      "company": "Berri Barmera Council",
+      "type": "Ransomware attack",
+      "description": "Council reported that a contained ransomware incident allowed some file access. It assessed no risk to individuals and notified the ACSC.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-meaa",
+      "date": "2026-12-16",
+      "company": "Media, Entertainment and Arts Alliance",
+      "type": "Third-party data breach",
+      "description": "A technology provider was compromised, affecting some union member details; MEAA said its own portals and payment systems were unaffected.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-cpsu",
+      "date": "2026-12-16",
+      "company": "Community and Public Sector Union",
+      "type": "Third-party data breach",
+      "description": "Access via an external Microsoft 365 integration affected member names, telephone numbers and email addresses; not financial details.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-corrective-services",
+      "date": "2026-12-16",
+      "company": "Corrective Services NSW",
+      "type": "Data breach",
+      "description": "Unauthorised access to the Just Connect visits system may have affected approximately 550,000 current and former offender records.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-alliance-aviation",
+      "date": "2026-12-16",
+      "company": "Alliance Aviation Services",
+      "type": "Cyber attack / data breach",
+      "description": "A cyber incident affected limited staff, former-staff and contractor personal data and commercial information, not passenger records.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-miele",
+      "date": "2026-12-15",
+      "company": "Miele Australia",
+      "type": "Third-party data breach",
+      "description": "Bazaarvoice reviews-provider breach exposed some customer emails, order amounts, state and IP address information.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-austin-health",
+      "date": "2026-12-15",
+      "company": "Austin Health",
+      "type": "Cyber attack / data breach",
+      "description": "Unauthorised access to internal hospital information; hospital operations continued while potentially affected people were identified.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-bondi-sands",
+      "date": "2026-12-15",
+      "company": "Bondi Sands",
+      "type": "Third-party data breach",
+      "description": "Bazaarvoice supplier incident exposed names, emails and order information; payment details and passwords were not involved.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-designer-appliances",
+      "date": "2026-12-15",
+      "company": "Designer Appliances",
+      "type": "Third-party data breach",
+      "description": "Customer first names, emails, city/state, IP addresses and purchased items were accessed at reviews supplier Bazaarvoice.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-nsw-police-supplier",
+      "date": "2026-12-15",
+      "company": "NSW Police Force (service provider)",
+      "type": "Third-party cyber attack",
+      "description": "Police confirmed a security incident at a supplier, with preliminary indications that insurance-related information was accessed.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-nib-world-nomads",
+      "date": "2026-12-15",
+      "company": "World Nomads (nib Travel)",
+      "type": "Data breach",
+      "description": "Unauthorised access to a web service exposed names, birth dates and emails. The service was disabled; no payment or medical records reported affected.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-tafe-nsw",
+      "date": "2026-12-15",
+      "company": "TAFE NSW",
+      "type": "Unauthorised access",
+      "description": "Limited access affected approximately 1,600 student and staff email addresses and user IDs; no evidence of extraction at disclosure.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-hello-molly",
+      "date": "2026-12-14",
+      "company": "Hello Molly",
+      "type": "Third-party data breach",
+      "description": "Triple Whale analytics supplier breach exposed contact and shipping details and order totals; no payment or password records.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-maritime-safety-qld",
+      "date": "2026-12-14",
+      "company": "Maritime Safety Queensland",
+      "type": "Cyber attack / service disruption",
+      "description": "Government mapping/GIS service was taken offline following a cyber incident; no data loss was initially identified.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-tasmania-legal-aid",
+      "date": "2026-12-14",
+      "company": "Legal Aid Commission of Tasmania",
+      "type": "Attempted cyber attack",
+      "description": "eLodge was taken offline after suspicious access attempts; the commission found no evidence of successful compromise at disclosure.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-workforce-health",
+      "date": "2026-12-14",
+      "company": "Workforce Health Assessors",
+      "type": "Data breach",
+      "description": "A Metabase platform flaw allowed copying of health assessment information, with some Medicare, licence or passport details potentially involved.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-acnc",
+      "date": "2026-12-14",
+      "company": "Australian Charities and Not-for-profits Commission",
+      "type": "Third-party data breach",
+      "description": "A supplier-related incident exposed names and email addresses linked to 352 charity portal records; no evidence of copying was found.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-energy-qld-yurika",
+      "date": "2026-12-12",
+      "company": "Energy Queensland (Yurika)",
+      "type": "Third-party cyber attack",
+      "description": "An externally hosted meter-data platform was taken offline after unauthorised access; data extraction was not confirmed.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-afg",
+      "date": "2026-12-11",
+      "company": "Australian Finance Group",
+      "type": "Data breach",
+      "description": "Data concerning 13 brokers was accessed on two websites. Later suspicious activity led AFG to disable BrokerEngine.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-virgin-australia",
+      "date": "2026-12-11",
+      "company": "Virgin Australia",
+      "type": "Third-party data breach",
+      "description": "An employee enquiry service provider exposed names, work emails and positions of current or former workers and contractors.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-qld-parliament",
+      "date": "2026-12-11",
+      "company": "Queensland Parliamentary Service",
+      "type": "DDoS / service disruption",
+      "description": "Cyber attacks targeted parliamentary web services, forcing precautionary shutdowns; authorities reported no data compromise.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-sydney-uni",
+      "date": "2026-12-11",
+      "company": "University of Sydney",
+      "type": "Cyber attack",
+      "description": "Unauthorised activity was detected in the School of Mathematics and Statistics; some networks and servers were isolated.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-david-jones",
+      "date": "2026-12-11",
+      "company": "David Jones",
+      "type": "Data breach",
+      "description": "Unauthorised access to a customer system exposed names, contact details, dates of birth and purchase history; cards were reportedly not involved. Separate from Yotpo incident.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-north-sydney-council",
+      "date": "2026-12-11",
+      "company": "North Sydney Council",
+      "type": "Cyber attack / service disruption",
+      "description": "The council contained an eServices cyber incident; payments and planning tracking went offline with no personal information reported lost.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-jb-hifi",
+      "date": "2026-12-10",
+      "company": "JB Hi-Fi",
+      "type": "Third-party data breach",
+      "description": "An external provider for the Commercial and Education Portal exposed customer contact, delivery and limited payment details.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-black-dog",
+      "date": "2026-12-10",
+      "company": "Black Dog Institute",
+      "type": "Potential third-party data breach",
+      "description": "The organisation warned some donors that payment and contact details may have been affected by a fundraising provider compromise.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-forhealth",
+      "date": "2026-12-10",
+      "company": "ForHealth Group",
+      "type": "Data breach",
+      "description": "A cyber incident involved access to some personal information; medical and dental clinics remained open.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-regional-bank",
+      "date": "2026-12-10",
+      "company": "Regional Australia Bank",
+      "type": "Data breach",
+      "description": "Unauthorised access to bank-held data may have exposed member contact, account and transaction-history details; online banking remained secure.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-ordinary",
+      "date": "2026-12-10",
+      "company": "The Abnormal Beauty Company (The Ordinary)",
+      "type": "Third-party data breach",
+      "description": "Bazaarvoice reviews supplier exposed customer names, emails, order identifiers, city and IP details; not cards or passwords.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-endeavour",
+      "date": "2026-12-10",
+      "company": "Endeavour Group",
+      "type": "Third-party cyber attack",
+      "description": "Some shared technology systems were affected by the Woolworths incident; trading continued and no data theft was confirmed.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-tfe-hotels",
+      "date": "2026-12-10",
+      "company": "TFE Hotels",
+      "type": "Third-party data breach",
+      "description": "An external reservation provider was accessed, exposing a subset of guest details; no payment or identity documents reported affected.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-jcu",
+      "date": "2026-12-10",
+      "company": "James Cook University",
+      "type": "Cyber attack / data breach",
+      "description": "Unauthorised activity in university systems affected former and current Singapore students; source reported possible automated query activity.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-4wd-supacentre",
+      "date": "2026-12-10",
+      "company": "4WD Supacentre (Adventure Kings)",
+      "type": "Website compromise",
+      "description": "Compromised checkout between 30 Nov and 9 Dec may have captured payment and contact details entered by customers.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-mcphersons",
+      "date": "2026-12-10",
+      "company": "McPherson's",
+      "type": "Cyber attack / disruption",
+      "description": "Unauthorised IT access interrupted order fulfilment for Manicare and Swisspers; data theft had not been confirmed.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-4cyte",
+      "date": "2026-12-09",
+      "company": "4Cyte Pathology",
+      "type": "Cyber attack",
+      "description": "The provider confirmed unauthorised access limited to one device. Some staff data might be affected; no evidence of test-result access.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-st-vincents",
+      "date": "2026-12-09",
+      "company": "St Vincent's Hospital Melbourne",
+      "type": "Data breach",
+      "description": "Unauthorised access to internal hospital information; operations continued while the healthcare-sector incident was investigated.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-mind-australia",
+      "date": "2026-12-09",
+      "company": "Mind Australia",
+      "type": "Cyber attack",
+      "description": "The organisation confirmed unauthorised system access while investigating a criminal group's separate claims; data affected not yet established.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-estia",
+      "date": "2026-12-08",
+      "company": "Estia Health",
+      "type": "Data breach",
+      "description": "Unauthorised access to aged-care systems; information scope was under investigation and services continued.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-megaport",
+      "date": "2026-12-08",
+      "company": "Megaport / Latitude.sh",
+      "type": "Cyber attack",
+      "description": "Five Latitude.sh servers were compromised and a back-office customer database may have been accessed; data extraction not yet confirmed.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-bendigo-health",
+      "date": "2026-12-07",
+      "company": "Bendigo Health",
+      "type": "Data breach",
+      "description": "Access to internal information was identified following a 3 Dec detection; healthcare delivery was unaffected.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-scanlan-theodore",
+      "date": "2026-12-05",
+      "company": "Scanlan Theodore",
+      "type": "Potential third-party data breach",
+      "description": "A Triple Whale supplier breach may have exposed customer contact, address and purchase details; no card or password data.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-petsure",
+      "date": "2026-12-05",
+      "company": "PetSure",
+      "type": "Data breach",
+      "description": "An incident involving cloud storage for the customer portal affected a limited number of customers.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-village-roadshow",
+      "date": "2026-12-05",
+      "company": "Village Roadshow Theme Parks",
+      "type": "Third-party data breach",
+      "description": "Ticketing provider accesso exposed some customer contact information from online orders.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-maytronics-au",
+      "date": "2026-12-04",
+      "company": "Maytronics Australia",
+      "type": "Data breach",
+      "description": "Unauthorised access to customer-facing services exposed contact and order information and hashed passwords.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-regis",
+      "date": "2026-12-04",
+      "company": "Regis Healthcare",
+      "type": "Data breach",
+      "description": "Some employee, resident and visitor information was affected; clinical records and government identifiers were initially reported unaffected.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-sea-life",
+      "date": "2026-12-04",
+      "company": "SEA LIFE Melbourne Aquarium",
+      "type": "Third-party data breach",
+      "description": "A supplier incident exposed annual-pass holder names, dates of birth, address and contact information.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-albury-health",
+      "date": "2026-12-03",
+      "company": "Albury Wodonga Health",
+      "type": "Data breach",
+      "description": "Unauthorised access to internal information was detected; patient care continued while impact was investigated.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-cabrini",
+      "date": "2026-12-03",
+      "company": "Cabrini Health",
+      "type": "Data breach",
+      "description": "Unauthorised access to an administrative staff account exposed business and limited patient information; some material was later published.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-dan-murphys",
+      "date": "2026-12-03",
+      "company": "Dan Murphy's",
+      "type": "Data breach",
+      "description": "Unauthorised access to the My Dan's membership platform affected personal information for a small share of loyalty members.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-doordash-au",
+      "date": "2026-12-03",
+      "company": "DoorDash (Australian customers)",
+      "type": "Data breach",
+      "description": "The company said attackers used AI tools to obtain names, emails, phone numbers and delivery addresses of users in several countries including Australia.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-kmart-amp",
+      "date": "2026-12-18",
+      "company": "AMP Bank (Simpology)",
+      "type": "Third-party data breach",
+      "description": "A mortgage technology provider incident affected identity and loan application documents for approximately 4,950 people.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-klevo",
+      "date": "2026-12-17",
+      "company": "Klevo / Fly Wallet",
+      "type": "Potential third-party data breach",
+      "description": "A provider incident may have involved names, contact details and payment tokens for about 1,800 Australian customers; no full card numbers.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-golf-australia",
+      "date": "2026-12-18",
+      "company": "Golf Australia",
+      "type": "Cyber attack / data breach",
+      "description": "Golf Australia was named among organisations reporting a cyber incident; the nature and scope remained under investigation.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-hearing-au",
+      "date": "2026-12-16",
+      "company": "Hearing Australia",
+      "type": "Ransomware claim (unverified)",
+      "description": "The 2027 Dataleaks group listed the organisation; no independently confirmed compromise or customer impact was established.",
+      "sources": [
+        "https://www.nickosullivan.id.au/posts/nq-cyber-watch-hearing-australia-2027-dataleaks-claim/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-metro-fin",
+      "date": "2026-12-16",
+      "company": "Metro Finance",
+      "type": "Ransomware claim (unverified)",
+      "description": "2027 Dataleaks posted an allegation of stolen financial information; the organisation's compromise was not independently verified.",
+      "sources": [
+        "https://www.threatintel.co.nz/three-more-australian-organisations-listed-by-2027-dataleaks-as-stolen-data-claims-grow/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-warrigal",
+      "date": "2026-12-16",
+      "company": "Warrigal",
+      "type": "Ransomware claim (unverified)",
+      "description": "2027 Dataleaks named the aged-care provider and alleged data theft; the allegation and scope were not independently confirmed.",
+      "sources": [
+        "https://www.threatintel.co.nz/2027-dataleaks-adds-two-more-australian-victims-childrens-medical-records-and-aged-care-resident-data-exposed/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-arnold-thomas",
+      "date": "2026-12-15",
+      "company": "Arnold Thomas & Becker",
+      "type": "Ransomware claim (unverified)",
+      "description": "An extortion group claimed to hold law-firm enquiry records. The law firm had not independently verified the claimed breach.",
+      "sources": [
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-cgw",
+      "date": "2026-12-14",
+      "company": "CGW",
+      "type": "Ransomware claim (unverified)",
+      "description": "2027 Dataleaks listed a domain associated with CGW, alleging stolen data. No independent breach confirmation found.",
+      "sources": [
+        "https://www.threatintel.co.nz/three-more-australian-organisations-listed-by-2027-dataleaks-as-stolen-data-claims-grow/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-repco",
+      "date": "2026-12-07",
+      "company": "Repco",
+      "type": "Ransomware claim (unverified)",
+      "description": "The N0n group listed Repco on its leak site; public reporting did not independently establish a breach.",
+      "sources": [
+        "https://kirbyidau.com/australian-cyber-aware-cyber-incidents-listing/",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-h-j-langdon",
+      "date": "2026-12-08",
+      "company": "H.J. Langdon & Co",
+      "type": "Ransomware claim (unverified)",
+      "description": "Aurora posted an extortion claim about the company on a leak site; no organisation confirmation established.",
+      "sources": [
+        "https://quiescence.eu/cybersecurity/country/au/",
+        "https://assured.au/insights/australian-breach-tracker/"
       ]
     }
   ]

@@ -4,12 +4,12 @@
     "month": "2026-12",
     "date_basis": "first_public_disclosure_or_report",
     "generated": "2026-12-19",
-    "method": "Source-backed public reports. Not a complete census; may include disclosure of earlier incidents. Distinct entries are deduplicated by incident id; allegations are not confirmed breaches."
+    "method": "Curated December disclosures affecting New Zealand, including confirmed breaches, service disruptions and clearly labelled media-only supplier exposure reports; past attack dates do not become December incident dates."
   },
   "incidents": [
     {
       "id": "nz-nzme",
-      "date": "2026-12-08",
+      "date": "2026-12-04",
       "company": "NZME",
       "type": "Data breach",
       "description": "The publisher reported unauthorised access to subscriber systems. Customer payment information was believed not to be compromised.",
@@ -19,7 +19,7 @@
     },
     {
       "id": "nz-spinoff",
-      "date": "2026-12-08",
+      "date": "2026-12-04",
       "company": "The Spinoff",
       "type": "Data breach",
       "description": "A cyber attack affected approximately 2% of accounts, with possible access to names, email addresses, donation details and partial payment-card information.",
@@ -69,12 +69,404 @@
     },
     {
       "id": "nz-woolworths",
-      "date": "2026-12-18",
+      "date": "2026-12-08",
       "company": "Woolworths New Zealand",
       "type": "Cyber attack / potential data breach",
-      "description": "The group told New Zealand Everyday Rewards members their personal information may have been accessed in the further 8 December attack; NZ online shopping remained unavailable.",
+      "description": "A second cyber attack interrupted New Zealand online shopping and Everyday Rewards on 8 Dec. By 18 Dec, Woolworths warned some NZ members' data might also have been accessed. Separate from the initial Australian 4 Dec data breach.",
       "sources": [
         "https://www.1news.co.nz/2026/12/18/woolworths-cyber-attack-nz-customer-data-may-have-been-exposed/"
+      ]
+    },
+    {
+      "id": "nz-kmart",
+      "date": "2026-12-19",
+      "company": "Kmart New Zealand",
+      "type": "Third-party data breach",
+      "description": "New Zealand Kmart customers were told that names, email addresses and order details were exposed through its Yotpo product reviews provider.",
+      "sources": [
+        "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/19/kmart-customer-data-accessed-in-cyber-breach/",
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-ombudsman",
+      "date": "2026-12-18",
+      "company": "Office of the Ombudsman",
+      "type": "Data breach",
+      "description": "Unauthorised access to the Te Puna Mātauranga learning platform may have affected 832 user profiles.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-psa",
+      "date": "2026-12-18",
+      "company": "Public Service Association",
+      "type": "Third-party data breach",
+      "description": "Union confirmed a breach at an external IT provider; the categories and number of affected member records were not yet known.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-toniq",
+      "date": "2026-12-18",
+      "company": "Toniq",
+      "type": "Cyber attack",
+      "description": "Pharmacy software supplier confirmed unauthorised system access; impact on pharmacies and patient information was being investigated.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-kowtow",
+      "date": "2026-12-17",
+      "company": "Kowtow",
+      "type": "Third-party data breach",
+      "description": "Customer names, phone numbers and emails were exposed by the breach at loyalty and reviews provider Yotpo.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-mocka",
+      "date": "2026-12-17",
+      "company": "Mocka",
+      "type": "Third-party data breach",
+      "description": "The Yotpo breach exposed customer names, email addresses and phone numbers, the retailer warned.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-school-boards",
+      "date": "2026-12-17",
+      "company": "New Zealand School Boards Association",
+      "type": "Third-party data breach",
+      "description": "Members were instructed to reset passwords after a breach at the EzyStream membership application provider.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-turnitin-schools",
+      "date": "2026-12-17",
+      "company": "New Zealand schools (Turnitin)",
+      "type": "Third-party data breach",
+      "description": "New Zealand's education ministry reported that up to 900 schools were implicated in a breach at plagiarism-checking service Turnitin.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-nz-muscle",
+      "date": "2026-12-17",
+      "company": "NZ Muscle",
+      "type": "Third-party data breach",
+      "description": "Yotpo breach exposed customer details, including some orders made after NZ Muscle ended its supplier contract.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-ruby",
+      "date": "2026-12-16",
+      "company": "Ruby",
+      "type": "Third-party data breach",
+      "description": "Loyalty-club members were notified that their details were exposed in the Yotpo supplier incident.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-heb",
+      "date": "2026-12-15",
+      "company": "HEB Construction",
+      "type": "Third-party data breach",
+      "description": "Former workers' contact, bank account and next-of-kin information was accessed through an external personnel system.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-kmd",
+      "date": "2026-12-15",
+      "company": "KMD Brands (Kathmandu and Rip Curl)",
+      "type": "Third-party data breach",
+      "description": "Yotpo breach may have affected New Zealand customers' names, contact and purchase details; passwords and payment details were reportedly unaffected.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-sleep-store",
+      "date": "2026-12-15",
+      "company": "The Sleep Store",
+      "type": "Third-party data breach",
+      "description": "The retailer notified customers that personal details retained by its Yotpo loyalty provider were involved in the breach.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-miele-nz",
+      "date": "2026-12-14",
+      "company": "Miele New Zealand",
+      "type": "Third-party data breach",
+      "description": "Bazaarvoice review-platform breach exposed details of some New Zealand and Australian customers, including emails and order information.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-david-jones",
+      "date": "2026-12-11",
+      "company": "David Jones (NZ customers)",
+      "type": "Data breach",
+      "description": "New Zealand loyalty customers' contact details, birth dates and purchase histories were among records accessed in David Jones' own systems. Separate from the Yotpo supplier incident.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-nz-bar",
+      "date": "2026-12-11",
+      "company": "New Zealand Bar Association",
+      "type": "Third-party data breach",
+      "description": "Members were asked to reset credentials after a late-November compromise at EzyStream, provider of the association's member benefits app.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-crown-law",
+      "date": "2026-12-10",
+      "company": "Crown Law",
+      "type": "Cyber attack",
+      "description": "The government law office reported a December disclosure of unauthorised access occurring in November; details of any copied advice were unconfirmed.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-mbie",
+      "date": "2026-12-10",
+      "company": "Ministry of Business, Innovation and Employment",
+      "type": "Website compromise",
+      "description": "An obsolete chatbot-test web address redirected visitors to a gambling site; MBIE investigated possible cloud-provider misconfiguration.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-stacked",
+      "date": "2026-12-07",
+      "company": "Stacked (Lightning Pay)",
+      "type": "Data breach",
+      "description": "Crypto payment platform reported theft of 6,588 names/emails and 1,792 bank account numbers; no bitcoin holdings taken.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-doordash-nz",
+      "date": "2026-12-03",
+      "company": "DoorDash New Zealand customers",
+      "type": "Data breach",
+      "description": "DoorDash disclosed exposure of some contact and delivery address records in several countries, including New Zealand.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-easy-crypto",
+      "date": "2026-12-03",
+      "company": "Easy Crypto",
+      "type": "Data breach",
+      "description": "A legacy database was accessed, affecting approximately 238,000 New Zealand customer records, according to the firm's owner.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-niff",
+      "date": "2026-12-03",
+      "company": "National Infrastructure Funding and Financing",
+      "type": "Website compromise",
+      "description": "The agency removed 41 hidden gambling links from its homepage; it reported that affected content originated at its web-hosting provider.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-noel-leeming",
+      "date": "2026-12-03",
+      "company": "Noel Leeming",
+      "type": "Third-party data breach",
+      "description": "About 30,000 customer details were affected by the Bazaarvoice reviews-provider incident; The Warehouse Group said its own systems were not breached.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-animates",
+      "date": "2026-12-01",
+      "company": "Animates",
+      "type": "Third-party data breach",
+      "description": "Approximately 10,000 customer records were exposed via reviews provider Bazaarvoice, with affected customers notified.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-briscoes",
+      "date": "2026-12-01",
+      "company": "Briscoes",
+      "type": "Third-party data breach",
+      "description": "Customer order and contact information was affected by the Bazaarvoice product-reviews incident.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-mitre10",
+      "date": "2026-12-01",
+      "company": "Mitre 10",
+      "type": "Third-party data breach",
+      "description": "Approximately 25,000 customers were affected through Bazaarvoice; Mitre 10 said its own systems were not breached.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-rebel-sport",
+      "date": "2026-12-01",
+      "company": "Rebel Sport NZ",
+      "type": "Third-party data breach",
+      "description": "Customers were advised that personal and order details held by Bazaarvoice were taken.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-moorup",
+      "date": "2026-12-15",
+      "company": "Moorup",
+      "type": "Data breach",
+      "description": "The device trade-in service warned that customer names, addresses and driving licence numbers may have been compromised.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-nz-reserve-bank",
+      "date": "2026-12-11",
+      "company": "Reserve Bank of New Zealand",
+      "type": "Precautionary service outage",
+      "description": "Reserve Bank temporarily disabled its website to resolve security weaknesses; payment systems were not affected and no breach confirmed.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-yotpo-bushbuck",
+      "date": "2026-12-18",
+      "company": "Bushbuck",
+      "type": "Reported potential third-party exposure",
+      "description": "Retailer named by RNZ as affected by Yotpo; no direct retailer confirmation found.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-yotpo-jamie-kay",
+      "date": "2026-12-18",
+      "company": "Jamie Kay",
+      "type": "Reported potential third-party exposure",
+      "description": "RNZ named this retailer among those potentially affected by Yotpo; no retailer statement verified.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-yotpo-swanndri",
+      "date": "2026-12-18",
+      "company": "Swanndri",
+      "type": "Reported potential third-party exposure",
+      "description": "RNZ listed the brand among possible Yotpo-affected retailers; the organisation's own notification was not verified.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-yotpo-archie-nz",
+      "date": "2026-12-17",
+      "company": "Archies Footwear NZ",
+      "type": "Reported potential third-party exposure",
+      "description": "RNZ named the retailer in its Yotpo coverage; New Zealand-specific customer impact not independently confirmed.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-yotpo-bargain-chemist",
+      "date": "2026-12-17",
+      "company": "Bargain Chemist",
+      "type": "Reported potential third-party exposure",
+      "description": "RNZ linked the retailer to the Yotpo supplier incident, but no direct customer notice was verified.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-yotpo-emma-lewisham",
+      "date": "2026-12-17",
+      "company": "Emma Lewisham",
+      "type": "Reported potential third-party exposure",
+      "description": "The retailer was named in RNZ's Yotpo report; local customer impact was not independently confirmed.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-yotpo-healthpost",
+      "date": "2026-12-17",
+      "company": "Healthpost",
+      "type": "Reported potential third-party exposure",
+      "description": "RNZ identified the retailer among potentially affected Yotpo customers; local exposure awaits confirmation.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-yotpo-kings-seeds",
+      "date": "2026-12-17",
+      "company": "Kings Seeds",
+      "type": "Reported potential third-party exposure",
+      "description": "RNZ named the retailer in supplier breach coverage, without a verified retailer notice.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-yotpo-bear-moo",
+      "date": "2026-12-16",
+      "company": "Bear & Moo",
+      "type": "Reported potential third-party exposure",
+      "description": "NZ Herald reported possible customer involvement in the Yotpo breach; no direct merchant confirmation located.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/"
+      ]
+    },
+    {
+      "id": "nz-bunnings-initial",
+      "date": "2026-12-10",
+      "company": "Bunnings New Zealand (initial breach)",
+      "type": "Data breach",
+      "description": "Bunnings disclosed unauthorised access to approximately 70,000 customer and supplier records across Australia and New Zealand. Separate from the further online-order-system incident disclosed on 14 Dec.",
+      "sources": [
+        "https://fmcybersecurity.com/en/insights/attacks/new-zealand/",
+        "https://www.itstuffed.co.nz/news/nz-cyber-incidents-october-december-2026"
       ]
     }
   ]
