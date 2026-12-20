@@ -2,7 +2,7 @@
   "metadata": {
     "vendor": "Mozilla",
     "product": "Firefox desktop and Firefox ESR",
-    "generated": "2026-12-13",
+    "generated": "2026-12-20",
     "metric": "Unique CVEs documented in Mozilla Firefox desktop and Firefox ESR security advisories announced in each calendar month",
     "metric_label": "Firefox security CVEs",
     "source": "Mozilla Foundation Security Advisories",
@@ -2432,7 +2432,7 @@
     },
     {
       "month": "2026-12",
-      "firefox_security_cves": 126,
+      "firefox_security_cves": 127,
       "cves": [
         "CVE-2026-124866",
         "CVE-2026-124925",
@@ -2559,13 +2559,15 @@
         "CVE-2026-147138",
         "CVE-2026-147139",
         "CVE-2026-147140",
-        "CVE-2026-147141"
+        "CVE-2026-147141",
+        "CVE-2026-151049"
       ],
       "advisories": [
         "MFSA2026-136",
         "MFSA2026-137",
         "MFSA2026-138",
-        "MFSA2026-139"
+        "MFSA2026-139",
+        "MFSA2026-142"
       ]
     }
   ],
@@ -2592,7 +2594,7 @@
     },
     {
       "year": 2026,
-      "firefox_security_cves": 1169,
+      "firefox_security_cves": 1170,
       "partial_year": false
     }
   ]
