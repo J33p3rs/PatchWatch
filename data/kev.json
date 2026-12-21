@@ -5,7 +5,7 @@
     "source_branch": "develop",
     "catalog_version": "2026.12.18",
     "catalog_date_released": "2026-12-18T19:46:51.5617Z",
-    "generated": "2026-12-20",
+    "generated": "2026-12-21",
     "metric": "CVEs added to CISA KEV per calendar month, grouped by dateAdded",
     "coverage_start": "2021-11",
     "coverage_end": "2026-12",
