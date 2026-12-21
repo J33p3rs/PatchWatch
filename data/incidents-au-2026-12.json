@@ -3,7 +3,7 @@
     "country": "Australia",
     "month": "2026-12",
     "date_basis": "first_public_disclosure_or_report",
-    "generated": "2026-12-19",
+    "generated": "2026-12-21",
     "method": "Curated, source-attributed December public disclosures and notices; includes explicitly labelled unverified extortion claims and service disruptions, not a census of confirmed breaches. Multiple affected organisations at a supplier may have distinct rows; report/claim dates do not establish attack dates."
   },
   "incidents": [
@@ -32,9 +32,10 @@
       "date": "2026-12-08",
       "company": "Australia Post",
       "type": "Data breach",
-      "description": "Unauthorised access exposed sender and recipient details for about five million customers and employment information for approximately 335,000 current or former staff.",
+      "description": "Unauthorised access exposed sender and recipient details for about five million customers and employment information for approximately 335,000 current or former staff. On 17 December Australia Post reported interim court injunctions restricting dissemination and use of the data.",
       "sources": [
-        "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+        "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+        "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
       ]
     },
     {
@@ -92,9 +93,10 @@
       "date": "2026-12-12",
       "company": "Queensland Department of Justice",
       "type": "Social engineering / data breach",
-      "description": "An impersonation and phishing incident exposed more than 11,000 department documents, including confidential records involving crime victims and witnesses.",
+      "description": "An IT impersonation phishing incident exposed more than 11,600 files, including confidential information relating to 199 victims of crime at Beenleigh Magistrates Court, confirmed on 18 December.",
       "sources": [
-        "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+        "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+        "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
       ]
     },
     {
@@ -1008,19 +1010,21 @@
       "date": "2026-12-17",
       "company": "Klevo / Fly Wallet",
       "type": "Potential third-party data breach",
-      "description": "A provider incident may have involved names, contact details and payment tokens for about 1,800 Australian customers; no full card numbers.",
+      "description": "A third-party provider incident may have exposed contact details and card tokens for about 1,800 Australian customers. Tokens were replaced; no card numbers, PINs, passwords or identity documents were involved.",
       "sources": [
-        "https://assured.au/insights/australian-breach-tracker/"
+        "https://assured.au/insights/australian-breach-tracker/",
+        "https://announcements.asx.com.au/asxpdf/20261217/pdf/077zb8s4fbchtb.pdf"
       ]
     },
     {
       "id": "au-golf-australia",
       "date": "2026-12-18",
       "company": "Golf Australia",
-      "type": "Cyber attack / data breach",
-      "description": "Golf Australia was named among organisations reporting a cyber incident; the nature and scope remained under investigation.",
+      "type": "Third-party security incident",
+      "description": "Unauthorised activity at a third-party software provider prompted Golf Australia to disconnect external integrations to GA CONNECT. No further unauthorised activity was detected after disconnection; data exposure was not established.",
       "sources": [
-        "https://assured.au/insights/australian-breach-tracker/"
+        "https://assured.au/insights/australian-breach-tracker/",
+        "https://www.brisbanetimes.com.au/national/aldi-struck-by-security-incident-hours-after-kmart-cyber-attack-20261219-p61nqc.html"
       ]
     },
     {
@@ -1097,6 +1101,59 @@
       "sources": [
         "https://quiescence.eu/cybersecurity/country/au/",
         "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-aldi",
+      "date": "2026-12-19",
+      "company": "ALDI Australia",
+      "type": "Security incident / IT disruption",
+      "description": "ALDI confirmed disruption to internal applications and some supplier systems; it reported no customer data impact or supply-chain disruption. Restoration was underway.",
+      "sources": [
+        "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8",
+        "https://www.brisbanetimes.com.au/national/aldi-struck-by-security-incident-hours-after-kmart-cyber-attack-20261219-p61nqc.html"
+      ]
+    },
+    {
+      "id": "au-officeworks-moorup",
+      "date": "2026-12-14",
+      "company": "Officeworks (Moorup)",
+      "type": "Potential third-party data breach",
+      "description": "Trade-in provider Moorup notified Officeworks of possible exposure of names, contact details and driver licence or passport numbers for about 10,000 customers. Separate from the Bazaarvoice incident.",
+      "sources": [
+        "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/moorup_media_release.pdf"
+      ]
+    },
+    {
+      "id": "au-officeworks-bazaarvoice",
+      "date": null,
+      "company": "Officeworks (Bazaarvoice)",
+      "type": "Potential third-party data breach",
+      "description": "Reviews provider Bazaarvoice advised that reviewer email addresses, nicknames and order IDs may have been accessed; passwords and payment information were unaffected. Separate from Moorup. Exact first public report date uncertain.",
+      "sources": [
+        "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/bazaarvoice_media_release.pdf",
+        "https://cyberincidents.au/newsletter/daily-2026-12-18"
+      ]
+    },
+    {
+      "id": "au-home-affairs",
+      "date": "2026-12-20",
+      "company": "Department of Home Affairs",
+      "type": "Cyber attack / service disruption",
+      "description": "A cyber incident affected a limited number of non-core online services. Some forms and portals were taken offline as a precaution; data exposure has not been confirmed.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+        "https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/"
+      ]
+    },
+    {
+      "id": "au-coles-dec-ddos",
+      "date": "2026-12-18",
+      "company": "Coles",
+      "type": "Reported suspected DDoS / service disruption",
+      "description": "ABC News reported that a Coles source attributed online service outages on 16 December to a separate suspected DDoS attack. Coles acknowledged online performance issues but did not confirm a cyber attack. Separate from the incident publicly disclosed on 16 November 2026.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
       ]
     }
   ]
