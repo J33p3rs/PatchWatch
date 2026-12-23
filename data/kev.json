@@ -3,9 +3,9 @@
     "source": "CISA Known Exploited Vulnerabilities catalog",
     "source_repository": "https://github.com/cisagov/kev-data",
     "source_branch": "develop",
-    "catalog_version": "2026.12.18",
-    "catalog_date_released": "2026-12-18T19:46:51.5617Z",
-    "generated": "2026-12-22",
+    "catalog_version": "2026.12.22",
+    "catalog_date_released": "2026-12-22T17:44:22.387Z",
+    "generated": "2026-12-23",
     "metric": "CVEs added to CISA KEV per calendar month, grouped by dateAdded",
     "coverage_start": "2021-11",
     "coverage_end": "2026-12",
@@ -407,8 +407,8 @@
         {
           "cve_id": "CVE-2018-7600",
           "vendor_project": "Drupal",
-          "product": "Drupal Core",
-          "vulnerability_name": "Drupal Core Remote Code Execution Vulnerability",
+          "product": "Drupal core",
+          "vulnerability_name": "Drupal core Remote Code Execution Vulnerability",
           "date_added": "2021-11-03",
           "due_date": "2022-05-03",
           "known_ransomware_campaign_use": "Known"
@@ -1146,7 +1146,7 @@
           "cve_id": "CVE-2020-16013",
           "vendor_project": "Google",
           "product": "Chromium V8",
-          "vulnerability_name": "Google Chromium V8 Incorrect Implementation Vulnerabililty",
+          "vulnerability_name": "Google Chromium V8 Incorrect Implementation Vulnerability",
           "date_added": "2021-11-03",
           "due_date": "2022-05-03",
           "known_ransomware_campaign_use": "Unknown"
@@ -3173,8 +3173,8 @@
         {
           "cve_id": "CVE-2021-20038",
           "vendor_project": "SonicWall",
-          "product": "SMA 100 Appliances",
-          "vulnerability_name": "SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability",
+          "product": "SMA100 Appliances",
+          "vulnerability_name": "SonicWall SMA100 Appliances Stack-Based Buffer Overflow Vulnerability",
           "date_added": "2022-01-28",
           "due_date": "2022-02-11",
           "known_ransomware_campaign_use": "Known"
@@ -3932,7 +3932,7 @@
         {
           "cve_id": "CVE-2017-12231",
           "vendor_project": "Cisco",
-          "product": "IOS software",
+          "product": "IOS Software",
           "vulnerability_name": "Cisco IOS Software Network Address Translation Denial-of-Service Vulnerability",
           "date_added": "2022-03-03",
           "due_date": "2022-03-24",
@@ -4085,7 +4085,7 @@
         {
           "cve_id": "CVE-2017-6744",
           "vendor_project": "Cisco",
-          "product": "IOS software",
+          "product": "IOS Software",
           "vulnerability_name": "Cisco IOS Software SNMP Remote Code Execution Vulnerability",
           "date_added": "2022-03-03",
           "due_date": "2022-03-24",
@@ -9945,7 +9945,7 @@
           "cve_id": "CVE-2021-36380",
           "vendor_project": "Sunhillo",
           "product": "SureLine",
-          "vulnerability_name": "Sunhillo SureLine OS Command Injection Vulnerablity",
+          "vulnerability_name": "Sunhillo SureLine OS Command Injection Vulnerability",
           "date_added": "2024-03-05",
           "due_date": "2024-03-26",
           "known_ransomware_campaign_use": "Unknown"
@@ -10782,7 +10782,7 @@
           "cve_id": "CVE-2014-0497",
           "vendor_project": "Adobe",
           "product": "Flash Player",
-          "vulnerability_name": "Adobe Flash Player Integer Underflow Vulnerablity",
+          "vulnerability_name": "Adobe Flash Player Integer Underflow Vulnerability",
           "date_added": "2024-09-17",
           "due_date": "2024-10-08",
           "known_ransomware_campaign_use": "Unknown"
@@ -10791,7 +10791,7 @@
           "cve_id": "CVE-2014-0502",
           "vendor_project": "Adobe",
           "product": "Flash Player",
-          "vulnerability_name": "Adobe Flash Player Double Free Vulnerablity",
+          "vulnerability_name": "Adobe Flash Player Double Free Vulnerability",
           "date_added": "2024-09-17",
           "due_date": "2024-10-08",
           "known_ransomware_campaign_use": "Unknown"
@@ -12863,8 +12863,8 @@
         {
           "cve_id": "CVE-2025-8875",
           "vendor_project": "N-able",
-          "product": "N-Central",
-          "vulnerability_name": "N-able N-Central Insecure Deserialization Vulnerability",
+          "product": "N-central",
+          "vulnerability_name": "N-able N-central Insecure Deserialization Vulnerability",
           "date_added": "2025-08-13",
           "due_date": "2025-08-20",
           "known_ransomware_campaign_use": "Unknown"
@@ -12872,8 +12872,8 @@
         {
           "cve_id": "CVE-2025-8876",
           "vendor_project": "N-able",
-          "product": "N-Central",
-          "vulnerability_name": "N-able N-Central Command Injection Vulnerability",
+          "product": "N-central",
+          "vulnerability_name": "N-able N-central Command Injection Vulnerability",
           "date_added": "2025-08-13",
           "due_date": "2025-08-20",
           "known_ransomware_campaign_use": "Unknown"
@@ -13326,7 +13326,7 @@
           "cve_id": "CVE-2025-54236",
           "vendor_project": "Adobe",
           "product": "Commerce and Magento",
-          "vulnerability_name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
+          "vulnerability_name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
           "date_added": "2025-10-24",
           "due_date": "2025-11-14",
           "known_ransomware_campaign_use": "Unknown"
@@ -14504,7 +14504,7 @@
         {
           "cve_id": "CVE-2026-20122",
           "vendor_project": "Cisco",
-          "product": "Catalyst SD-WAN Manger",
+          "product": "Catalyst SD-WAN Manager",
           "vulnerability_name": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
           "date_added": "2026-04-20",
           "due_date": "2026-04-23",
@@ -16671,7 +16671,7 @@
     },
     {
       "month": "2026-12",
-      "kev_added_cves": 51,
+      "kev_added_cves": 53,
       "cves": [
         {
           "cve_id": "CVE-2026-87887",
@@ -17131,6 +17131,24 @@
           "date_added": "2026-12-18",
           "due_date": "2026-12-21",
           "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-138442",
+          "vendor_project": "ServiceNow",
+          "product": "ServiceNow AI Platform",
+          "vulnerability_name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+          "date_added": "2026-12-22",
+          "due_date": "2026-12-25",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-145459",
+          "vendor_project": "Apple",
+          "product": "iOS and iPadOS",
+          "vulnerability_name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+          "date_added": "2026-12-22",
+          "due_date": "2026-12-25",
+          "known_ransomware_campaign_use": "Unknown"
         }
       ]
     }
@@ -17158,7 +17176,7 @@
     },
     {
       "year": 2026,
-      "kev_added_cves": 377,
+      "kev_added_cves": 379,
       "partial_year": false
     }
   ]

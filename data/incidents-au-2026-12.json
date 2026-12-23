@@ -3,7 +3,7 @@
     "country": "Australia",
     "month": "2026-12",
     "date_basis": "first_public_disclosure_or_report",
-    "generated": "2026-12-21",
+    "generated": "2026-12-23",
     "method": "Curated, source-attributed December public disclosures and notices; includes explicitly labelled unverified extortion claims and service disruptions, not a census of confirmed breaches. Multiple affected organisations at a supplier may have distinct rows; report/claim dates do not establish attack dates."
   },
   "incidents": [
@@ -1020,11 +1020,12 @@
       "id": "au-golf-australia",
       "date": "2026-12-18",
       "company": "Golf Australia",
-      "type": "Third-party security incident",
-      "description": "Unauthorised activity at a third-party software provider prompted Golf Australia to disconnect external integrations to GA CONNECT. No further unauthorised activity was detected after disconnection; data exposure was not established.",
+      "type": "Third-party data breach",
+      "description": "On 22 December Golf Australia confirmed access to data of 4,405 golfers across 38 clubs and facilities through MiClub connection credentials. Names, contact details, dates of birth and a few addresses were involved; no passwords or financial information was accessed. This updates the earlier GA CONNECT incident.",
       "sources": [
         "https://assured.au/insights/australian-breach-tracker/",
-        "https://www.brisbanetimes.com.au/national/aldi-struck-by-security-incident-hours-after-kmart-cyber-attack-20261219-p61nqc.html"
+        "https://www.brisbanetimes.com.au/national/aldi-struck-by-security-incident-hours-after-kmart-cyber-attack-20261219-p61nqc.html",
+        "https://golf.com.au/news/ga-connect-cyber-incident-update"
       ]
     },
     {
@@ -1154,6 +1155,137 @@
       "description": "ABC News reported that a Coles source attributed online service outages on 16 December to a separate suspected DDoS attack. Coles acknowledged online performance issues but did not confirm a cyber attack. Separate from the incident publicly disclosed on 16 November 2026.",
       "sources": [
         "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
+      ]
+    },
+    {
+      "id": "au-qld-health-maple",
+      "date": "2026-12-22",
+      "company": "Queensland Health",
+      "type": "Third-party data breach",
+      "description": "Unauthorised access to the MAPLE licensing and compliance platform affected 28,965 individuals and 6,841 businesses. No patient or clinical records were accessed; no evidence of compromise of the department network.",
+      "sources": [
+        "https://www.nine.com.au/australia-news/qld/queensland-health-data-breach-20261222-p61oc2.html"
+      ]
+    },
+    {
+      "id": "au-dicker-data",
+      "date": "2026-12-21",
+      "company": "Dicker Data",
+      "type": "Cyber attack / third-party access",
+      "description": "An intruder accessed Microsoft cloud partner management environments. The 22 December ASX update reported access to 57 tenancies belonging to 48 partners and customers; core operations were unaffected and no data theft had been identified as of that update.",
+      "sources": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+        "https://www.marketindex.com.au/asx/ddr/announcements/cyber-security-incident-2A1718496",
+        "https://www.dickerdata.co.nz/blog/cyber-security-incident-update"
+      ]
+    },
+    {
+      "id": "au-state-trustees",
+      "date": "2026-12-22",
+      "company": "State Trustees Victoria",
+      "type": "Reported data breach",
+      "description": "Media reported client notifications on 22 December. On 23 December the chief executive confirmed limited banking details were involved in a small number of cases; the number of affected clients remains undisclosed.",
+      "sources": [
+        "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+        "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+      ]
+    },
+    {
+      "id": "au-dye-durham",
+      "date": "2026-12-22",
+      "company": "Dye & Durham Australia",
+      "type": "Suspected cyber incident / service disruption",
+      "description": "Dye & Durham reported suspicious activity to banking clients and suspended Search Manager services. A cyber attack or access to client information had not been confirmed; the investigation was continuing.",
+      "sources": [
+        "https://www.bankingday.com/dye-durham-breached-mortgage-settlements-affected",
+        "https://www.theaustralian.com.au/business/suspected-cyber-attack-forces-bank-property-software-provider-dye-durham-offline/news-story/acfd2db79d437458590d45d765408afd",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-nib-document-storage",
+      "date": "2026-12-22",
+      "company": "nib Group",
+      "type": "Data breach",
+      "description": "An ASX disclosure confirmed unauthorised access to internal document storage containing names, birth dates, customer numbers and contact details of about 60,000 policyholders from 2020–2021, and some corporate records. Separate from GU Health and the earlier World Nomads incident.",
+      "sources": [
+        "https://company-announcements.afr.com/asx/nhf/f7869773-fdc8-11f1-a197-a209c13c29bb.pdf",
+        "https://www.reuters.com/legal/litigation/australian-insurer-nib-probes-unauthorised-access-member-data-2026-12-22/"
+      ]
+    },
+    {
+      "id": "au-gu-health-ticketing",
+      "date": "2026-12-22",
+      "company": "GU Health (nib Group)",
+      "type": "Third-party data breach",
+      "description": "A separate incident at a technology provider's legacy support ticketing system involved fewer than 50 GU Health policyholders. Some records may include claims or banking information. nib said both incidents were contained and core systems were unaffected.",
+      "sources": [
+        "https://company-announcements.afr.com/asx/nhf/f7869773-fdc8-11f1-a197-a209c13c29bb.pdf",
+        "https://www.reuters.com/legal/litigation/australian-insurer-nib-probes-unauthorised-access-member-data-2026-12-22/"
+      ]
+    },
+    {
+      "id": "au-mast-suspicious-activity",
+      "date": "2026-12-22",
+      "company": "Marine and Safety Tasmania",
+      "type": "Suspected cyber incident / service disruption",
+      "description": "The Tasmanian minister confirmed public-facing services were temporarily disabled after suspicious activity on a server. At disclosure, there was no evidence that information had been accessed or compromised.",
+      "sources": [
+        "https://www.premier.tas.gov.au/latest-news/2026/december/cyber-security-update"
+      ]
+    },
+    {
+      "id": "au-petbarn",
+      "date": "2026-12-23",
+      "company": "Petbarn (Greencross)",
+      "type": "Data breach",
+      "description": "Media reported the parent company's customer notice confirming unauthorised access to a Petbarn customer database. Personal, order and partial payment information may be involved; no wider network impact was reported. Investigation continues.",
+      "sources": [
+        "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+        "https://www.dailytelegraph.com.au/news/nsw/retail-giant-petbarn-confirms-data-breach-as-cyber-attackers-access-customer-records/news-story/fda6acda8882410e2c48d4bcdf691724"
+      ]
+    },
+    {
+      "id": "au-wehi-donors",
+      "date": "2026-12-23",
+      "company": "Walter and Eliza Hall Institute of Medical Research (WEHI)",
+      "type": "Reported data breach",
+      "description": "The Guardian reported a donor notification about unauthorised access and copying of volunteer blood donor records, potentially including contact details and health information. The affected count and occurrence date were not disclosed.",
+      "sources": [
+        "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+      ]
+    },
+    {
+      "id": "au-maggie-beer-yotpo",
+      "date": "2026-12-22",
+      "company": "Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia)",
+      "type": "Third-party data breach",
+      "description": "A group notice confirmed Yotpo had notified the group on 13 December of customer information being downloaded. The group disclosure covered all three stores and their order information. No separate direct intrusion at the stores was established.",
+      "sources": [
+        "https://www.thehamperemporium.com.au/pages/notice",
+        "https://assured.au/insights/australian-breach-tracker/"
+      ]
+    },
+    {
+      "id": "au-jb-hifi-bazaarvoice",
+      "date": "2026-12-22",
+      "company": "JB Hi-Fi (Bazaarvoice)",
+      "type": "Third-party data breach",
+      "description": "Media reported a customer notification concerning possible exposure of customer names, emails, review aliases, order references and values at reviews provider Bazaarvoice in October. JB Hi-Fi's own systems were not involved. Separate from the earlier Commercial and Education Portal incident.",
+      "sources": [
+        "https://7news.com.au/news/cyber-attack/jb-hi-fi-customers-caught-up-in-cyber-breach-impacting-hundreds-of-businesses-across-australia-c-23329954.amp",
+        "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping"
+      ]
+    },
+    {
+      "id": "au-act-courts-epiq",
+      "date": "2026-12-22",
+      "company": "ACT Courts and Tribunal (Epiq Australia)",
+      "type": "Third-party cyber incident",
+      "description": "The ACT Courts and Tribunal confirmed its transcription provider Epiq reported unauthorised access to file servers holding court files. Which matters or personal data, if any, were accessed remains under investigation. ACTCT systems were unaffected.",
+      "sources": [
+        "https://www.courts.act.gov.au/about-the-courts/news/actct-info-alert",
+        "https://insnip.com/c/snip-afa7e3a1711894d5"
       ]
     }
   ]

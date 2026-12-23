@@ -3,7 +3,7 @@
     "country": "New Zealand",
     "month": "2026-12",
     "date_basis": "first_public_disclosure_or_report",
-    "generated": "2026-12-19",
+    "generated": "2026-12-23",
     "method": "Curated December disclosures affecting New Zealand, including confirmed breaches, service disruptions and clearly labelled media-only supplier exposure reports; past attack dates do not become December incident dates."
   },
   "incidents": [
@@ -467,6 +467,69 @@
       "sources": [
         "https://fmcybersecurity.com/en/insights/attacks/new-zealand/",
         "https://www.itstuffed.co.nz/news/nz-cyber-incidents-october-december-2026"
+      ]
+    },
+    {
+      "id": "nz-tradewindow-origin",
+      "date": "2026-12-22",
+      "company": "TradeWindow",
+      "type": "Data breach",
+      "description": "Unauthorised access to the Origin platform affected 2,443 user records including emails and password hashes, and approximately 8,200 certificates. No financial data accessed; mandatory password resets implemented.",
+      "sources": [
+        "https://announcements.nzx.com/announcement/486006"
+      ]
+    },
+    {
+      "id": "nz-mfat-contracts",
+      "date": "2026-12-02",
+      "company": "Ministry of Foreign Affairs and Trade",
+      "type": "Third-party data breach",
+      "description": "December disclosure of unauthorised access detected on 22 November in an externally operated contract management system. Partner contact, contract and some bank account details may have been affected.",
+      "sources": [
+        "https://www.mfat.govt.nz/en/media-and-resources/contract-management-system-cyber-incident"
+      ]
+    },
+    {
+      "id": "nz-rhcnz-bookings",
+      "date": "2026-12-22",
+      "company": "RHCNZ Medical Imaging Group (Pacific, Auckland and Bay Radiology)",
+      "type": "Data breach",
+      "description": "Unauthorised access to patient administrative and booking files was identified on 18 December. Booking data may include contact details, birth dates, NHI identifiers and scan details. Clinical imaging and reports were unaffected; patient count undisclosed.",
+      "sources": [
+        "https://arg.co.nz/cyber-security-incident-information",
+        "https://www.chrislynchmedia.com/news-items/patient-information-compromised-in-major-radiology-group-cyber-attack/"
+      ]
+    },
+    {
+      "id": "nz-fmg-connect",
+      "date": "2026-12-22",
+      "company": "FMG (Farmers' Mutual Group)",
+      "type": "Data breach / service disruption",
+      "description": "FMG disclosed a cyber incident on 22 December. Its 23 December update reported unauthorised access to 13,242 files, some containing client information. FMG Connect was taken offline; core insurance, banking and card systems were not accessed.",
+      "sources": [
+        "https://www.fmg.co.nz/about-fmg/news/important-update-fmg-cyber-incident",
+        "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/23/rural-insurer-fmg-hit-by-cyberattack-more-than-13000-files-accessed/"
+      ]
+    },
+    {
+      "id": "nz-metlifecare",
+      "date": "2026-12-22",
+      "company": "Metlifecare",
+      "type": "Reported data breach",
+      "description": "Media reported unauthorised access to company information on 22 December. Subsequent reporting attributed document copying to access to an employee account, with core resident and care systems reportedly unaffected. The scope and affected individuals remain unknown.",
+      "sources": [
+        "https://cybersecurityhunter.com/metlifecare-data-breach-december-2026/",
+        "https://www.insurancebusinessmag.com/nz/news/cyber/cyber-incidents-give-brokers-reason-to-test-client-response-plans-601855.aspx"
+      ]
+    },
+    {
+      "id": "nz-oceania-healthcare",
+      "date": "2026-12-22",
+      "company": "Oceania Healthcare",
+      "type": "Reported data breach",
+      "description": "A published breach tracker citing 22 December RNZ reporting of a letter to residents described an incident involving data reportedly taken. No original company notice was verified; affected people, systems and information remain unconfirmed.",
+      "sources": [
+        "https://cybersecurityhunter.com/oceania-healthcare-data-breach-december-2026/"
       ]
     }
   ]
