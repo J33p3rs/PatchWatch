@@ -3,9 +3,9 @@
     "source": "CISA Known Exploited Vulnerabilities catalog",
     "source_repository": "https://github.com/cisagov/kev-data",
     "source_branch": "develop",
-    "catalog_version": "2026.12.22",
-    "catalog_date_released": "2026-12-22T17:44:22.387Z",
-    "generated": "2026-12-23",
+    "catalog_version": "2026.12.23",
+    "catalog_date_released": "2026-12-23T17:48:01.4745Z",
+    "generated": "2026-12-25",
     "metric": "CVEs added to CISA KEV per calendar month, grouped by dateAdded",
     "coverage_start": "2021-11",
     "coverage_end": "2026-12",
@@ -16671,7 +16671,7 @@
     },
     {
       "month": "2026-12",
-      "kev_added_cves": 53,
+      "kev_added_cves": 57,
       "cves": [
         {
           "cve_id": "CVE-2026-87887",
@@ -17149,6 +17149,42 @@
           "date_added": "2026-12-22",
           "due_date": "2026-12-25",
           "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-125615",
+          "vendor_project": "Six Apart",
+          "product": "Movable Type",
+          "vulnerability_name": "Six Apart Movable Type OS Command Injection Vulnerability",
+          "date_added": "2026-12-23",
+          "due_date": "2026-12-26",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-144980",
+          "vendor_project": "Six Apart",
+          "product": "Movable Type",
+          "vulnerability_name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+          "date_added": "2026-12-23",
+          "due_date": "2026-12-26",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-156441",
+          "vendor_project": "Quantum",
+          "product": "CatDV",
+          "vulnerability_name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+          "date_added": "2026-12-23",
+          "due_date": "2026-12-26",
+          "known_ransomware_campaign_use": "Unknown"
+        },
+        {
+          "cve_id": "CVE-2026-156442",
+          "vendor_project": "Quantum",
+          "product": "CatDV",
+          "vulnerability_name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+          "date_added": "2026-12-23",
+          "due_date": "2026-12-26",
+          "known_ransomware_campaign_use": "Unknown"
         }
       ]
     }
@@ -17176,7 +17212,7 @@
     },
     {
       "year": 2026,
-      "kev_added_cves": 379,
+      "kev_added_cves": 383,
       "partial_year": false
     }
   ]

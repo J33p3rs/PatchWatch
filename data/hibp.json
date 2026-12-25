@@ -2,7 +2,7 @@
   "metadata": {
     "source": "Have I Been Pwned",
     "source_url": "https://haveibeenpwned.com/",
-    "generated": "2026-12-20T08:44:19.232293+00:00",
+    "generated": "2026-12-24T09:21:04.101891+00:00",
     "view_group": "breach",
     "include_in_all": false,
     "metric": "Verified HIBP breaches by UTC catalogue addition month",
@@ -790,7 +790,7 @@
     },
     {
       "month": "2026-12",
-      "worldwide": 7,
+      "worldwide": 8,
       "partial_month": true
     }
   ]

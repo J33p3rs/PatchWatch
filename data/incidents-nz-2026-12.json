@@ -3,7 +3,7 @@
     "country": "New Zealand",
     "month": "2026-12",
     "date_basis": "first_public_disclosure_or_report",
-    "generated": "2026-12-23",
+    "generated": "2026-12-25",
     "method": "Curated December disclosures affecting New Zealand, including confirmed breaches, service disruptions and clearly labelled media-only supplier exposure reports; past attack dates do not become December incident dates."
   },
   "incidents": [
@@ -530,6 +530,40 @@
       "description": "A published breach tracker citing 22 December RNZ reporting of a letter to residents described an incident involving data reportedly taken. No original company notice was verified; affected people, systems and information remain unconfirmed.",
       "sources": [
         "https://cybersecurityhunter.com/oceania-healthcare-data-breach-december-2026/"
+      ]
+    },
+    {
+      "id": "nz-foodstuffs-25",
+      "date": "2026-12-25",
+      "company": "Foodstuffs (New World and Pak'nSave)",
+      "type": "Attempted cyber attack / service disruption",
+      "description": "Foodstuffs detected malicious activity on 24 December and disabled both retail websites as a precaution. The company reported no breach or loss of customer information.",
+      "sources": [
+        "https://www.1news.co.nz/2026/12/25/new-world-paknsave-websites-down-over-attempted-cyber-breach/"
+      ]
+    },
+    {
+      "id": "nz-coastguard",
+      "date": "2026-12-24",
+      "company": "Coastguard New Zealand",
+      "type": "Third-party data breach",
+      "description": "First reported on 24 December, with Coastguard confirming on 25 December that unauthorised access to its database via an external email platform prompted website shutdowns. No full card numbers were taken; other information remains under investigation. On-water rescue operations were unaffected.",
+      "sources": [
+        "https://www.threatintel.co.nz/coastguard-nz-hit-by-cyber-security-incident/",
+        "https://www.1news.co.nz/2026/12/25/coastguard-hit-by-christmas-day-cyber-attack/"
+      ]
+    },
+    {
+      "id": "nz-kernel-credential-stuffing",
+      "date": "2026-12-24",
+      "company": "Kernel Wealth (KiwiSaver)",
+      "type": "Credential stuffing / account compromise",
+      "description": "On 24 December, media reported that Kernel warned customers of login attempts using credentials believed exposed elsewhere, some successful. Affected account holders were contacted; the number and extent of data access are unknown. No loss of funds was reported and Kernel reported no evidence of compromise of its own systems.",
+      "sources": [
+        "https://www.nzherald.co.nz/nz/cyber-attacks-kiwisaver-provider-kernel-caught-up-in-data-hacks/DTGDFPI7CREE3FET73GHANIWC4/",
+        "https://www.stuff.co.nz/nz-news/361074186/live-metlifecare-confirm-data-breach-latest-round-cyberattacks",
+        "https://b2bnews.co.nz/news/kernel-kiwisaver-accounts-hit-by-stolen-password-attacks/",
+        "https://thenztoday.co.nz/new-zealand-1362/"
       ]
     }
   ]

@@ -3,7 +3,7 @@
     "country": "Australia",
     "month": "2026-12",
     "date_basis": "first_public_disclosure_or_report",
-    "generated": "2026-12-23",
+    "generated": "2026-12-25",
     "method": "Curated, source-attributed December public disclosures and notices; includes explicitly labelled unverified extortion claims and service disruptions, not a census of confirmed breaches. Multiple affected organisations at a supplier may have distinct rows; report/claim dates do not establish attack dates."
   },
   "incidents": [
@@ -32,10 +32,11 @@
       "date": "2026-12-08",
       "company": "Australia Post",
       "type": "Data breach",
-      "description": "Unauthorised access exposed sender and recipient details for about five million customers and employment information for approximately 335,000 current or former staff. On 17 December Australia Post reported interim court injunctions restricting dissemination and use of the data.",
+      "description": "Unauthorised access exposed sender and recipient details for about five million customers and employment information for approximately 335,000 current or former staff. Australia Post reported on 23 December that stolen staff data had been offered for sale online; the interim court injunctions were extended. This was an update to the existing breach.",
       "sources": [
         "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
-        "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+        "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+        "https://auspost.com.au/content/dam/auspost/documents/service-updates/team-member-statement-of-notification.pdf"
       ]
     },
     {
@@ -1164,7 +1165,8 @@
       "type": "Third-party data breach",
       "description": "Unauthorised access to the MAPLE licensing and compliance platform affected 28,965 individuals and 6,841 businesses. No patient or clinical records were accessed; no evidence of compromise of the department network.",
       "sources": [
-        "https://www.nine.com.au/australia-news/qld/queensland-health-data-breach-20261222-p61oc2.html"
+        "https://www.nine.com.au/australia-news/qld/queensland-health-data-breach-20261222-p61oc2.html",
+        "https://www.health.qld.gov.au/newsroom/doh-media-releases/queensland-health-media-statement"
       ]
     },
     {
@@ -1286,6 +1288,114 @@
       "sources": [
         "https://www.courts.act.gov.au/about-the-courts/news/actct-info-alert",
         "https://insnip.com/c/snip-afa7e3a1711894d5"
+      ]
+    },
+    {
+      "id": "au-qld-health-learning-online",
+      "date": "2026-12-23",
+      "company": "Queensland Health (Learning On-Line)",
+      "type": "Third-party data breach",
+      "description": "Separate from MAPLE. The training platform incident was reported to Queensland Health on 21 December; preliminary findings identified affected staff account data in 29,267 records. The platform contains no patient records.",
+      "sources": [
+        "https://www.cdsb.qld.gov.au/news/cyber-response",
+        "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+      ]
+    },
+    {
+      "id": "au-qld-health-optml",
+      "date": "2026-12-23",
+      "company": "Queensland Health (OpTML)",
+      "type": "Third-party cyber incident",
+      "description": "Separate from MAPLE. A travel management platform incident was notified to Queensland Health on 18 December. Subsequent forensic review found no breach requiring notification; the system remained offline as a precaution and patient travel was unaffected.",
+      "sources": [
+        "https://www.cdsb.qld.gov.au/news/cyber-response",
+        "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+      ]
+    },
+    {
+      "id": "au-qld-health-iag",
+      "date": "2026-12-23",
+      "company": "Queensland Health (IAG)",
+      "type": "Third-party data breach",
+      "description": "Separate from MAPLE. IAG disclosed unauthorised SharePoint access identified on 12 December following IT help desk impersonation. Work contact details of fewer than 20 Queensland Health staff were affected; all were notified.",
+      "sources": [
+        "https://www.cdsb.qld.gov.au/news/cyber-response",
+        "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+      ]
+    },
+    {
+      "id": "au-qld-health-everlight",
+      "date": "2026-12-23",
+      "company": "Queensland Health (Everlight Radiology)",
+      "type": "Third-party data breach",
+      "description": "Separate from MAPLE. The radiology supplier reported exposure of personal and Medicare details of 15 patients across the Sunshine Coast and Gold Coast health services. Investigation and notifications are ongoing.",
+      "sources": [
+        "https://www.cdsb.qld.gov.au/news/cyber-response",
+        "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+      ]
+    },
+    {
+      "id": "au-qld-health-nous",
+      "date": "2026-12-23",
+      "company": "Queensland Health (Nous Group)",
+      "type": "Third-party cyber incident",
+      "description": "Separate from MAPLE. Nous Group notified Queensland Health of a breach. Queensland Government systems were not known to be affected; potential impact to government information remains under investigation.",
+      "sources": [
+        "https://www.cdsb.qld.gov.au/news/cyber-response",
+        "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+      ]
+    },
+    {
+      "id": "au-matchworks",
+      "date": "2026-12-23",
+      "company": "MatchWorks",
+      "type": "Data breach",
+      "description": "First disclosed by MatchWorks on 23 December: unauthorised access and downloading of client personal information. In an update reported by ABC News on 24 December, MatchWorks confirmed contacting 25,000 affected clients. Medical, disability and Centrelink information was exposed for some, not all; the extent varies by individual.",
+      "sources": [
+        "https://www.matchworks.com.au/news/data-breach-december-2026/",
+        "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+      ]
+    },
+    {
+      "id": "au-supre-skimming",
+      "date": "2026-12-23",
+      "company": "Supré (Cotton On Group)",
+      "type": "Third-party data breach / payment card skimming",
+      "description": "First publicly documented by researchers on 23 December and confirmed by the retailer on 24 December. Malicious code via a website analytics service captured checkout personal and card information between 10 November and 24 December; 32,462 customers were potentially affected.",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
+        "https://www.nine.com.au/business-news/supre-hack-payment-details-20261225-p61or6.html"
+      ]
+    },
+    {
+      "id": "au-papinelle-triple-whale",
+      "date": "2026-12-24",
+      "company": "Papinelle (Triple Whale)",
+      "type": "Third-party data breach",
+      "description": "The Australian online store disclosed a supplier breach dating to around 30 October. Contact and purchase information may have been copied; no evidence of payment-card, bank or password exposure. The New Zealand store was not connected to the supplier.",
+      "sources": [
+        "https://www.papinelle.com/pages/faq"
+      ]
+    },
+    {
+      "id": "au-ipc-health",
+      "date": "2026-12-24",
+      "company": "IPC Health",
+      "type": "Data breach",
+      "description": "IPC Health confirmed internal files containing personal information were downloaded following unauthorised access on 10 December. Electronic patient records and client information systems were not compromised; affected individuals are still being identified.",
+      "sources": [
+        "https://www.ipchealth.com.au/",
+        "https://ozbreach.com/breaches/2026"
+      ]
+    },
+    {
+      "id": "au-electrolux-skimming",
+      "date": "2026-12-25",
+      "company": "Electrolux Australia (five online shops)",
+      "type": "Reported suspected payment card skimming",
+      "description": "Researchers reported suspicious code on five Australian Electrolux group shops, including Westinghouse and AEG. No confirmed card-data theft or affected customer total; Electrolux had not responded at publication.",
+      "sources": [
+        "https://ozbreach.com/reports/electrolux-card-skimmer"
       ]
     }
   ]

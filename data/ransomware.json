@@ -3,7 +3,7 @@
     "source": "Ransomware.live API v2",
     "source_url": "https://api.ransomware.live/v2",
     "metric": "Distinct source victim claims by UTC discovery month (not verified breaches or unique organisations)",
-    "generated": "2026-12-23T07:17:27.175415+00:00",
+    "generated": "2026-12-25T07:41:45.996014+00:00",
     "include_in_all": false,
     "view_group": "ransomware"
   },
@@ -255,9 +255,9 @@
     },
     {
       "month": "2026-12",
-      "worldwide": 1281,
-      "australia": 31,
-      "unknown_country": 125,
+      "worldwide": 1363,
+      "australia": 32,
+      "unknown_country": 147,
       "partial_month": true
     }
   ]
